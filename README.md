@@ -1,8 +1,12 @@
 # rogeniecordero.com
 
-One dashboard for every brand: https://rogeniecordero.com/9nthdimension/
+Public homepage: https://rogeniecordero.com/
 
-- `9nthdimension/index.html` — the page. It reads two data files next to it.
+Brand partnerships: https://rogeniecordero.com/brands/
+
+- `index.html` — public homepage. It does not link to the internal dashboard.
+- `brands/index.html` — sponsorship page for That Momma Tho. `brands/media-kit.pdf` is the one-page kit.
+- `9nthdimension/index.html` — internal dashboard. It reads two data files next to it. The public homepage does not link here. Live URL, for operators: https://rogeniecordero.com/9nthdimension/
 - `9nthdimension/articles.json` — built by `_hub/collect_articles.py` from each site's publishing calendar (read-only).
 - `9nthdimension/social.json` — follower history and social-post problems from Metricool.
 
