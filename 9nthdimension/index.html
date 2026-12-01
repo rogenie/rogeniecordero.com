@@ -116,6 +116,7 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
     <div>
       <h1>All Brands Dashboard</h1>
       <p class="sub" id="fresh">Loading…</p>
+      <p class="sub"><a href="/brands/">Brand partnerships</a></p>
     </div>
     <button class="refresh" id="refresh" type="button"><span aria-hidden="true">↻</span> Refresh</button>
   </header>
@@ -405,7 +406,7 @@ function render(art,soc){
   }
   drawBrand();
 
-  $("#foot").innerHTML=`Visits come from each site's GoatCounter. Followers come from Metricool's daily counts. Articles come from each site's own publishing calendar, read without changing anything. A "missed" article is one scheduled before today that isn't live.`;
+  $("#foot").innerHTML=`Visits come from each site's GoatCounter. Followers come from Metricool's daily counts. Articles come from each site's own publishing calendar, read without changing anything. A "missed" article is one scheduled before today that isn't live. <a href="/brands/">Brand partnerships</a>.`;
 }
 load();
 </script>
