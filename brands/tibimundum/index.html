@@ -77,6 +77,15 @@ h2{margin:0 0 10px;font:700 1.45rem/1.2 var(--display)}
 .stats dt{margin:0;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .stats dd{margin:4px 0 0;font:500 1.7rem/1.15 var(--mono);color:var(--ink)}
 section{margin-top:40px}
+.who{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 22px;align-items:start}
+.who h2{grid-column:1 / -1}
+.portrait{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);display:block}
+.who .copy{min-width:0}
+.who .copy p:first-child{margin-top:0}
+@media (max-width:520px){
+  .who{grid-template-columns:96px minmax(0,1fr);gap:4px 14px}
+  .portrait{width:96px;height:96px}
+}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0;overflow-wrap:anywhere}
 ol.vids{list-style:none;margin:0;padding:0}
 ol.vids li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
@@ -158,11 +167,14 @@ footer a{font-weight:600}
   </div>
 </section>
 
-<section>
+<section class="who">
   <h2>Meet Tibi Mundum</h2>
-  <p>I’m Creator Rogenie. Tibi Mundum is a travel brand for 9-5ers, and one of the brands I am building. The work is 3-, 5- and 7-day itineraries built around PTO, and a PTO travel calendar at <a href="https://tibimundum.com/">tibimundum.com</a>.</p>
-  <p>It’s for people with a 9-to-5 who want a real trip from the time off they already have. I plan those itineraries around actual PTO.</p>
-  <p>Find it: <a href="https://www.tiktok.com/@tibimundum">TikTok @tibimundum</a> · 3,814 followers and 6,374 likes. <a href="https://www.instagram.com/tibimundum_/">Instagram @tibimundum_</a>. <a href="https://www.youtube.com/channel/UCklCCWOFeuLpS0FKg8tDhBg">YouTube Tibimundum</a>.</p>
+  <img class="portrait" src="rogenie.jpg" width="600" height="600" alt="Creator Rogenie">
+  <div class="copy">
+    <p>I’m Creator Rogenie. Tibi Mundum is a travel brand for 9-5ers, and one of the brands I am building. The work is 3-, 5- and 7-day itineraries built around PTO, and a PTO travel calendar at <a href="https://tibimundum.com/">tibimundum.com</a>.</p>
+    <p>It’s for people with a 9-to-5 who want a real trip from the time off they already have. I plan those itineraries around actual PTO.</p>
+    <p>Find it: <a href="https://www.tiktok.com/@tibimundum">TikTok @tibimundum</a> · 3,814 followers and 6,374 likes. <a href="https://www.instagram.com/tibimundum_/">Instagram @tibimundum_</a>. <a href="https://www.youtube.com/channel/UCklCCWOFeuLpS0FKg8tDhBg">YouTube Tibimundum</a>.</p>
+  </div>
 </section>
 
 <section>
