@@ -5,7 +5,10 @@ Public homepage: https://rogeniecordero.com/
 Brand partnerships: https://rogeniecordero.com/brands/
 
 - `index.html` — public homepage. It does not link to the internal dashboard.
-- `brands/index.html` — sponsorship page for That Momma Tho. `brands/media-kit.pdf` is the one-page kit.
+- `brands/index.html` — hub. One card per brand. To add a brand, create `brands/<slug>/index.html` (and a media kit in that folder if it has one) and add a card here.
+- `brands/thatmommatho/index.html` — That Momma Tho sponsorship page.
+- `brands/media-kit.pdf` — That Momma Tho one-page kit. This URL is already in sent email. Do not move it.
+- `brands/tibimundum/index.html` — Tibi Mundum sponsorship page. Kit: `brands/tibimundum/media-kit.pdf`. Logo: `brands/tibimundum/logo.svg` (the mark from tibimundum.com).
 - `9nthdimension/index.html` — internal dashboard. It reads two data files next to it. The public homepage does not link here. Live URL, for operators: https://rogeniecordero.com/9nthdimension/
 - `9nthdimension/articles.json` — built by `_hub/collect_articles.py` from each site's publishing calendar (read-only).
 - `9nthdimension/social.json` — follower history and social-post problems from Metricool.
