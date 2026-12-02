@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tibimundum">
+  <!-- A calendar page that is also the world: holidays, floating days and PTO
+       combined into one trip (the dotted flight path). -->
+  <rect x="4" y="9" width="56" height="51" rx="12" fill="#04141A" stroke="#81D8D0" stroke-width="4"/>
+  <path d="M4 21 a12 12 0 0 1 12 -12 h32 a12 12 0 0 1 12 12 v1 H4 z" fill="#81D8D0"/>
+  <rect x="17" y="3" width="6" height="12" rx="3" fill="#F7F5F0"/>
+  <rect x="41" y="3" width="6" height="12" rx="3" fill="#F7F5F0"/>
+  <g fill="none" stroke="#81D8D0" stroke-width="3">
+    <circle cx="32" cy="42" r="11.5"/>
+    <ellipse cx="32" cy="42" rx="5" ry="11.5"/>
+    <path d="M20.5 42 h23"/>
+  </g>
+  <path d="M11 50 C 18 31, 44 29, 52 35" fill="none" stroke="#F7F5F0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5"/>
+  <circle cx="53" cy="35.5" r="3.2" fill="#F7F5F0"/>
+</svg>
