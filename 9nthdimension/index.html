@@ -30,7 +30,7 @@ h3{font:700 16px/1.25 var(--display);margin:0}
 .sub,.muted{color:var(--muted)}
 .sub{margin:6px 0 0;font-size:14px}
 .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
-.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .kpi{background:var(--surface);padding:16px 18px}
 .kpi .lab{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .kpi .big{font:500 30px/1.15 var(--mono);margin-top:4px}
@@ -108,6 +108,19 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
 .refresh:hover{filter:brightness(1.1)}.refresh:disabled{opacity:.6;cursor:progress}
 .refresh:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 @media (prefers-color-scheme:dark){.refresh{color:#0e121b}}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;background:var(--surface);color:var(--fg);border:0;border-left:1px solid var(--line);padding:6px 12px;cursor:pointer}
+.seg button:first-child{border-left:0}.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+#pins table{min-width:900px}#pins td,#pins th{text-align:left;vertical-align:middle}
+#pins td.t{white-space:nowrap;font:12px var(--mono);color:var(--muted)}
+#pins .thumb{width:44px;height:66px;object-fit:cover;border-radius:4px;background:var(--sunk);display:block}
+#pins .vid{width:44px;height:66px;border-radius:4px;background:var(--sunk);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted)}
+#pins .st{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+#pins .st.published{color:var(--up)}#pins .st.scheduled{color:var(--accent)}#pins .st.failed{color:var(--down)}#pins .st.logged{color:var(--muted)}
+#pins .lk{font:12px var(--mono);word-break:break-all}
+#pins .ok{padding:0;color:var(--up);font-size:13px}#pins .bad{color:var(--down);font-size:13px;font-weight:600}
+#pins tr.flag td{background:var(--high-bg)}
+#pins .bn{font-size:12px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -148,6 +161,13 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
     <div class="panel" id="social" style="overflow:hidden"></div>
   </section>
 
+  <section id="pinsSec">
+    <div class="sechead"><h2>Pinterest pins</h2>
+      <div class="seg" role="group" aria-label="Which pins"><button type="button" data-scope="brand" aria-pressed="true">This brand</button><button type="button" data-scope="all" aria-pressed="false">All brands</button><button type="button" data-scope="issues" aria-pressed="false">Only pins to check</button></div></div>
+    <div class="panel scroll" id="pins"></div>
+    <div class="muted" style="font-size:12px" id="pinsNote"></div>
+  </section>
+
   <section>
     <div class="sechead"><h2>Articles</h2></div>
     <div class="streams" id="streams"></div>
@@ -157,7 +177,7 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
 </div>
 <script>
 const NETS=["TikTok","Facebook","YouTube","Instagram","LinkedIn"];
-const ORDER=["9nth Dimension","Natal Notes","ÆTAS","Tibi Mundum","Computatio","BookByte","Purogé","Pinoy Mobile Mechanic","Intelligentia Antiqua","Satsplain","thatmommatho"];
+const ORDER=["9nth Dimension","Natal Notes","ÆTAS","Tibi Mundum","Computatio","BookByte","Purogé","Pinoy Mobile Mechanic","Intelligentia Antiqua","Satsplain","rojhxoxo","thatmommatho"];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=n=>n==null?"–":Number(n).toLocaleString("en-US");
@@ -300,6 +320,65 @@ async function liveArticles(snap){
   return{generated:new Date().toISOString(),today:ptNow().today,streams:out,live:true};
 }
 
+// ---------- Pinterest pins ----------
+const SIGNS=["aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"];
+let PINS={pins:[],brand_tags:{}},JOURNAL_ASIN={},pinScope="brand";
+async function loadPins(){
+  const snap=await fetch("pins.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)||{pins:[],brand_tags:{}};
+  const pins=[...snap.pins];
+  try{const jy=await fetchText(RAW("natalnotes-site","content/journals.yml"));let cur=null;
+    for(const l of jy.split("\n")){const sm=l.match(/^\s*-?\s*slug:\s*(\w+)/);if(sm)cur=sm[1];const bm=l.match(/buy:\s*\S*\/dp\/(\w+)/);if(bm&&cur)JOURNAL_ASIN[cur]=bm[1]}}catch(e){}
+  try{const y=await fetchText(RAW("natalnotes-site","content/pins.yml"));const now=new Date();
+    for(const l of y.split("\n")){if(!l.startsWith("- {"))continue;
+      const g=k=>((l.match(new RegExp(`[{ ]${k}: "([^"]*)"`))||l.match(new RegExp(`[{ ]${k}: ([^,}]+)`))||[])[1]||"").trim();
+      const dt=`${g("date")}T${g("time")||g("slot")||"12:00"}`,link=g("url");
+      if(pins.some(p=>p.brand==="Natal Notes"&&p.link===link&&p.datetime.slice(0,10)===dt.slice(0,10)))continue;
+      const when=new Date(dt+":00-08:00");
+      pins.push({brand:"Natal Notes",datetime:dt,status:when>now?"scheduled":"logged",title:g("title"),link,pin_url:null,image:/\.(png|jpe?g)$/.test(g("image"))?g("image"):null,board:g("board"),kind:g("type"),live:true});
+    }}catch(e){}
+  PINS={...snap,pins};
+}
+function pinCheck(p){
+  const out=[];
+  if(p.status==="failed")out.push("Pin failed to post");
+  if(!p.link){out.push(p.kind==="outfit"?"No product link on a shop-the-look pin":"No link");return out}
+  let u;try{u=new URL(p.link)}catch(e){out.push("Link isn't a valid URL");return out}
+  if(/amazon\./.test(u.host)||/amzn\./.test(u.host)){
+    const tag=u.searchParams.get("tag"),want=(PINS.brand_tags||{})[p.brand];
+    if(!tag)out.push("Amazon link has no affiliate tag");
+    else if(want&&tag!==want)out.push(`Wrong Amazon tag: ${tag} (should be ${want})`);
+    if(p.brand==="Natal Notes"&&Object.keys(JOURNAL_ASIN).length){
+      const asin=(u.pathname.match(/\/dp\/(\w+)/)||[])[1];const sign=SIGNS.find(s=>new RegExp(`\\b${s}\\b`,"i").test(p.title||""));
+      const owner=Object.keys(JOURNAL_ASIN).find(k=>JOURNAL_ASIN[k]===asin);
+      if(!owner)out.push(`ASIN ${asin||"?"} isn't one of the 12 Natal Notes journals`);
+      else if(sign&&owner!==sign)out.push(`Links to the ${cap(owner)} journal, but the pin is about ${cap(sign)}`);
+    }
+  }
+  return out;
+}
+function drawPins(pick){
+  const all=PINS.pins.map(p=>({...p,issues:pinCheck(p)}));
+  const bad=all.filter(p=>p.issues.length);
+  $("#kp").textContent=bad.length;$("#kp").style.color=bad.length?"var(--down)":"";
+  $("#kp2").textContent=`${all.length} pins tracked · ${bad.length?"open the Pinterest section":"all links look right"}`;
+  let list=pinScope==="all"?all:pinScope==="issues"?bad:all.filter(p=>p.brand===pick);
+  list.sort((a,b)=>b.datetime.localeCompare(a.datetime));
+  const fmtDT=s=>{const d=new Date(s+":00");return d.toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})};
+  const host=l=>{try{const u=new URL(l);const a=(u.pathname.match(/\/dp\/(\w+)/)||[])[1];return a?`amazon · ${a} · tag ${u.searchParams.get("tag")||"none"}`:u.host+u.pathname}catch(e){return l}};
+  const label={published:"Live",scheduled:"Scheduled",failed:"Failed",logged:"Posted (log)"};
+  $("#pins").innerHTML=list.length?`<table><thead><tr><th>When</th><th>Status</th><th></th><th>Pin</th><th>Links to</th><th>Check</th></tr></thead><tbody>${list.map(p=>`
+    <tr class="${p.issues.length?"flag":""}"><td class="t">${esc(fmtDT(p.datetime))}</td>
+      <td><span class="st ${p.status}">${label[p.status]||esc(p.status)}</span></td>
+      <td>${p.image?`<a href="${esc(p.pin_url||p.image)}"><img class="thumb" src="${esc(p.image)}" alt="" loading="lazy"></a>`:`<span class="vid">${/video/.test(p.kind||"")?"video":"no preview"}</span>`}</td>
+      <td>${pinScope!=="brand"?`<div class="bn">${esc(p.brand)}</div>`:""}${p.pin_url?`<a href="${esc(p.pin_url)}">${esc(p.title)}</a>`:esc(p.title)}${p.board?`<div class="bn">${esc(p.board)}</div>`:""}</td>
+      <td>${p.link?`<a class="lk" href="${esc(p.link)}">${esc(host(p.link))}</a>`:`<span class="bn">—</span>`}</td>
+      <td>${p.issues.length?p.issues.map(i=>`<div class="bad">${esc(i)}</div>`).join(""):`<span class="ok">✓ Looks right</span>`}</td></tr>`).join("")}</tbody></table>`
+    :`<div style="padding:18px;color:var(--muted)">${pinScope==="issues"?"No pins need checking.":"No Pinterest pins for "+esc(pick)+" in this window."}</div>`;
+  $("#pinsNote").textContent=`Pins from Metricool, last checked ${when(PINS.generated)}. Natal Notes' upcoming pins update live from its pin log on Refresh. Click a pin title to open it on Pinterest, or the link to open the product. Natal Notes journal links are checked against the 12 journal ASINs on mynatalnotes.com.`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".seg button");if(!b)return;pinScope=b.dataset.scope;
+  document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawPins($("#brandSel").value)});
+
 let snapAt="";
 async function load(){
   const btn=$("#refresh");btn.disabled=true;btn.lastChild.textContent=" Refreshing…";
@@ -309,7 +388,7 @@ async function load(){
   const s2=soc||{brands:[],problems:[]};
   snapAt=snap?snap.generated:"";
   render(snap||{streams:[]},s2);
-  const art=await liveArticles(snap||{streams:[]});
+  const [art]=await Promise.all([liveArticles(snap||{streams:[]}),loadPins()]);
   render(art,s2);
   btn.disabled=false;btn.lastChild.textContent=" Refresh";
 }
@@ -340,6 +419,7 @@ function render(art,soc){
   $("#kpis").innerHTML=`
     <div class="kpi"><div class="lab">Followers, business brands</div><div class="big num">${fmt(sum("f"))}</div><div class="small"><span class="${cls(sum("f7"))}">${sign(sum("f7"))}</span> in 7 days · <span class="${cls(sum("f30"))}">${sign(sum("f30"))}</span> in 30</div></div>
     <div class="kpi"><div class="lab">Website visits, all time</div><div class="big num" id="kv">…</div><div class="small" id="kv7">tracked sites</div></div>
+    <div class="kpi" id="kpiPins"><div class="lab">Pinterest pins to check</div><div class="big num" id="kp">…</div><div class="small" id="kp2">wrong or missing product links</div></div>
     <div class="kpi"><div class="lab">Articles live, last 7 days</div><div class="big num">${sum("pub7")}</div><div class="small">across ${art.streams.length} publishing streams</div></div>
     <div class="kpi"><div class="lab">Articles in queue</div><div class="big num">${sum("queued")}</div><div class="small">scheduled, not yet live</div></div>
     <div class="kpi ${probs.length?"alert":""}"><div class="lab">Open problems</div><div class="big num">${probs.length}</div><div class="small">${high} urgent</div></div>`;
@@ -403,6 +483,7 @@ function render(art,soc){
     const gg=GC[pick],me2=pick;
     if(gg)document.querySelectorAll("#streams .vc[data-u]").forEach(async el=>{const pth=pagePath(gg,el.dataset.u);if(!pth)return;
       const v=await gcCount(gg.code,pth);if(pick===me2&&v!=null)el.textContent=fmt(v)+" views"});
+    drawPins(pick);
   }
   drawBrand();
 

@@ -1,0 +1,306 @@
+{
+ "generated": "2026-12-02T21:10-08:00",
+ "source": "Metricool (Pinterest posts Nov 30 - Dec 9). Natal Notes upcoming pins are also read live from natalnotes-site content/pins.yml on Refresh.",
+ "brand_tags": {
+  "Natal Notes": "natalnotes-20",
+  "rojhxoxo": "rojhxoxopin-20",
+  "Purogé": "puroge82pin08-20"
+ },
+ "pinterest_brands": [
+  "Natal Notes",
+  "rojhxoxo",
+  "Purogé",
+  "Tibi Mundum",
+  "9nth Dimension",
+  "Computatio",
+  "thatmommatho"
+ ],
+ "pins": [
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-02T02:00",
+   "status": "published",
+   "title": "Lake Tahoe Winter Outfit: Plaid Skirt, Earmuffs and Tall Boots",
+   "link": null,
+   "pin_url": "https://www.pinterest.com/pin/250723904253553386/",
+   "image": "https://static.metricool.com/planner/202612/6804322-file-14257462899567068265.jpg",
+   "board": "Outfits",
+   "kind": "outfit"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-02T02:25",
+   "status": "published",
+   "title": "Navy Quilted Parka With Faux Fur Hood: Winter Snow Outfit",
+   "link": "https://www.amazon.com/dp/B09CT8QD7L?tag=rojhxoxopin-20",
+   "pin_url": "https://www.pinterest.com/pin/250723904253553859/",
+   "image": "https://static.metricool.com/planner/202612/6804322-file-316020999246357763.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-02T20:00",
+   "status": "published",
+   "title": "New Year's Eve Outfit Idea: Silver Sequin Pants and Halter Top",
+   "link": "https://www.amazon.com/dp/B0DD6Y9L9M?tag=rojhxoxopin-20",
+   "pin_url": "https://www.pinterest.com/pin/250723904253592001/",
+   "image": "https://static.metricool.com/planner/202612/6804322-file-8318312688859665642.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-03T12:00",
+   "status": "scheduled",
+   "title": "Camel Belted Trench Coat Outfit for Winter Travel",
+   "link": "https://www.amazon.com/dp/B0946XRJX7?tag=rojhxoxopin-20",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/6804322-file-17223365814780255988.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-03T20:00",
+   "status": "scheduled",
+   "title": "Cognac Knee-High Boots Outfit: Pleated Skirt and Knit Sweater",
+   "link": "https://www.amazon.com/dp/B09N6PLXDM?tag=rojhxoxopin-20",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/6804322-file-10466475300564401602.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-04T12:00",
+   "status": "scheduled",
+   "title": "Faux Fur Earmuffs: Cozy Winter Accessory Outfit Idea",
+   "link": "https://www.amazon.com/dp/B0CDBNCLG1?tag=rojhxoxopin-20",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/6804322-file-10320315933078248363.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-04T20:00",
+   "status": "scheduled",
+   "title": "Black Faux Fur Trim Coat: Winter Night Out Outfit",
+   "link": "https://www.amazon.com/dp/B0CKYJ5D5R?tag=rojhxoxopin-20",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/6804322-file-12630478701780096993.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-05T12:00",
+   "status": "scheduled",
+   "title": "Camel Wide-Leg Trousers Outfit: Chic Petite Work Look",
+   "link": "https://www.amazon.com/dp/B0FFT5J59G?tag=rojhxoxopin-20",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/6804322-file-3139341288417213958.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-05T20:00",
+   "status": "scheduled",
+   "title": "Black Backless Maxi Dress: Vacation Sunset Dinner Outfit",
+   "link": "https://www.amazon.com/dp/B0DKXM6C3P?tag=rojhxoxopin-20",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/6804322-file-6647501256695703877.jpg",
+   "board": "Outfits",
+   "kind": "product"
+  },
+  {
+   "brand": "rojhxoxo",
+   "datetime": "2026-12-06T12:00",
+   "status": "scheduled",
+   "title": "Lake Tahoe Snow Day Outfit Inspiration",
+   "link": null,
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/6804322-file-16715177980796347205.jpg",
+   "board": "Outfits",
+   "kind": "outfit"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-01T23:48",
+   "status": "published",
+   "title": "Linen vs Cotton: Which Fabric Is Better for Summer & Travel?",
+   "link": "https://puroge.com/journal/linen-vs-cotton/",
+   "pin_url": "https://www.pinterest.com/pin/315533517666560304/",
+   "image": "https://static.metricool.com/planner/202612/8298669-file-6717862048505585591.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-02T20:00",
+   "status": "published",
+   "title": "Sustainable Clothing: Why Natural Fibers Like Linen Are Better for You",
+   "link": "https://puroge.com/journal/why-humans-should-wear-sustainable-clothing/",
+   "pin_url": "https://www.pinterest.com/pin/315533517666565840/",
+   "image": "https://static.metricool.com/planner/202612/8298669-file-2440979063137096307.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-03T12:00",
+   "status": "scheduled",
+   "title": "Is Linen Good for Travel? Linen Travel Outfits + Packing Tips",
+   "link": "https://puroge.com/journal/is-linen-good-for-travel/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-1986305715515109301.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-03T20:00",
+   "status": "scheduled",
+   "title": "Are Linen Pants Appropriate for Work? Business Casual Linen Outfit Tips",
+   "link": "https://puroge.com/journal/are-linen-pants-appropriate-for-work/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-1336648831011080145.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-04T12:00",
+   "status": "scheduled",
+   "title": "Best Fabric for Long Flights: What to Wear for Comfortable Travel",
+   "link": "https://puroge.com/journal/best-fabric-for-long-flights/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-7810688565722516542.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-04T20:00",
+   "status": "scheduled",
+   "title": "How to Keep Linen From Wrinkling: Washing, Drying & Packing Tips",
+   "link": "https://puroge.com/journal/how-to-keep-linen-from-wrinkling/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-18405104508966449797.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-05T12:00",
+   "status": "scheduled",
+   "title": "How to Wash Linen So It Lasts Decades: Linen Care Guide",
+   "link": "https://puroge.com/journal/how-to-wash-linen/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-1809882144284280573.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-05T20:00",
+   "status": "scheduled",
+   "title": "Is Linen See-Through? How to Choose the Right Linen Fabric Weight",
+   "link": "https://puroge.com/journal/is-linen-see-through/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-1557799170364036589.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-06T12:00",
+   "status": "scheduled",
+   "title": "Is Polyester Bad for You? What the Research Says About Synthetic Fabric",
+   "link": "https://puroge.com/journal/is-polyester-bad-for-you/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-11117279370337691216.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Purogé",
+   "datetime": "2026-12-06T20:00",
+   "status": "scheduled",
+   "title": "Where Is Linen Made? How to Read European Flax & Made in USA Labels",
+   "link": "https://puroge.com/journal/where-is-linen-made/",
+   "pin_url": null,
+   "image": "https://static.metricool.com/planner/202612/8298669-file-14000456473565608420.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Tibi Mundum",
+   "datetime": "2026-12-02T00:34",
+   "status": "published",
+   "title": "Christmas to New Year's 2026: 4 PTO Days for 10 Days Off",
+   "link": "https://tibimundum.com/guides/christmas-new-year-pto-2026/",
+   "pin_url": "https://www.pinterest.com/pin/267823509088117864/",
+   "image": "https://static.metricool.com/planner/202612/6757880-file-16877578531971358914.png",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "Natal Notes",
+   "datetime": "2026-12-02T11:01",
+   "status": "published",
+   "title": "Vedic Astrology December 2026: Sidereal Transits, Dates and Eclipses",
+   "link": "https://mynatalnotes.com/vedic-astrology/december-2026/",
+   "pin_url": "https://www.pinterest.com/pin/234679830580035837/",
+   "image": "https://static.metricool.com/planner/202612/7263055-file-2723920770150026070.png",
+   "board": "Monthly Predictions",
+   "kind": "article"
+  },
+  {
+   "brand": "Natal Notes",
+   "datetime": "2026-12-02T11:24",
+   "status": "published",
+   "title": "Virgo Gift Ideas: Zodiac Daily Journal With Affirmations, Astrology Christmas Gift for Her Birthday",
+   "link": "https://www.amazon.com/dp/B0C47LHTLR?tag=natalnotes-20",
+   "pin_url": "https://www.pinterest.com/pin/234679830580036886/",
+   "image": null,
+   "board": "Zodiac Journals & Gifts",
+   "kind": "journal"
+  },
+  {
+   "brand": "Natal Notes",
+   "datetime": "2026-12-02T11:31",
+   "status": "published",
+   "title": "Virgo Journal Flip Through: Daily Affirmation Journal for Virgo Women, Self Care Zodiac Gift Idea",
+   "link": "https://www.amazon.com/dp/B0C47LHTLR?tag=natalnotes-20",
+   "pin_url": "https://www.pinterest.com/pin/234679830580037213/",
+   "image": null,
+   "board": "Zodiac Journals & Gifts",
+   "kind": "journal-video"
+  },
+  {
+   "brand": "Natal Notes",
+   "datetime": "2026-12-02T16:12",
+   "status": "published",
+   "title": "Saturn Transit 2027 Vedic Astrology: Saturn in Aries Dates, Sade Sati and Results by Moon Sign",
+   "link": "https://mynatalnotes.com/guides/saturn-transit-2027-aries/",
+   "pin_url": "https://www.pinterest.com/pin/234679830580049455/",
+   "image": "https://static.metricool.com/planner/202612/7263055-file-413692446723059106.png",
+   "board": "Astrology Transits 2026-2028",
+   "kind": "article"
+  },
+  {
+   "brand": "Natal Notes",
+   "datetime": "2026-12-02T19:52",
+   "status": "published",
+   "title": "Virgo Moon Sign Horoscope December 2026: Vedic Astrology Forecast, Key Dates and Sidereal Transits",
+   "link": "https://mynatalnotes.com/sidereal-horoscope/virgo/december-2026/",
+   "pin_url": "https://www.pinterest.com/pin/234679830580056019/",
+   "image": "https://static.metricool.com/planner/202612/7263055-file-15900988930858105686.png",
+   "board": "Monthly Predictions",
+   "kind": "article"
+  }
+ ]
+}
