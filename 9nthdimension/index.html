@@ -120,6 +120,9 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
 #pins .lk{font:12px var(--mono);word-break:break-all}
 #pins .ok{padding:0;color:var(--up);font-size:13px}#pins .bad{color:var(--down);font-size:13px;font-weight:600}
 #pins tr.flag td{background:var(--high-bg)}
+.fixbtn{display:inline-block;white-space:nowrap;font-size:13px;font-weight:600;padding:6px 10px;border-radius:6px;background:#e60023;color:#fff!important;text-decoration:none!important}
+.fixbtn.alt{background:var(--surface);color:var(--fg)!important;border:1px solid var(--line)}
+.fixbtn:hover{filter:brightness(1.08)}
 #pins .bn{font-size:12px;color:var(--muted)}
 </style>
 </head>
@@ -322,6 +325,8 @@ async function liveArticles(snap){
 
 // ---------- Pinterest pins ----------
 const SIGNS=["aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"];
+const PIN_ACCT={"Natal Notes":["natalnotes",7263055],"rojhxoxo":["rojhxoxo",6804322],"Purogé":["puroge82",8298669],"Tibi Mundum":["tibimundum",6757880],"9nth Dimension":["9nthdimension",6498271],"Computatio":["computatio_",6431543],"thatmommatho":["thatmommatho",6431526]};
+const planner=b=>PIN_ACCT[b]?`https://app.metricool.com/planner?blogId=${PIN_ACCT[b][1]}&userId=2323005`:"https://app.metricool.com/planner";
 let PINS={pins:[],brand_tags:{}},JOURNAL_ASIN={},pinScope="brand";
 async function loadPins(){
   const snap=await fetch("pins.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)||{pins:[],brand_tags:{}};
@@ -366,15 +371,17 @@ function drawPins(pick){
   const fmtDT=s=>{const d=new Date(s+":00");return d.toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})};
   const host=l=>{try{const u=new URL(l);const a=(u.pathname.match(/\/dp\/(\w+)/)||[])[1];return a?`amazon · ${a} · tag ${u.searchParams.get("tag")||"none"}`:u.host+u.pathname}catch(e){return l}};
   const label={published:"Live",scheduled:"Scheduled",failed:"Failed",logged:"Posted (log)"};
-  $("#pins").innerHTML=list.length?`<table><thead><tr><th>When</th><th>Status</th><th></th><th>Pin</th><th>Links to</th><th>Check</th></tr></thead><tbody>${list.map(p=>`
+  $("#pins").innerHTML=list.length?`<table><thead><tr><th>When</th><th>Status</th><th></th><th>Pin</th><th>Links to</th><th>Check</th><th>Fix it</th></tr></thead><tbody>${list.map(p=>`
     <tr class="${p.issues.length?"flag":""}"><td class="t">${esc(fmtDT(p.datetime))}</td>
       <td><span class="st ${p.status}">${label[p.status]||esc(p.status)}</span></td>
       <td>${p.image?`<a href="${esc(p.pin_url||p.image)}"><img class="thumb" src="${esc(p.image)}" alt="" loading="lazy"></a>`:`<span class="vid">${/video/.test(p.kind||"")?"video":"no preview"}</span>`}</td>
       <td>${pinScope!=="brand"?`<div class="bn">${esc(p.brand)}</div>`:""}${p.pin_url?`<a href="${esc(p.pin_url)}">${esc(p.title)}</a>`:esc(p.title)}${p.board?`<div class="bn">${esc(p.board)}</div>`:""}</td>
       <td>${p.link?`<a class="lk" href="${esc(p.link)}">${esc(host(p.link))}</a>`:`<span class="bn">—</span>`}</td>
-      <td>${p.issues.length?p.issues.map(i=>`<div class="bad">${esc(i)}</div>`).join(""):`<span class="ok">✓ Looks right</span>`}</td></tr>`).join("")}</tbody></table>`
+      <td>${p.issues.length?p.issues.map(i=>`<div class="bad">${esc(i)}</div>`).join(""):`<span class="ok">✓ Looks right</span>`}</td>
+      <td>${p.pin_url?`<a class="fixbtn" href="${esc(p.pin_url)}" target="_blank" rel="noopener">Open on Pinterest</a>`:`<a class="fixbtn alt" href="${esc(planner(p.brand))}" target="_blank" rel="noopener" title="Not on Pinterest yet: edit the scheduled pin in Metricool">Edit in Metricool</a>`}</td></tr>`).join("")}</tbody></table>`
     :`<div style="padding:18px;color:var(--muted)">${pinScope==="issues"?"No pins need checking.":"No Pinterest pins for "+esc(pick)+" in this window."}</div>`;
-  $("#pinsNote").textContent=`Pins from Metricool, last checked ${when(PINS.generated)}. Natal Notes' upcoming pins update live from its pin log on Refresh. Click a pin title to open it on Pinterest, or the link to open the product. Natal Notes journal links are checked against the 12 journal ASINs on mynatalnotes.com.`;
+  const acct=PIN_ACCT[pick];
+  $("#pinsNote").innerHTML=(pinScope==="brand"&&acct?`<a href="https://www.pinterest.com/${acct[0]}/" target="_blank" rel="noopener">${esc(pick)} on Pinterest (@${acct[0]})</a> · `:"")+esc(`Pins from Metricool, last checked ${when(PINS.generated)}. Natal Notes' upcoming pins update live from its pin log on Refresh. Click a pin title to open it on Pinterest, or the link to open the product. Natal Notes journal links are checked against the 12 journal ASINs on mynatalnotes.com. Live pins: "Open on Pinterest", then the ⋯ menu → Edit Pin to change the link. Scheduled pins aren't on Pinterest yet, so "Edit in Metricool" opens that brand's planner.`);
 }
 document.addEventListener("click",e=>{const b=e.target.closest(".seg button");if(!b)return;pinScope=b.dataset.scope;
   document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawPins($("#brandSel").value)});
