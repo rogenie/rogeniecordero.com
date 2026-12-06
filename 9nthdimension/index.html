@@ -103,6 +103,18 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
 .net .lab{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .net .f{font:500 26px/1.2 var(--mono);display:block;margin-top:2px}
 .net .h{font-size:12px;color:var(--muted)}
+.trends{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;padding:14px}
+.tcard{border:1px solid var(--line);border-radius:8px;background:var(--surface);display:flex;flex-direction:column;overflow:hidden}
+.tcard .tt{display:grid;grid-template-columns:72px 1fr;gap:10px;padding:12px}
+.tcard img,.tcard .noimg{width:72px;height:96px;object-fit:cover;border-radius:6px;background:var(--sunk)}
+.tcard .pl{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.tcard .pl.YouTube{color:#c4302b}.tcard .pl.TikTok{color:var(--fg)}.tcard .pl.Instagram{color:#c13584}
+.tcard .hk{font-weight:600;line-height:1.3;margin:2px 0 4px;display:block}
+.tcard .x{font:500 13px var(--mono);color:var(--up)}
+.tcard .by{font-size:12px;color:var(--muted)}
+.tcard details{border-top:1px solid var(--line);padding:8px 12px;font-size:13px;background:var(--sunk)}
+.tcard summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.tcard details p{margin:6px 0 2px}
 [hidden]{display:none!important}
 .refresh{font:600 15px var(--body);color:#fff;background:var(--accent);border:0;border-radius:8px;padding:10px 18px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
 .refresh:hover{filter:brightness(1.1)}.refresh:disabled{opacity:.6;cursor:progress}
@@ -162,6 +174,12 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
   <section>
     <div class="sechead"><h2>Social following</h2><span class="muted" style="font-size:13px">Followers now · change over 7 and 30 days</span></div>
     <div class="panel" id="social" style="overflow:hidden"></div>
+  </section>
+
+  <section id="trendSec">
+    <div class="sechead"><h2>Trending in this niche</h2><span class="muted" style="font-size:13px" id="trendHead"></span></div>
+    <div class="panel" id="trends"></div>
+    <div class="muted" style="font-size:12px" id="trendNote"></div>
   </section>
 
   <section id="pinsSec">
@@ -386,6 +404,29 @@ function drawPins(pick){
 document.addEventListener("click",e=>{const b=e.target.closest(".seg button");if(!b)return;pinScope=b.dataset.scope;
   document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawPins($("#brandSel").value)});
 
+// ---------- Trending (viral outliers per niche) ----------
+const TREND_RUN="https://github.com/rogenie/rogeniecordero.com/actions/workflows/trends.yml";
+let TRENDS=null;
+async function loadTrends(){TRENDS=await fetch("trends.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)}
+function drawTrends(pick){
+  const t=TRENDS&&TRENDS.brands&&TRENDS.brands[pick];
+  const run=`<a href="${TREND_RUN}" target="_blank" rel="noopener">Refresh trends</a>`;
+  if(!t){$("#trendHead").innerHTML=run;$("#trends").innerHTML=`<div style="padding:18px;color:var(--muted)">No trend scan for ${esc(pick)} yet.</div>`;$("#trendNote").textContent="";return}
+  $("#trendHead").innerHTML=`${esc(t.niche)} · ${run}`;
+  const on=Object.entries(TRENDS.sources||{});
+  $("#trends").innerHTML=t.posts.length?`<div class="trends">${t.posts.map(p=>`
+    <div class="tcard"><div class="tt">
+      ${p.thumb?`<a href="${esc(p.url)}" target="_blank" rel="noopener"><img src="${esc(p.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>`:`<span class="noimg"></span>`}
+      <div><div class="pl ${esc(p.platform)}">${esc(p.format)}</div>
+        <a class="hk" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.hook||p.title)}</a>
+        <div class="x">${esc(p.score)}× usual · ${fmt(p.views)} views</div>
+        <div class="by">${esc(p.creator)} · ${esc(md(p.published.slice(0,10)))}</div></div></div>
+      <details><summary>Why it works · make our version</summary>
+        <p><b>Why it's working:</b> ${esc(p.why)}</p><p><b>Our version:</b> ${esc(p.brief)}</p></details></div>`).join("")}</div>`
+    :`<div style="padding:18px;color:var(--muted)">${on.some(([k,v])=>v==="on")?`No outliers found for ${esc(pick)} in the last ${TRENDS.window_days} days. Try broader search phrases in _hub/trend_niches.json.`:`The trend scanner hasn't run with a data source yet.`}</div>`;
+  $("#trendNote").innerHTML=`Last scan ${esc(when(TRENDS.generated))} · posts from the last ${TRENDS.window_days} days doing at least 3× better than their creator usually does. Sources: ${on.map(([k,v])=>`${esc(k)} ${v==="on"?"✓":"("+esc(v)+")"}`).join(" · ")}. Searches: ${esc(t.searches.join(", "))}. "Refresh trends" opens GitHub; press "Run workflow" and reload this page in about 3 minutes.`+(TRENDS.errors&&TRENDS.errors.length?` <span class="err">${TRENDS.errors.length} source error(s) in the last scan.</span>`:"");
+}
+
 let snapAt="";
 async function load(){
   const btn=$("#refresh");btn.disabled=true;btn.lastChild.textContent=" Refreshing…";
@@ -395,7 +436,7 @@ async function load(){
   const s2=soc||{brands:[],problems:[]};
   snapAt=snap?snap.generated:"";
   render(snap||{streams:[]},s2);
-  const [art]=await Promise.all([liveArticles(snap||{streams:[]}),loadPins()]);
+  const [art]=await Promise.all([liveArticles(snap||{streams:[]}),loadPins(),loadTrends()]);
   render(art,s2);
   btn.disabled=false;btn.lastChild.textContent=" Refresh";
 }
@@ -491,6 +532,7 @@ function render(art,soc){
     if(gg)document.querySelectorAll("#streams .vc[data-u]").forEach(async el=>{const pth=pagePath(gg,el.dataset.u);if(!pth)return;
       const v=await gcCount(gg.code,pth);if(pick===me2&&v!=null)el.textContent=fmt(v)+" views"});
     drawPins(pick);
+    drawTrends(pick);
   }
   drawBrand();
 

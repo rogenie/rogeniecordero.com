@@ -1,0 +1,17 @@
+{
+  "_about": "One entry per brand. 'niche' is shown on the dashboard. 'youtube' are search phrases (YouTube Shorts). 'hashtags' feed TikTok and Instagram Reels (only when APIFY_TOKEN is set). Edit freely.",
+  "brands": {
+    "9nth Dimension": {"niche": "Bible history, mysteries and faith", "youtube": ["bible mysteries", "book of enoch", "bible history explained"], "hashtags": ["biblehistory", "christiantiktok", "bibletok"]},
+    "Natal Notes": {"niche": "Vedic and sidereal astrology", "youtube": ["vedic astrology", "sidereal astrology", "rahu ketu"], "hashtags": ["vedicastrology", "astrologytiktok", "siderealastrology"]},
+    "ÆTAS": {"niche": "Anti-aging for women: hair, skin, longevity", "youtube": ["hair loss women", "anti aging skincare over 40", "longevity tips"], "hashtags": ["hairlosswomen", "antiaging", "longevity"]},
+    "Tibi Mundum": {"niche": "Travel itineraries and PTO hacks", "youtube": ["travel itinerary", "pto hack long weekend", "japan itinerary"], "hashtags": ["travelitinerary", "ptohack", "traveltips"]},
+    "Computatio": {"niche": "Small-business bookkeeping and taxes", "youtube": ["small business bookkeeping", "self employed taxes", "bookkeeping tips"], "hashtags": ["bookkeeping", "smallbusinesstips", "taxtips"]},
+    "BookByte": {"niche": "AI and spreadsheets for bookkeeping", "youtube": ["chatgpt bookkeeping", "excel tips accounting", "google sheets budget"], "hashtags": ["exceltips", "chatgpttips", "accountingtok"]},
+    "Purogé": {"niche": "Linen and non-toxic natural-fabric clothing", "youtube": ["linen outfit", "non toxic clothing", "natural fabrics"], "hashtags": ["linenstyle", "nontoxicliving", "slowfashion"]},
+    "Pinoy Mobile Mechanic": {"niche": "Car repair tips and mobile mechanic work", "youtube": ["car repair tips", "mobile mechanic", "brake noise fix"], "hashtags": ["mechaniclife", "cartips", "mobilemechanic"]},
+    "Intelligentia Antiqua": {"niche": "AI explained for beginners", "youtube": ["ai explained simply", "ai scams voice clone", "how to use chatgpt beginners"], "hashtags": ["aiexplained", "aitips", "techforseniors"]},
+    "Satsplain": {"niche": "Bitcoin and crypto for beginners", "youtube": ["bitcoin explained", "crypto for beginners", "crypto scams"], "hashtags": ["bitcoin", "cryptoforbeginners", "bitcoineducation"]},
+    "rojhxoxo": {"niche": "Petite fashion, OOTD and beauty", "youtube": ["petite fashion", "ootd ideas", "press on nails"], "hashtags": ["petitefashion", "ootd", "pressonnails"]},
+    "thatmommatho": {"niche": "Mom life and parenting", "youtube": ["mom life", "parenting hacks", "toddler mom"], "hashtags": ["momlife", "momtok", "parentinghacks"]}
+  }
+}

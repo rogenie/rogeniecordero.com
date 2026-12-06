@@ -1,0 +1,180 @@
+{
+ "generated": "2026-12-06T22:52+00:00",
+ "window_days": 14,
+ "sources": {
+  "YouTube": "off: add the YOUTUBE_API_KEY secret",
+  "TikTok": "off: needs the APIFY_TOKEN secret (paid)",
+  "Instagram": "off: needs the APIFY_TOKEN secret (paid)"
+ },
+ "errors": [],
+ "brands": {
+  "9nth Dimension": {
+   "niche": "Bible history, mysteries and faith",
+   "searches": [
+    "bible mysteries",
+    "book of enoch",
+    "bible history explained"
+   ],
+   "hashtags": [
+    "biblehistory",
+    "christiantiktok",
+    "bibletok"
+   ],
+   "posts": []
+  },
+  "Natal Notes": {
+   "niche": "Vedic and sidereal astrology",
+   "searches": [
+    "vedic astrology",
+    "sidereal astrology",
+    "rahu ketu"
+   ],
+   "hashtags": [
+    "vedicastrology",
+    "astrologytiktok",
+    "siderealastrology"
+   ],
+   "posts": []
+  },
+  "ÆTAS": {
+   "niche": "Anti-aging for women: hair, skin, longevity",
+   "searches": [
+    "hair loss women",
+    "anti aging skincare over 40",
+    "longevity tips"
+   ],
+   "hashtags": [
+    "hairlosswomen",
+    "antiaging",
+    "longevity"
+   ],
+   "posts": []
+  },
+  "Tibi Mundum": {
+   "niche": "Travel itineraries and PTO hacks",
+   "searches": [
+    "travel itinerary",
+    "pto hack long weekend",
+    "japan itinerary"
+   ],
+   "hashtags": [
+    "travelitinerary",
+    "ptohack",
+    "traveltips"
+   ],
+   "posts": []
+  },
+  "Computatio": {
+   "niche": "Small-business bookkeeping and taxes",
+   "searches": [
+    "small business bookkeeping",
+    "self employed taxes",
+    "bookkeeping tips"
+   ],
+   "hashtags": [
+    "bookkeeping",
+    "smallbusinesstips",
+    "taxtips"
+   ],
+   "posts": []
+  },
+  "BookByte": {
+   "niche": "AI and spreadsheets for bookkeeping",
+   "searches": [
+    "chatgpt bookkeeping",
+    "excel tips accounting",
+    "google sheets budget"
+   ],
+   "hashtags": [
+    "exceltips",
+    "chatgpttips",
+    "accountingtok"
+   ],
+   "posts": []
+  },
+  "Purogé": {
+   "niche": "Linen and non-toxic natural-fabric clothing",
+   "searches": [
+    "linen outfit",
+    "non toxic clothing",
+    "natural fabrics"
+   ],
+   "hashtags": [
+    "linenstyle",
+    "nontoxicliving",
+    "slowfashion"
+   ],
+   "posts": []
+  },
+  "Pinoy Mobile Mechanic": {
+   "niche": "Car repair tips and mobile mechanic work",
+   "searches": [
+    "car repair tips",
+    "mobile mechanic",
+    "brake noise fix"
+   ],
+   "hashtags": [
+    "mechaniclife",
+    "cartips",
+    "mobilemechanic"
+   ],
+   "posts": []
+  },
+  "Intelligentia Antiqua": {
+   "niche": "AI explained for beginners",
+   "searches": [
+    "ai explained simply",
+    "ai scams voice clone",
+    "how to use chatgpt beginners"
+   ],
+   "hashtags": [
+    "aiexplained",
+    "aitips",
+    "techforseniors"
+   ],
+   "posts": []
+  },
+  "Satsplain": {
+   "niche": "Bitcoin and crypto for beginners",
+   "searches": [
+    "bitcoin explained",
+    "crypto for beginners",
+    "crypto scams"
+   ],
+   "hashtags": [
+    "bitcoin",
+    "cryptoforbeginners",
+    "bitcoineducation"
+   ],
+   "posts": []
+  },
+  "rojhxoxo": {
+   "niche": "Petite fashion, OOTD and beauty",
+   "searches": [
+    "petite fashion",
+    "ootd ideas",
+    "press on nails"
+   ],
+   "hashtags": [
+    "petitefashion",
+    "ootd",
+    "pressonnails"
+   ],
+   "posts": []
+  },
+  "thatmommatho": {
+   "niche": "Mom life and parenting",
+   "searches": [
+    "mom life",
+    "parenting hacks",
+    "toddler mom"
+   ],
+   "hashtags": [
+    "momlife",
+    "momtok",
+    "parentinghacks"
+   ],
+   "posts": []
+  }
+ }
+}

@@ -15,3 +15,9 @@ Brand partnerships: https://rogeniecordero.com/brands/
 - `9nthdimension/social.json` — follower history and social-post problems from Metricool.
 
 No scheduled refresh. The Refresh button on the page re-reads every public article calendar (live from GitHub) and the GoatCounter visit counts in the browser. Followers, social-post problems and Tibi Mundum's articles (private repo) update when Claude is asked to refresh the dashboard. All older per-brand dashboards were retired on 2026-11-22.
+
+## Trending (viral trend tracker)
+
+- `9nthdimension/trends.json` — outlier posts per brand niche, shown in each brand's "Trending in this niche" section. Built by `_hub/collect_trends.py` from the searches and hashtags in `_hub/trend_niches.json`.
+- Runs only by hand in GitHub Actions: workflow "Refresh trends" (`.github/workflows/trends.yml`), no schedule. The dashboard links to it.
+- Secrets: `YOUTUBE_API_KEY` (free YouTube Data API key) turns on YouTube Shorts. `APIFY_TOKEN` turns on TikTok and Instagram Reels, which are paid per result; the optional repo variable `APIFY_MAX_USD` caps each scraper run (default $1.00). Do not add `APIFY_TOKEN` without Rogenie's OK on the spend.
