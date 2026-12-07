@@ -6,16 +6,7 @@
   "TikTok": "on",
   "Instagram": "on"
  },
- "errors": [
-  "BookByte · YouTube: HTTP Error 429: Too Many Requests",
-  "Purogé · YouTube: HTTP Error 429: Too Many Requests",
-  "Computatio · YouTube: HTTP Error 429: Too Many Requests",
-  "Pinoy Mobile Mechanic · YouTube: HTTP Error 429: Too Many Requests",
-  "Intelligentia Antiqua · YouTube: HTTP Error 429: Too Many Requests",
-  "Satsplain · YouTube: HTTP Error 429: Too Many Requests",
-  "rojhxoxo · YouTube: HTTP Error 429: Too Many Requests",
-  "thatmommatho · YouTube: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "brands": {
   "9nth Dimension": {
    "niche": "Bible history, mysteries and faith",
@@ -113,7 +104,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@graceinframe/video/7712267156485901598",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@graceinframe",
      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oMoBDfwlEEcVQiegRArAFC8OIuR3AA82AEVA2g~tplv-tiktokx-origin.image?dr=14575&x-expires=1796778000&x-signature=9%2FiRZjJd5nGKBjO%2FB67m8%2BxmYQk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
      "views": 258400,
@@ -125,7 +116,7 @@
      "published": "2026-11-26T00:15+00:00",
      "format": "TikTok, 31s",
      "why": "36× the creator's follower count · 258K views in 11 days",
-     "brief": "Film a 31-second vertical video for 9nth Dimension on the same idea, told from our angle (Bible history, mysteries and faith). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 31-second vertical video for 9nth Dimension on the same idea, told from our angle (Bible history, mysteries and faith). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "YouTube",
@@ -232,7 +223,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@saige_faith/video/7706317951439359263",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@saige_faith",
      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oEmvEfqGDEPqF8XEikErlJQt8BVQlCqAieRSdA~tplv-tiktokx-origin.image?dr=14575&x-expires=1796778000&x-signature=e%2F6qql0tRdgyQSPuYaJD3VBzB6o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
      "views": 704800,
@@ -244,7 +235,7 @@
      "published": "2026-11-09T23:29+00:00",
      "format": "TikTok, 8s",
      "why": "17× the creator's follower count · 705K views in 27 days",
-     "brief": "Film a 8-second vertical video for 9nth Dimension on the same idea, told from our angle (Bible history, mysteries and faith). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 8-second vertical video for 9nth Dimension on the same idea, told from our angle (Bible history, mysteries and faith). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",
@@ -1656,7 +1647,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@car.hack.daily1/video/7715163204367715606",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@car.hack.daily1",
      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oAAEEUrKEFABPECgIR6DkMJdcMxKPhrRXFffBB~tplv-tiktokx-origin.image?dr=14575&x-expires=1796778000&x-signature=Qe52mvzBUPFM51AwJ0EsD4Ry%2Bjc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
      "views": 162200,
@@ -1668,7 +1659,7 @@
      "published": "2026-12-03T19:33+00:00",
      "format": "TikTok, 31s",
      "why": "303× the creator's follower count · 162K views in 3 days",
-     "brief": "Film a 31-second vertical video for Pinoy Mobile Mechanic on the same idea, told from our angle (Car repair tips and mobile mechanic work). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 31-second vertical video for Pinoy Mobile Mechanic on the same idea, told from our angle (Car repair tips and mobile mechanic work). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",
@@ -2087,7 +2078,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@insentos.exe/video/7715397060756868374",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@insentos.exe",
      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/og7AnLeIrAJMWLfIQID6jfATsWEdLgIxGdwSmS~tplv-tiktokx-origin.image?dr=14575&x-expires=1796778000&x-signature=6Hu0l5dVWeeNEW40daK1HVfhRSY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
      "views": 313400,
@@ -2099,7 +2090,7 @@
      "published": "2026-12-04T10:41+00:00",
      "format": "TikTok, 29s",
      "why": "61× the creator's follower count · 313K views in 3 days",
-     "brief": "Film a 29-second vertical video for Satsplain on the same idea, told from our angle (Bitcoin and crypto for beginners). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 29-second vertical video for Satsplain on the same idea, told from our angle (Bitcoin and crypto for beginners). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",
@@ -2144,7 +2135,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@marcus.leistikow/video/7715782756818554151",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@marcus.leistikow",
      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/os3wDrfBmE6PRwrEY92sAEgfTC4AUivAiAAGIQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1796778000&x-signature=4LjBGgb2m6s%2BX6oOqQckxP5tNjg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
      "views": 43100,
@@ -2156,7 +2147,7 @@
      "published": "2026-12-05T11:37+00:00",
      "format": "TikTok, 43s",
      "why": "15× the creator's follower count · 43K views in 2 days",
-     "brief": "Film a 43-second vertical video for Satsplain on the same idea, told from our angle (Bitcoin and crypto for beginners). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 43-second vertical video for Satsplain on the same idea, told from our angle (Bitcoin and crypto for beginners). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",
@@ -2216,7 +2207,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@nailsbyalice22/video/7714381339339934989",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@nailsbyalice22",
      "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ogn7ks0bIrhfALfgSCIQlAOekhKOFUGYRggeGc~tplv-tiktokx-origin.image?dr=9636&x-expires=1796778000&x-signature=LcWCz3j5gqWNNN0oMBQ77Aj5Mmk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "views": 1300000,
@@ -2228,14 +2219,14 @@
      "published": "2026-12-01T16:59+00:00",
      "format": "TikTok, 7s",
      "why": "200× the creator's follower count · 1.3M views in 5 days",
-     "brief": "Film a 7-second vertical video for rojhxoxo on the same idea, told from our angle (Petite fashion, OOTD and beauty). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 7-second vertical video for rojhxoxo on the same idea, told from our angle (Petite fashion, OOTD and beauty). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@jennifer.barton33/video/7711248802497187086",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@jennifer.barton33",
      "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIBI0e7DeAFjGifQBnxIAXCk3HBLQB60WRgExo~tplv-tiktokx-origin.image?dr=9636&x-expires=1796778000&x-signature=xgPkMcm%2FcefeXUbYd7wx8Yc6C5I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "views": 167600,
@@ -2247,7 +2238,7 @@
      "published": "2026-11-23T06:24+00:00",
      "format": "TikTok, 10s",
      "why": "184× the creator's follower count · 168K views in 14 days",
-     "brief": "Film a 10-second vertical video for rojhxoxo on the same idea, told from our angle (Petite fashion, OOTD and beauty). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 10-second vertical video for rojhxoxo on the same idea, told from our angle (Petite fashion, OOTD and beauty). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",
@@ -2273,7 +2264,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@uzy14066dg6/video/7707583247739424013",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@uzy14066dg6",
      "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ogfF1aek7EHF0MYEAIMAgAA5nrxAjVGfDEr2ED~tplv-tiktokx-origin.image?dr=9636&x-expires=1796778000&x-signature=wOehlIImmFknUKhIJ5xA62BpG0A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "views": 3100000,
@@ -2285,7 +2276,7 @@
      "published": "2026-11-13T22:40+00:00",
      "format": "TikTok, 10s",
      "why": "63× the creator's follower count · 3.1M views in 23 days",
-     "brief": "Film a 10-second vertical video for rojhxoxo on the same idea, told from our angle (Petite fashion, OOTD and beauty). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 10-second vertical video for rojhxoxo on the same idea, told from our angle (Petite fashion, OOTD and beauty). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",
@@ -2459,7 +2450,7 @@
      "platform_label": "TikTok",
      "url": "https://www.tiktok.com/@family.growth.guide/video/7713530209760185630",
      "title": "",
-     "hook": "",
+     "hook": "(no caption, watch the video)",
      "creator": "@family.growth.guide",
      "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/okYIbcDyFuPKF7XnSjfmAC3IYzYIQqBfAWfGLE~tplv-tiktokx-origin.image?dr=9636&x-expires=1796778000&x-signature=gVOR5WhIUOylNszVrKzSGkbqBpU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "views": 861600,
@@ -2471,7 +2462,7 @@
      "published": "2026-11-29T09:56+00:00",
      "format": "TikTok, 46s",
      "why": "726× the creator's follower count · 862K views in 8 days",
-     "brief": "Film a 46-second vertical video for thatmommatho on the same idea, told from our angle (Mom life and parenting). Open with the hook in your own words: \"\". Keep their structure and length, and end by pointing viewers to our next post."
+     "brief": "Film a 46-second vertical video for thatmommatho on the same idea, told from our angle (Mom life and parenting). Open with the hook in your own words: \"(your own hook)\". Keep their structure and length, and end by pointing viewers to our next post."
     },
     {
      "platform": "TikTok",

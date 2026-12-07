@@ -27,7 +27,7 @@ TOP = int(os.environ.get("TREND_TOP", "8"))
 YT_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 APIFY = os.environ.get("APIFY_TOKEN", "").strip()
 APIFY_MAX = os.environ.get("APIFY_MAX_USD", "1.00")
-PER_TAG = int(os.environ.get("APIFY_PER_HASHTAG", "30"))
+PER_TAG = int(os.environ.get("APIFY_PER_HASHTAG", "15"))
 MIN_VIEWS = int(os.environ.get("TREND_MIN_VIEWS", "10000"))
 MIN_SCORE = float(os.environ.get("TREND_MIN_SCORE", "3"))  # at least 3x the creator's usual
 
@@ -43,6 +43,7 @@ def hook_of(text):
     t = re.sub(r"\s+", " ", (text or "")).strip()
     t = re.sub(r"(#\w+\s*)+$", "", t).strip()
     first = re.split(r"(?<=[.!?])\s|\n", t)[0]
+    first = first or "(no caption, watch the video)"
     return (first[:117] + "…") if len(first) > 120 else first
 
 
