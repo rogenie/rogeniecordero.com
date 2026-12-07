@@ -75,10 +75,36 @@ def finish(p, brand, niche):
     p["format"] = f'{p["platform_label"]}' + (f', {p["duration"]}s' if p.get("duration") else "")
     p["why"] = (f'{p["score"]:.0f}× {p["baseline_label"]} · {short_num(p["views"])} views in '
                 f'{"under a day" if days < 1 else f"{days:.0f} days"}')
-    p["brief"] = (f'Film a {p["duration"] or 30}-second vertical video for {brand} on the same idea, '
-                  f'told from our angle ({niche}). Open with the hook in your own words: '
-                  f'"{p["hook"]}". Keep their structure and length, and end by pointing viewers to our next post.')
+    snd = p.get("sound")
+    trend_sound = snd and not snd["original"]
+    p["film"] = (f'{p["duration"] or 15}s vertical clip on the same idea for {brand}'
+                 + (", no voiceover: film silent and add the sound in the app" if trend_sound else
+                    ", with your own voice or on-screen text"))
+    p["onscreen"] = p["hook"]
+    p["brief"] = p["film"]
     return p
+
+
+def slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", (t or "").lower()).strip("-") or "sound"
+
+
+def tiktok_sound(it):
+    m = it.get("musicMeta") or {}
+    name, mid = m.get("musicName"), m.get("musicId")
+    if not name:
+        return None
+    return {"name": name, "artist": m.get("musicAuthor"), "original": bool(m.get("musicOriginal")),
+            "url": f"https://www.tiktok.com/music/{slug(name)}-{mid}" if mid else None}
+
+
+def ig_sound(it):
+    m = it.get("musicInfo") or {}
+    name, aid = m.get("song_name"), m.get("audio_id")
+    if not name:
+        return None
+    return {"name": name, "artist": m.get("artist_name"), "original": bool(m.get("uses_original_audio")),
+            "url": f"https://www.instagram.com/reels/audio/{aid}/" if aid else None}
 
 
 # ---------------- YouTube ----------------
@@ -150,7 +176,7 @@ def tiktok(brand, cfg):
                     "thumb": (it.get("videoMeta") or {}).get("coverUrl"), "views": plays,
                     "likes": it.get("diggCount") or 0, "duration": (it.get("videoMeta") or {}).get("duration"),
                     "baseline": fans, "baseline_label": "the creator's follower count",
-                    "score": round(plays / max(fans, 100), 1), "published_dt": dt})
+                    "score": round(plays / max(fans, 100), 1), "published_dt": dt, "sound": tiktok_sound(it)})
     return out
 
 
@@ -181,7 +207,7 @@ def instagram(brand, cfg):
                     "thumb": it.get("displayUrl"), "views": plays, "likes": it.get("likesCount") or 0,
                     "duration": round(it["videoDuration"]) if it.get("videoDuration") else None,
                     "baseline": round(med), "baseline_label": "the typical reel in this niche",
-                    "score": round(plays / med, 1), "published_dt": dt})
+                    "score": round(plays / med, 1), "published_dt": dt, "sound": ig_sound(it)})
     return out
 
 

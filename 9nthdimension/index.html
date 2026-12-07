@@ -112,6 +112,7 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
 .tcard .hk{font-weight:600;line-height:1.3;margin:2px 0 4px;display:block}
 .tcard .x{font:500 13px var(--mono);color:var(--up)}
 .tcard .by{font-size:12px;color:var(--muted)}
+.tcard .brf{border-top:1px solid var(--line);padding:10px 12px;font-size:13px;background:var(--sunk);display:flex;flex-direction:column;gap:4px}
 .tcard details{border-top:1px solid var(--line);padding:8px 12px;font-size:13px;background:var(--sunk)}
 .tcard summary{cursor:pointer;font-weight:600;color:var(--accent)}
 .tcard details p{margin:6px 0 2px}
@@ -421,8 +422,10 @@ function drawTrends(pick){
         <a class="hk" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.hook||p.title)}</a>
         <div class="x">${esc(p.score)}× usual · ${fmt(p.views)} views</div>
         <div class="by">${esc(p.creator)} · ${esc(md(p.published.slice(0,10)))}</div></div></div>
-      <details><summary>Why it works · make our version</summary>
-        <p><b>Why it's working:</b> ${esc(p.why)}</p><p><b>Our version:</b> ${esc(p.brief)}</p></details></div>`).join("")}</div>`
+      <div class="brf"><div><b>Film:</b> ${esc(p.film||p.brief)}</div>
+        <div><b>On-screen hook:</b> “${esc(p.onscreen||p.hook)}”</div>
+        <div><b>Sound:</b> ${p.sound?`${p.sound.url?`<a href="${esc(p.sound.url)}" target="_blank" rel="noopener">${esc(p.sound.name)}</a>`:esc(p.sound.name)}${p.sound.artist?` · ${esc(p.sound.artist)}`:""}${p.sound.original?' <span class="by">(creator\'s own audio)</span>':""}`:p.platform==="YouTube"?'<span class="by">not listed by YouTube, open the video</span>':'<span class="by">not in the scan yet, shows after the next Refresh trends</span>'}</div>
+        <div class="by">${esc(p.why)}</div></div></div>`).join("")}</div>`
     :`<div style="padding:18px;color:var(--muted)">${on.some(([k,v])=>v==="on")?`No outliers found for ${esc(pick)} in the last ${TRENDS.window_days} days. Try broader search phrases in _hub/trend_niches.json.`:`The trend scanner hasn't run with a data source yet.`}</div>`;
   $("#trendNote").innerHTML=`Last scan ${esc(when(TRENDS.generated))} · posts from the last ${TRENDS.window_days} days doing at least 3× better than their creator usually does. Sources: ${on.map(([k,v])=>`${esc(k)} ${v==="on"?"✓":"("+esc(v)+")"}`).join(" · ")}. Searches: ${esc(t.searches.join(", "))}. "Refresh trends" opens GitHub; press "Run workflow" and reload this page in about 3 minutes.`+(TRENDS.errors&&TRENDS.errors.length?` <span class="err">${TRENDS.errors.length} source error(s) in the last scan.</span>`:"");
 }
