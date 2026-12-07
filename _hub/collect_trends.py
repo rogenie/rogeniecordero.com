@@ -28,6 +28,7 @@ YT_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 APIFY = os.environ.get("APIFY_TOKEN", "").strip()
 APIFY_MAX = os.environ.get("APIFY_MAX_USD", "1.00")
 PER_TAG = int(os.environ.get("APIFY_PER_HASHTAG", "30"))
+MIN_VIEWS = int(os.environ.get("TREND_MIN_VIEWS", "10000"))
 MIN_SCORE = float(os.environ.get("TREND_MIN_SCORE", "3"))  # at least 3x the creator's usual
 
 
@@ -43,6 +44,15 @@ def hook_of(text):
     t = re.sub(r"(#\w+\s*)+$", "", t).strip()
     first = re.split(r"(?<=[.!?])\s|\n", t)[0]
     return (first[:117] + "…") if len(first) > 120 else first
+
+
+def english(sn):
+    """Keep English posts: trust YouTube's language tag when set, else reject mostly non-Latin titles."""
+    lang = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+    if lang and not lang.startswith("en"):
+        return False
+    letters = [c for c in sn.get("title", "") if c.isalpha()]
+    return not letters or sum(c.isascii() for c in letters) / len(letters) > 0.8
 
 
 def iso_dur(s):
@@ -100,7 +110,7 @@ def youtube(brand, cfg):
         views = int(st.get("viewCount") or 0)
         dur = iso_dur(v["contentDetails"].get("duration"))
         base = chans.get(sn["channelId"])
-        if views < 20000 or not base or (dur and dur > 180):
+        if views < MIN_VIEWS or not base or (dur and dur > 180) or not english(sn):
             continue
         out.append({"platform": "YouTube", "platform_label": "YouTube Short",
                     "url": f'https://www.youtube.com/shorts/{v["id"]}', "title": sn["title"], "hook": hook_of(sn["title"]),
@@ -128,7 +138,7 @@ def tiktok(brand, cfg):
     for it in items:
         plays, fans = it.get("playCount") or 0, (it.get("authorMeta") or {}).get("fans") or 0
         ts = it.get("createTime")
-        if not ts or plays < 20000:
+        if not ts or plays < MIN_VIEWS:
             continue
         dt = datetime.fromtimestamp(int(ts), timezone.utc)
         if age_days(dt) > DAYS * 2:
@@ -161,7 +171,7 @@ def instagram(brand, cfg):
     med = statistics.median(r[0] for r in rows) or 1
     out = []
     for plays, dt, it in rows:
-        if plays < 20000:
+        if plays < MIN_VIEWS:
             continue
         cap = it.get("caption") or ""
         out.append({"platform": "Instagram", "platform_label": "Instagram Reel",
