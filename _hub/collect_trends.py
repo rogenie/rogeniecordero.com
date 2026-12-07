@@ -190,8 +190,9 @@ def main():
                "Instagram": "on" if APIFY else "off: needs the APIFY_TOKEN secret (paid)"}
     fns = {"YouTube": youtube if YT_KEY else None, "TikTok": tiktok if APIFY else None,
            "Instagram": instagram if APIFY else None}
-    brands, errors = {}, []
-    for brand, cfg in CFG.items():
+    errors = []
+
+    def scan(brand, cfg):
         posts = []
         for plat, fn in fns.items():
             if not fn:
@@ -212,9 +213,14 @@ def main():
                 keep.append(p)
             posts += keep[:TOP]
         posts.sort(key=lambda p: (-p["score"], -p["views"]))
-        brands[brand] = {"niche": cfg["niche"], "searches": cfg["youtube"], "hashtags": cfg["hashtags"],
-                         "posts": [finish(p, brand, cfg["niche"]) for p in posts]}
         print(f"{brand}: {len(posts)} outliers", file=sys.stderr)
+        return {"niche": cfg["niche"], "searches": cfg["youtube"], "hashtags": cfg["hashtags"],
+                "posts": [finish(p, brand, cfg["niche"]) for p in posts]}
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        futs = {b: ex.submit(scan, b, c) for b, c in CFG.items()}
+    brands = {b: f.result() for b, f in futs.items()}
     OUT.write_text(json.dumps({"generated": NOW.isoformat(timespec="minutes"), "window_days": DAYS,
                                "sources": sources, "errors": errors, "brands": brands},
                               ensure_ascii=False, indent=1) + "\n")
