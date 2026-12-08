@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08T22:27+00:00",
+ "generated": "2026-12-08T22:30+00:00",
  "days": 28,
  "start": "2026-11-08",
  "end": "2026-12-05",
  "prev_start": "2026-10-11",
  "prev_end": "2026-11-07",
- "queries_hidden": true,
+ "queries_hidden": false,
  "status": "on",
  "errors": [],
  "sites": [
@@ -195,7 +195,80 @@
      "ctr": 0,
      "position": 10
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "angel old testament",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 91
+    },
+    {
+     "query": "bible dead sea scrolls",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 71
+    },
+    {
+     "query": "bible scrolls",
+     "clicks": 0,
+     "impressions": 3,
+     "ctr": 0,
+     "position": 64.3
+    },
+    {
+     "query": "bible vs catholic bible",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 79
+    },
+    {
+     "query": "biblical dead sea scrolls",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 80
+    },
+    {
+     "query": "biblical scrolls",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 63
+    },
+    {
+     "query": "book of enoch wikipedia",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 77
+    },
+    {
+     "query": "book of scrolls",
+     "clicks": 0,
+     "impressions": 9,
+     "ctr": 0,
+     "position": 72.9
+    },
+    {
+     "query": "books in catholic bible vs protestant",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 83
+    },
+    {
+     "query": "catholic bible differences",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 72
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:aetasliveforever.com",
@@ -383,7 +456,80 @@
      "ctr": 0,
      "position": 36
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "aetas",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 9
+    },
+    {
+     "query": "creatine for women over 40",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 36
+    },
+    {
+     "query": "mib 626",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 79
+    },
+    {
+     "query": "nad+ for women",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 11
+    },
+    {
+     "query": "rosemary oil hair growth randomized trial minoxidil 2015",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 44.5
+    },
+    {
+     "query": "sundhedsliv urolithin a",
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 40.8
+    },
+    {
+     "query": "urolithin a side effects",
+     "clicks": 0,
+     "impressions": 5,
+     "ctr": 0,
+     "position": 55.6
+    },
+    {
+     "query": "vo2 max for women",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 84
+    },
+    {
+     "query": "what is good vo2 max for women",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 94.5
+    },
+    {
+     "query": "women vo2 max",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 87
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:bookbytellc.com",
@@ -616,7 +762,80 @@
      "ctr": 0,
      "position": 4.7
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "accounting excel sheets ai free",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 15
+    },
+    {
+     "query": "ai account reconciliation",
+     "clicks": 0,
+     "impressions": 29,
+     "ctr": 0,
+     "position": 85.5
+    },
+    {
+     "query": "ai agent for bank reconciliation",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 11
+    },
+    {
+     "query": "ai bank reconciliation",
+     "clicks": 0,
+     "impressions": 33,
+     "ctr": 0,
+     "position": 76.6
+    },
+    {
+     "query": "ai bank reconciliation software",
+     "clicks": 0,
+     "impressions": 14,
+     "ctr": 0,
+     "position": 93.2
+    },
+    {
+     "query": "ai for bank reconciliation",
+     "clicks": 0,
+     "impressions": 20,
+     "ctr": 0,
+     "position": 84.0
+    },
+    {
+     "query": "ai for reconciliation",
+     "clicks": 0,
+     "impressions": 15,
+     "ctr": 0,
+     "position": 76.9
+    },
+    {
+     "query": "ai in balance sheet reconciliation",
+     "clicks": 0,
+     "impressions": 17,
+     "ctr": 0,
+     "position": 94.6
+    },
+    {
+     "query": "ai in bank reconciliation",
+     "clicks": 0,
+     "impressions": 19,
+     "ctr": 0,
+     "position": 76.4
+    },
+    {
+     "query": "ai powered reconciliation",
+     "clicks": 0,
+     "impressions": 25,
+     "ctr": 0,
+     "position": 82.6
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:computatio.io",
@@ -849,6 +1068,87 @@
      "ctr": 0,
      "position": 12.6
     }
+   ],
+   "queries": [
+    {
+     "query": "computatio",
+     "clicks": 1,
+     "impressions": 90,
+     "ctr": 1.11,
+     "position": 3.9
+    },
+    {
+     "query": "163.com bookkeeping services",
+     "clicks": 0,
+     "impressions": 3,
+     "ctr": 0,
+     "position": 72.7
+    },
+    {
+     "query": "accounting clean up",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 77.5
+    },
+    {
+     "query": "accounting cleanup",
+     "clicks": 0,
+     "impressions": 12,
+     "ctr": 0,
+     "position": 70.1
+    },
+    {
+     "query": "accounting cleanup support",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 60
+    },
+    {
+     "query": "accounting-review-cleanup",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 57
+    },
+    {
+     "query": "agency profit by client",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 78
+    },
+    {
+     "query": "bookbyte",
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 4
+    },
+    {
+     "query": "bookcleanup",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 97
+    },
+    {
+     "query": "bookkeeping clean up",
+     "clicks": 0,
+     "impressions": 17,
+     "ctr": 0,
+     "position": 66.3
+    }
+   ],
+   "near": [
+    {
+     "query": "where will i find answers to bookkeeping",
+     "clicks": 0,
+     "impressions": 31,
+     "ctr": 0,
+     "position": 8.4
+    }
    ]
   },
   {
@@ -999,7 +1299,24 @@
      "ctr": 0,
      "position": 11
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "ai voice cloning scam",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 73
+    },
+    {
+     "query": "how do contact centers detect voice deepfakes and fraud calls?",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 9
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:mynatalnotes.com",
@@ -1162,7 +1479,80 @@
      "ctr": 0,
      "position": 17.4
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "rahu-ketu transit 2026 to 2028",
+     "clicks": 1,
+     "impressions": 2,
+     "ctr": 50.0,
+     "position": 24
+    },
+    {
+     "query": "2027 jupiter transit",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 4
+    },
+    {
+     "query": "aquarius journal",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 27.5
+    },
+    {
+     "query": "astrology transits december 2026",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 10
+    },
+    {
+     "query": "guru position in 2027",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 40
+    },
+    {
+     "query": "is sidereal astrology more accurate",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 23
+    },
+    {
+     "query": "jupiter enters virgo july 2027 date",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 2
+    },
+    {
+     "query": "jupiter in leo 2027",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 35
+    },
+    {
+     "query": "jupiter nakshatra transit 2027",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 28
+    },
+    {
+     "query": "jupiter transit 2026 to 2027 vedic astrology",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 37
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:parvaregina.com",
@@ -1395,7 +1785,80 @@
      "ctr": 0,
      "position": 44
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "52 vo2 max women",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 90
+    },
+    {
+     "query": "alopecia women symptoms",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 40
+    },
+    {
+     "query": "causes of female hair loss",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 70
+    },
+    {
+     "query": "causes of hair loss in women",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 70
+    },
+    {
+     "query": "creatine for women over 40",
+     "clicks": 0,
+     "impressions": 7,
+     "ctr": 0,
+     "position": 87.9
+    },
+    {
+     "query": "mitopure side effects",
+     "clicks": 0,
+     "impressions": 5,
+     "ctr": 0,
+     "position": 9.8
+    },
+    {
+     "query": "parva health",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 11
+    },
+    {
+     "query": "reasons for hair loss female",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 2
+    },
+    {
+     "query": "rosemary oil baldness",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 84
+    },
+    {
+     "query": "sudden menopause biological shift research",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 69
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:pinoymobilemechanic.com",
@@ -1628,6 +2091,87 @@
      "ctr": 0,
      "position": 9.4
     }
+   ],
+   "queries": [
+    {
+     "query": "pinoy mobile mechanic",
+     "clicks": 17,
+     "impressions": 53,
+     "ctr": 32.08,
+     "position": 2.2
+    },
+    {
+     "query": "pinoy mechanic",
+     "clicks": 2,
+     "impressions": 6,
+     "ctr": 33.33,
+     "position": 6.5
+    },
+    {
+     "query": "mobile mechanic miramar",
+     "clicks": 1,
+     "impressions": 1,
+     "ctr": 100,
+     "position": 9
+    },
+    {
+     "query": "2013 srx",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 8.5
+    },
+    {
+     "query": "all 4 wheels",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 2
+    },
+    {
+     "query": "alternator",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 1
+    },
+    {
+     "query": "alternator cost to fix",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 49
+    },
+    {
+     "query": "alternator labor cost",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 14
+    },
+    {
+     "query": "alternator rebuild cost",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 10
+    },
+    {
+     "query": "alternator repair cost",
+     "clicks": 0,
+     "impressions": 14,
+     "ctr": 0,
+     "position": 28.9
+    }
+   ],
+   "near": [
+    {
+     "query": "my car battery keeps dying while parked",
+     "clicks": 0,
+     "impressions": 13,
+     "ctr": 0,
+     "position": 11.8
+    }
    ]
   },
   {
@@ -1781,7 +2325,31 @@
      "ctr": 0,
      "position": 5.2
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "porge",
+     "clicks": 0,
+     "impressions": 6,
+     "ctr": 0,
+     "position": 62.8
+    },
+    {
+     "query": "puroge",
+     "clicks": 0,
+     "impressions": 30,
+     "ctr": 0,
+     "position": 2.9
+    },
+    {
+     "query": "purogia",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 86
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:satsplain.com",
@@ -1959,7 +2527,80 @@
      "ctr": 0,
      "position": 4.5
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "fake crypto trading platform",
+     "clicks": 1,
+     "impressions": 2,
+     "ctr": 50.0,
+     "position": 181.5
+    },
+    {
+     "query": "\"delta air lines\" (\"guaranteed returns\" or \"investment group\" or \"connect wallet\" or \"wallet verification\" or \"seed phrase\" or \"claim tokens\")",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 50
+    },
+    {
+     "query": "1099-da instructions",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 90
+    },
+    {
+     "query": "are cold wallets safer",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 73
+    },
+    {
+     "query": "are digital assets considered securities",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 88
+    },
+    {
+     "query": "bitcoin definition",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 8
+    },
+    {
+     "query": "bitcoin encyclopedia",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 77
+    },
+    {
+     "query": "bitflyer scam",
+     "clicks": 0,
+     "impressions": 26,
+     "ctr": 0,
+     "position": 60.8
+    },
+    {
+     "query": "buy sats",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 86
+    },
+    {
+     "query": "crypto scam warning",
+     "clicks": 0,
+     "impressions": 16,
+     "ctr": 0,
+     "position": 66.1
+    }
+   ],
+   "near": []
   },
   {
    "site": "sc-domain:tibimundum.com",
@@ -2147,7 +2788,80 @@
      "ctr": 0,
      "position": 11.0
     }
-   ]
+   ],
+   "queries": [
+    {
+     "query": "floating holidays 2026",
+     "clicks": 1,
+     "impressions": 3,
+     "ctr": 33.33,
+     "position": 18.3
+    },
+    {
+     "query": "floating holidays 2027",
+     "clicks": 1,
+     "impressions": 23,
+     "ctr": 4.35,
+     "position": 5.8
+    },
+    {
+     "query": "15 pto",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 7
+    },
+    {
+     "query": "2026 pto",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 88
+    },
+    {
+     "query": "2027 days to take off",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 67
+    },
+    {
+     "query": "2027 floating holidays",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 7
+    },
+    {
+     "query": "are there any floating holidays in 2027",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 7.5
+    },
+    {
+     "query": "average paid time off in us",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 84
+    },
+    {
+     "query": "average pto days in usa",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 29
+    },
+    {
+     "query": "average pto days per year",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 78
+    }
+   ],
+   "near": []
   }
  ]
 }
