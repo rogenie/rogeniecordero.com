@@ -163,7 +163,7 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
   </div>
 
   <section>
-    <div class="sechead"><h2>Problems</h2><span class="muted" style="font-size:13px">Failed or missing social posts and article publishes</span></div>
+    <div class="sechead"><h2>Problems</h2><span class="muted" style="font-size:13px">Failed or missing social posts and article publishes <span id="probWeek"></span></span></div>
     <div class="panel" id="problems"></div>
   </section>
 
@@ -241,6 +241,8 @@ const ptNow=()=>{const f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_
   const g=t=>f.find(x=>x.type===t).value;return{today:`${g("year")}-${g("month")}-${g("day")}`,hour:+g("hour")}};
 const addDays=(iso,n)=>{const d=new Date(iso+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const dom=iso=>+iso.slice(8,10);
+// Open problems reset every Monday (Pacific time): only problems dated this week are shown.
+const weekStart=today=>{const dow=new Date(today+"T12:00:00Z").getUTCDay();return addDays(today,-((dow+6)%7))};
 const fetchText=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()});
 function trimStream(st,today){
   const it=st.items.sort((a,b)=>String(a.date).localeCompare(String(b.date)));
@@ -449,10 +451,12 @@ function render(art,soc){
   $("#fresh").innerHTML=art.live?`Articles and visits checked just now (${esc(when(art.generated))}) · Followers and social posts last checked ${esc(when(soc.generated))}`:`Loading the latest…`;
 
   // ---------- gather per-brand data ----------
-  const probs=[...(soc.problems||[])];
+  const wkStart=weekStart(ptNow().today),thisWeek=p=>!p.date||String(p.date).slice(0,10)>=wkStart;
+  $("#probWeek").textContent=`· this week since ${md(wkStart)}, resets every Monday`;
+  const probs=(soc.problems||[]).filter(thisWeek);
   for(const s of art.streams){
     if(s.error){probs.push({brand:s.brand,date:art.today,network:s.stream,severity:"medium",kind:"check",text:`Couldn't read the ${s.stream.toLowerCase()} calendar: ${s.error}`});continue}
-    for(const p of s.problems||[]) probs.push({brand:s.brand,date:p.date,network:s.stream,severity:p.status==="missed"?"high":"medium",kind:p.status,
+    for(const p of (s.problems||[]).filter(thisWeek)) probs.push({brand:s.brand,date:p.date,network:s.stream,severity:p.status==="missed"?"high":"medium",kind:p.status,
       text:(p.slot?p.title:(p.status==="missed"?"Didn't go live: ":"Held: ")+p.title)+(p.note?` (${p.note})`:"")});
   }
   const B={};
@@ -497,7 +501,7 @@ function render(art,soc){
       <div class="prob ${p.severity==="high"?"high":""}">
         <div class="meta"><span class="tag">${esc(kindLabel[p.kind]||p.kind)}</span><br>${esc(md(p.date))} · ${esc(p.network)}</div>
         <div><div>${esc(p.text)}</div>${p.fix?`<div class="fix">${esc(p.fix)}</div>`:""}</div>
-      </div>`).join("")}</div>`:`<div class="ok">No problems for ${esc(pick)}. Every due article is live and no social post failed.</div>`;
+      </div>`).join("")}</div>`:`<div class="ok">No problems for ${esc(pick)} this week. Every due article is live and no social post failed.</div>`;
     // visits
     const g=GC[pick];
     if(!g){$("#visits").innerHTML=`<div style="padding:18px;color:var(--muted)">${esc(NOVISIT[pick]||"No visit counter for this brand.")}</div>`;$("#visitSrc").textContent=""}
