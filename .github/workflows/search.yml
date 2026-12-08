@@ -16,7 +16,7 @@ jobs:
         env:
           GSC_OAUTH_JSON: ${{ secrets.GSC_OAUTH_JSON }}
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
-          GSC_HIDE_QUERIES: ${{ vars.GSC_HIDE_QUERIES || '' }}
+          GSC_HIDE_QUERIES: ${{ vars.GSC_HIDE_QUERIES || '1' }}  # search terms hidden until Rogenie sets the repo variable GSC_HIDE_QUERIES=0
         run: |
           pip install --quiet google-auth requests
           python3 _hub/collect_search.py
