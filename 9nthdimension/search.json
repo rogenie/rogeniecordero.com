@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T21:53+00:00",
+ "generated": "2026-12-08T22:20+00:00",
  "days": 28,
  "start": "2026-11-08",
  "end": "2026-12-05",
  "prev_start": "2026-10-11",
  "prev_end": "2026-11-07",
  "queries_hidden": false,
- "status": "off: add the GSC_SERVICE_ACCOUNT_JSON secret",
+ "status": "off: add the GSC_OAUTH_JSON secret",
  "errors": [],
  "sites": []
 }

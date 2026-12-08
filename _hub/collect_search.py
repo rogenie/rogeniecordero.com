@@ -5,13 +5,14 @@ Writes 9nthdimension/search.json for the dashboard's "Google Search" section.
 Runs in GitHub Actions (workflow "Refresh search", manual only; there is no schedule).
 Usage:  pip install google-auth requests && python3 _hub/collect_search.py
 
-Sign-in, either:
-  keyless (used now)        the workflow signs in to Google with GitHub's own token through Workload
-                            Identity Federation and acts as the service account. No key to store.
-  GSC_SERVICE_ACCOUNT_JSON  or the JSON key of a Google Cloud service account (free). The Search Console
-                            API must be enabled in its project, and its email must be added as a user
-                            (Restricted is enough) on each site in Search Console. Every site it can
-                            see is picked up; there is no per-site list to keep.
+Sign-in (first one set wins):
+  GSC_OAUTH_JSON            {"client_id", "client_secret", "refresh_token"} for Rogenie's own Google account,
+                            from the "9nth Dimension dashboard" OAuth client in Google Cloud project
+                            nth-dimension-517121. Used because Search Console won't accept new service
+                            accounts ("email not found" bug since April 2026). Sees every site on that account.
+  GSC_SERVICE_ACCOUNT_JSON  a service account key (the project's org policy blocks these).
+  default credentials       e.g. keyless Workload Identity Federation (pool "github" is set up, but the
+                            service account can't be added to Search Console yet).
 Options:
   GSC_DAYS          length of the window, default 28. It is compared with the window just before it.
   GSC_HIDE_QUERIES  set to 1 to leave search terms out of search.json (totals and pages still show).
@@ -25,6 +26,7 @@ OUT = ROOT / "9nthdimension/search.json"
 DAYS = int(os.environ.get("GSC_DAYS", "28"))
 HIDE_Q = os.environ.get("GSC_HIDE_QUERIES", "").strip() in ("1", "true", "yes")
 KEY = os.environ.get("GSC_SERVICE_ACCOUNT_JSON", "").strip()
+OAUTH = os.environ.get("GSC_OAUTH_JSON", "").strip()
 API = "https://searchconsole.googleapis.com/webmasters/v3"
 TOP = 10
 
@@ -54,12 +56,17 @@ SCOPES = ["https://www.googleapis.com/auth/webmasters.readonly"]
 
 
 def session():
-    """Sign in with the JSON key when there is one, else with keyless sign-in (Workload Identity
-    Federation: the workflow's google-github-actions/auth step sets GOOGLE_APPLICATION_CREDENTIALS)."""
+    """Sign in as Rogenie's own Google account (GSC_OAUTH_JSON: client_id, client_secret, refresh_token),
+    else with a service account key, else with keyless default credentials."""
     import google.auth
     from google.oauth2 import service_account
+    from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import AuthorizedSession
-    if KEY:
+    if OAUTH:
+        o = json.loads(OAUTH)
+        creds = Credentials(None, refresh_token=o["refresh_token"], client_id=o["client_id"],
+                            client_secret=o["client_secret"], token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
+    elif KEY:
         creds = service_account.Credentials.from_service_account_info(json.loads(KEY), scopes=SCOPES)
     else:
         creds, _ = google.auth.default(scopes=SCOPES)
@@ -113,8 +120,8 @@ def main():
            "start": cur[0].isoformat(), "end": cur[1].isoformat(),
            "prev_start": prev[0].isoformat(), "prev_end": prev[1].isoformat(),
            "queries_hidden": HIDE_Q, "status": "on", "errors": [], "sites": []}
-    if not KEY and not os.environ.get("GOOGLE_APPLICATION_CREDENTIALS"):
-        doc["status"] = "off: no Google sign-in (keyless sign-in or the GSC_SERVICE_ACCOUNT_JSON secret)"
+    if not OAUTH and not KEY and not os.environ.get("GOOGLE_APPLICATION_CREDENTIALS"):
+        doc["status"] = "off: add the GSC_OAUTH_JSON secret"
     else:
         try:
             s = session()
