@@ -30,7 +30,7 @@ h3{font:700 16px/1.25 var(--display);margin:0}
 .sub,.muted{color:var(--muted)}
 .sub{margin:6px 0 0;font-size:14px}
 .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
-.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .kpi{background:var(--surface);padding:16px 18px}
 .kpi .lab{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .kpi .big{font:500 30px/1.15 var(--mono);margin-top:4px}
@@ -141,6 +141,14 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
 #pins .ok{padding:0;color:var(--up);font-size:13px}#pins .bad{color:var(--down);font-size:13px;font-weight:600}
 #pins tr.flag td{background:var(--high-bg)}
 .fixbtn{display:inline-block;white-space:nowrap;font-size:13px;font-weight:600;padding:6px 10px;border-radius:6px;background:#e60023;color:#fff!important;text-decoration:none!important}
+#aff .t{white-space:nowrap;font:12px var(--mono);color:var(--muted)}
+#aff td,#aff th{text-align:left}#aff table{min-width:760px}
+#aff .lk{font:12px var(--mono);word-break:break-all;display:block}
+#aff .no{color:var(--muted);font-size:13px}#aff .bad{color:var(--down);font-size:13px;font-weight:600}#aff .yes{color:var(--up);font-size:13px}
+#aff tr.flag td{background:var(--high-bg)}#aff tr.gap td{background:var(--med-bg)}
+#aff .bn{font-size:12px;color:var(--muted)}
+#aff .tbl{max-height:520px;overflow:auto;border-top:1px solid var(--line)}
+#aff h3{padding:14px 16px 10px}
 .fixbtn.alt{background:var(--surface);color:var(--fg)!important;border:1px solid var(--line)}
 .fixbtn:hover{filter:brightness(1.08)}
 #pins .bn{font-size:12px;color:var(--muted)}
@@ -201,6 +209,13 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
       <div class="seg" role="group" aria-label="Which pins"><button type="button" data-scope="brand" aria-pressed="true">This brand</button><button type="button" data-scope="all" aria-pressed="false">All brands</button><button type="button" data-scope="issues" aria-pressed="false">Only pins to check</button></div></div>
     <div class="panel scroll" id="pins"></div>
     <div class="muted" style="font-size:12px" id="pinsNote"></div>
+  </section>
+
+  <section id="affSec">
+    <div class="sechead"><h2>Affiliate links</h2>
+      <div class="seg" role="group" aria-label="Which posts"><button type="button" data-aff="missing" aria-pressed="true">Missing a link</button><button type="button" data-aff="has" aria-pressed="false">Has a link</button><button type="button" data-aff="all" aria-pressed="false">All</button></div></div>
+    <div class="panel" id="aff"></div>
+    <div class="muted" style="font-size:12px" id="affNote"></div>
   </section>
 
   <section>
@@ -417,8 +432,8 @@ function drawPins(pick){
   const acct=PIN_ACCT[pick];
   $("#pinsNote").innerHTML=(pinScope==="brand"&&acct?`<a href="https://www.pinterest.com/${acct[0]}/" target="_blank" rel="noopener">${esc(pick)} on Pinterest (@${acct[0]})</a> · `:"")+esc(`Pins from Metricool, last checked ${when(PINS.generated)}. Natal Notes' upcoming pins update live from its pin log on Refresh. Click a pin title to open it on Pinterest, or the link to open the product. Natal Notes journal links are checked against the 12 journal ASINs on mynatalnotes.com. Only pins already posted are shown. To change a link: "Open on Pinterest", then the ⋯ menu → Edit Pin.`);
 }
-document.addEventListener("click",e=>{const b=e.target.closest(".seg button");if(!b)return;pinScope=b.dataset.scope;
-  document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawPins($("#brandSel").value)});
+document.addEventListener("click",e=>{const b=e.target.closest("#pinsSec .seg button");if(!b)return;pinScope=b.dataset.scope;
+  document.querySelectorAll("#pinsSec .seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawPins($("#brandSel").value)});
 
 // ---------- Trending (viral outliers per niche) ----------
 const TREND_RUN="https://github.com/rogenie/rogeniecordero.com/actions/workflows/trends.yml";
@@ -478,6 +493,60 @@ function drawSearch(pick){
   $("#searchNote").innerHTML=`Last read ${esc(when(SEARCH.generated))} from Google Search Console (${esc(sites.map(x=>x.site).join(", "))}). Google's numbers run about 3 days behind. "Almost page 1" lists searches where the site ranks 8 to 20, so a better article could move it onto the first page. "Refresh search" opens GitHub; press "Run workflow" and reload this page in about a minute.`+(SEARCH.errors&&SEARCH.errors.length?` <span class="err">${SEARCH.errors.length} site error(s) in the last read.</span>`:"");
 }
 
+// ---------- Affiliate links (articles scanned by the "Refresh affiliate links" workflow; social posts from Metricool) ----------
+const AFF_RUN="https://github.com/rogenie/rogeniecordero.com/actions/workflows/affiliates.yml";
+let AFF=null,affScope="missing";
+async function loadAff(){AFF=await fetch("affiliates.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)}
+const affLinks=l=>l.map(a=>`<a class="lk" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.program)}${a.tag?` · ${esc(a.tag)}`:""}</a>`).join("");
+function drawAff(pick,streams){
+  const run=`<a href="${AFF_RUN}" target="_blank" rel="noopener">Refresh affiliate links</a>`;
+  const A=AFF||{articles:[],social:[]};
+  // all-brands KPI
+  const gaps=[...A.articles,...A.social.filter(p=>p.status!=="failed")].filter(p=>!p.links.length).length;
+  $("#ka").textContent=AFF?gaps:"—";
+  $("#ka2").textContent=AFF?`of ${A.articles.length+A.social.length} checked · ${[...A.articles,...A.social].filter(p=>p.issues.length).length} with a link problem`:"not checked yet";
+  // this brand
+  const seen=new Set(A.articles.map(a=>a.url.replace(/\/$/,"")));
+  const unchecked=(streams||[]).flatMap(s=>(s.published||[]).filter(i=>i.url&&!seen.has(i.url.replace(/\/$/,""))).map(i=>({brand:pick,url:i.url,title:i.title,date:i.date,links:[],issues:[],unchecked:true})));
+  const arts=[...A.articles.filter(a=>a.brand===pick),...unchecked];
+  const soc=A.social.filter(p=>p.brand===pick);
+  const keep=p=>affScope==="all"||(affScope==="has"?p.links.length>0:!p.links.length||p.issues.length>0);
+  const cnt=(l)=>{const c=l.filter(p=>!p.unchecked);return{n:c.length,w:c.filter(p=>p.links.length).length,bad:c.filter(p=>p.issues.length).length}};
+  const ca=cnt(arts),cs=cnt(soc);
+  const pct=c=>c.n?` <span class="h">(${Math.round(100*c.w/c.n)}%)</span>`:"";
+  const check=p=>p.unchecked?`<span class="no">Not checked yet, newer than the last scan</span>`
+    :p.issues.length?p.issues.map(i=>`<div class="bad">${esc(i)}</div>`).join("")
+    :p.links.length?`<span class="yes">✓ Has an affiliate link</span>`
+    :p.link_in_bio?`<span class="no">No link in the post (points to link in bio)</span>`
+    :p.own_site_link?`<span class="no">No affiliate link (links to the brand's own site)</span>`
+    :`<span class="no">No affiliate link</span>`;
+  const rowCls=p=>p.issues.length?"flag":(!p.links.length&&!p.unchecked)?"gap":"";
+  const path=u=>{try{const x=new URL(u);return x.host.replace(/^www\./,"")+x.pathname}catch(e){return u}};
+  const al=arts.filter(keep).sort((a,b)=>(!!a.links.length-!!b.links.length)||String(b.date||"").localeCompare(String(a.date||"")));
+  const sl=soc.filter(keep).sort((a,b)=>b.datetime.localeCompare(a.datetime));
+  const fmtDT=s=>{const d=new Date(s+":00");return d.toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})};
+  const empty=m=>`<div style="padding:14px 16px;color:var(--muted)">${m}</div>`;
+  $("#aff").innerHTML=`<div class="nets">
+      <div class="net"><div class="lab">Articles with affiliate links</div><span class="f">${ca.n?`${ca.w} / ${ca.n}`:"–"}</span><div class="h">${ca.n?`${ca.n-ca.w} without${pct(ca)}`:"not scanned yet"}</div></div>
+      <div class="net"><div class="lab">Social posts with affiliate links</div><span class="f">${cs.n?`${cs.w} / ${cs.n}`:"–"}</span><div class="h">${cs.n?`${cs.n-cs.w} without${pct(cs)}`:"not checked yet"}</div></div>
+      <div class="net"><div class="lab">Link problems</div><span class="f" style="${ca.bad+cs.bad?"color:var(--down)":""}">${ca.bad+cs.bad}</span><div class="h">untagged Amazon links, missing disclosures, "link in bio" where a link fits</div></div>
+    </div>
+    <h3>Articles</h3>
+    ${al.length?`<div class="tbl"><table><thead><tr><th>Date</th><th>Article</th><th>Affiliate links</th><th>Check</th></tr></thead><tbody>${al.map(a=>`
+      <tr class="${rowCls(a)}"><td class="t">${esc(md(a.date))}</td><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><div class="bn">${esc(path(a.url))}</div></td>
+      <td>${affLinks(a.links)||'<span class="bn">—</span>'}</td><td>${check(a)}</td></tr>`).join("")}</tbody></table></div>`
+      :empty(arts.length?(affScope==="has"?"No article has an affiliate link yet.":"Every scanned article has an affiliate link."):`No articles scanned for ${esc(pick)} yet.`)}
+    <h3>Social posts</h3>
+    ${sl.length?`<div class="tbl"><table><thead><tr><th>When</th><th>Network</th><th>Post</th><th>Affiliate links</th><th>Check</th></tr></thead><tbody>${sl.map(p=>`
+      <tr class="${rowCls(p)}"><td class="t">${esc(fmtDT(p.datetime))}${p.status==="scheduled"?'<div class="bn">scheduled</div>':p.status==="failed"?'<div class="bad">failed</div>':""}</td><td>${esc(p.networks.join(", "))}</td>
+      <td>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</td>
+      <td>${affLinks(p.links)||'<span class="bn">—</span>'}</td><td>${check(p)}</td></tr>`).join("")}</tbody></table></div>`
+      :empty(soc.length?(affScope==="has"?"No social post has an affiliate link.":"Every checked social post has an affiliate link."):`No social posts checked for ${esc(pick)} yet. Ask Claude to refresh affiliate links for social posts.`)}`;
+  $("#affNote").innerHTML=`Articles: ${AFF&&AFF.articles_generated?`last scanned ${esc(when(AFF.articles_generated))}`:"not scanned yet"} from each site's sitemap (menus and footers are ignored, so only links inside the article count) · ${run}. Social posts: ${AFF&&AFF.social_generated?`last checked ${esc(when(AFF.social_generated))}`:"not checked yet"} from Metricool (caption, first comment and Pinterest link), refreshed when Claude refreshes the dashboard. Yellow rows have no affiliate link, red rows have a link problem. TikTok and Instagram captions can't hold a link, so "link in bio" is fine there. "Refresh affiliate links" opens GitHub; press "Run workflow" and reload this page in a few minutes.`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("#affSec .seg button");if(!b)return;affScope=b.dataset.aff;
+  document.querySelectorAll("#affSec .seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#brandSel").dispatchEvent(new Event("change"))});
+
 let snapAt="";
 async function load(){
   const btn=$("#refresh");btn.disabled=true;btn.lastChild.textContent=" Refreshing…";
@@ -487,7 +556,7 @@ async function load(){
   const s2=soc||{brands:[],problems:[]};
   snapAt=snap?snap.generated:"";
   render(snap||{streams:[]},s2);
-  const [art]=await Promise.all([liveArticles(snap||{streams:[]}),loadPins(),loadTrends(),loadSearch()]);
+  const [art]=await Promise.all([liveArticles(snap||{streams:[]}),loadPins(),loadTrends(),loadSearch(),loadAff()]);
   render(art,s2);
   btn.disabled=false;btn.lastChild.textContent=" Refresh";
 }
@@ -521,6 +590,7 @@ function render(art,soc){
     <div class="kpi"><div class="lab">Followers, business brands</div><div class="big num">${fmt(sum("f"))}</div><div class="small"><span class="${cls(sum("f7"))}">${sign(sum("f7"))}</span> in 7 days · <span class="${cls(sum("f30"))}">${sign(sum("f30"))}</span> in 30</div></div>
     <div class="kpi"><div class="lab">Website visits, all time</div><div class="big num" id="kv">…</div><div class="small" id="kv7">tracked sites</div></div>
     <div class="kpi" id="kpiPins"><div class="lab">Pinterest pins to check</div><div class="big num" id="kp">…</div><div class="small" id="kp2">wrong or missing product links</div></div>
+    <div class="kpi"><div class="lab">Without affiliate links</div><div class="big num" id="ka">…</div><div class="small" id="ka2">articles and social posts</div></div>
     <div class="kpi"><div class="lab">Articles live, last 7 days</div><div class="big num">${sum("pub7")}</div><div class="small">across ${art.streams.length} publishing streams</div></div>
     <div class="kpi"><div class="lab">Articles in queue</div><div class="big num">${sum("queued")}</div><div class="small">scheduled, not yet live</div></div>
     <div class="kpi ${probs.length?"alert":""}"><div class="lab">Open problems</div><div class="big num">${probs.length}</div><div class="small">${high} urgent</div></div>`;
@@ -587,6 +657,7 @@ function render(art,soc){
     drawPins(pick);
     drawTrends(pick);
     drawSearch(pick);
+    drawAff(pick,x.streams);
   }
   drawBrand();
 
