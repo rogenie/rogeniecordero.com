@@ -234,6 +234,21 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
   .hactions{width:100%}.hactions .refresh{margin-left:auto}
   .sechead .seg{width:100%;overflow-x:auto}.seg button{flex:1;white-space:nowrap}
 }
+
+/* clickable KPIs + fix buttons */
+button.kpi{font:inherit;color:inherit;text-align:left;border:0;cursor:pointer;display:block;width:100%}
+.krow button.kpi{border-left:1px solid var(--line)}.krow button.kpi:first-child{border-left:0}
+button.kpi:hover{background:var(--sunk)}button.kpi:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.kpi .cta{color:var(--accent);font-weight:600;white-space:nowrap}
+.fixrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.fixcol{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start;min-width:150px}
+section{scroll-margin-top:140px}@media (max-width:620px){section,.group{scroll-margin-top:12px}}
+.fixbtn{background:var(--accent)}
+.prob .fixbtn{font-size:12.5px;padding:5px 10px}
+.prob .bn{font-size:12px;font-weight:600;color:var(--muted)}
+.segs{display:flex;flex-wrap:wrap;gap:8px}
+#pins .fixbtn{background:#e60023}
+@media (prefers-color-scheme:dark){.fixbtn:not(.alt){color:#0e121b!important}#pins .fixbtn{color:#fff!important}}
 </style>
 </head>
 <body>
@@ -267,7 +282,8 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
   <div class="group" id="g-attention">
     <div class="ghead"><span class="gnum">01</span><span class="gt">Needs attention</span></div>
     <section>
-      <div class="sechead"><h2>Problems</h2><span class="meta">Failed or missing social posts and article publishes <span id="probWeek"></span></span></div>
+      <div class="sechead"><div><h2>Problems</h2><span class="meta">Failed or missing social posts and article publishes <span id="probWeek"></span></span></div>
+        <div class="seg" id="probSeg" role="group" aria-label="Which problems"><button type="button" data-ps="brand" aria-pressed="true">This brand</button><button type="button" data-ps="all" aria-pressed="false">All brands</button></div></div>
       <div class="panel" id="problems"></div>
     </section>
   </div>
@@ -307,7 +323,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
     <div class="ghead"><span class="gnum">05</span><span class="gt">Monetization</span></div>
     <section id="affSec">
       <div class="sechead"><h2>Affiliate links</h2>
-        <div class="seg" role="group" aria-label="Which posts"><button type="button" data-aff="missing" aria-pressed="true">Missing a link</button><button type="button" data-aff="has" aria-pressed="false">Has a link</button><button type="button" data-aff="all" aria-pressed="false">All</button></div></div>
+        <div class="segs"><div class="seg" role="group" aria-label="Which brands"><button type="button" data-affb="brand" aria-pressed="true">This brand</button><button type="button" data-affb="all" aria-pressed="false">All brands</button></div><div class="seg" role="group" aria-label="Which posts"><button type="button" data-aff="missing" aria-pressed="true">Missing a link</button><button type="button" data-aff="has" aria-pressed="false">Has a link</button><button type="button" data-aff="all" aria-pressed="false">All</button></div></div></div>
       <div class="panel" id="aff"></div>
       <details class="note"><summary>About this data</summary><div id="affNote"></div></details>
     </section>
@@ -519,7 +535,7 @@ function drawPins(pick){
   const all=PINS.pins.filter(p=>p.status!=="scheduled").map(p=>({...p,issues:pinCheck(p)}));
   const bad=all.filter(p=>p.issues.length);
   $("#kp").textContent=bad.length;$("#kp").style.color=bad.length?"var(--down)":"";
-  $("#kp2").textContent=`${all.length} pins posted · ${bad.length?"open the Pinterest section":"all links look right"}`;
+  $("#kp2").textContent=`${all.length} pins posted${bad.length?"":" · all links look right"}`;
   let list=pinScope==="all"?all:pinScope==="issues"?bad:all.filter(p=>p.brand===pick);
   list.sort((a,b)=>b.datetime.localeCompare(a.datetime));
   const fmtDT=s=>{const d=new Date(s+":00");return d.toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})};
@@ -602,9 +618,33 @@ function drawSearch(pick){
   $("#searchNote").innerHTML=`Last read ${esc(when(SEARCH.generated))} from Google Search Console (${esc(sites.map(x=>x.site).join(", "))}). Google's numbers run about 3 days behind. "Almost page 1" lists searches where the site ranks 8 to 20, so a better article could move it onto the first page. "Refresh search" opens GitHub; press "Run workflow" and reload this page in about a minute.`+(SEARCH.errors&&SEARCH.errors.length?` <span class="err">${SEARCH.errors.length} site error(s) in the last read.</span>`:"");
 }
 
+// ---------- direct fix links ----------
+// Each brand's site repo and publishing calendar on GitHub (edit links open GitHub's editor).
+const SITE_SRC={"9nth Dimension":["9nthdimension-site","content/backlog.yml"],"ÆTAS":["aetasliveforever-site","_src/calendar.json"],"Computatio":["computatio-site","_src/answers_calendar.json"],
+  "BookByte":["bookbyte-site","_src/calendar.json"],"Purogé":["puroge-site","content/calendar.json"],"Pinoy Mobile Mechanic":["pinoy-mobile-mechanic","content/keywords.md"],
+  "Natal Notes":["natalnotes-site","content/calendar.yml"],"Intelligentia Antiqua":["intelligentiaantiqua-site","docs/content-calendar.md"],"Satsplain":["satsplain-site",null]};
+const MC={"ÆTAS":2896902,"thatmommatho":6431526,"Computatio":6431543,"9nth Dimension":6498271,"Tibi Mundum":6757880,"rojhxoxo":6804322,"Natal Notes":7263055,"Purogé":8298669,"Satsplain":8658724,"Intelligentia Antiqua":8660300};
+const mcLink=b=>MC[b]?`https://app.metricool.com/planner?blogId=${MC[b]}`:"";
+function srcLink(brand,url){let slug="";try{slug=new URL(url).pathname.split("/").filter(Boolean).pop()||""}catch(e){}
+  const r=SITE_SRC[brand];return`https://github.com/search?type=code&q=${encodeURIComponent((r?`repo:rogenie/${r[0]} `:"user:rogenie ")+'"'+slug+'"')}`}
+function calLink(brand){const r=SITE_SRC[brand];return r?(r[1]?`https://github.com/rogenie/${r[0]}/edit/main/${r[1]}`:`https://github.com/rogenie/${r[0]}`):""}
+function probLinks(p){const out=[],a=(h,t,alt,tip)=>h&&out.push(`<a class="fixbtn${alt?" alt":""}" href="${esc(h)}" target="_blank" rel="noopener"${tip?` title="${esc(tip)}"`:""}>${t}</a>`);
+  if(p.kind==="failed"||p.kind==="empty")a(mcLink(p.brand),"Open in Metricool",0,"Opens this brand's planner, where failed posts can be retried or deleted");
+  else{if(p.url)a(p.url,"Open article");a(calLink(p.brand),SITE_SRC[p.brand]&&SITE_SRC[p.brand][1]?"Edit calendar":"Open site repo",!!p.url,"Opens the publishing calendar on GitHub")}
+  return out.join("")}
+let probScope="brand";
+document.addEventListener("click",e=>{const b=e.target.closest("#probSeg button");if(!b)return;probScope=b.dataset.ps;$("#brandSel").dispatchEvent(new Event("change"))});
+document.addEventListener("click",e=>{const k=e.target.closest(".kpi.go");if(!k)return;const go=k.dataset.go;
+  const press=(sel,attr,val)=>document.querySelectorAll(sel).forEach(x=>x.setAttribute("aria-pressed",x.dataset[attr]===val));
+  if(go==="probs"){probScope="all"}
+  if(go==="pins"){pinScope="issues";press("#pinsSec .seg button","scope","issues")}
+  if(go==="aff"){affAll=true;affScope="missing";press("#affSec [data-affb]","affb","all");press("#affSec [data-aff]","aff","missing")}
+  $("#brandSel").dispatchEvent(new Event("change"));
+  ({probs:$("#g-attention"),pins:$("#pinsSec"),aff:$("#affSec")})[go].scrollIntoView({behavior:"smooth",block:"start"})});
+
 // ---------- Affiliate links (articles scanned by the "Refresh affiliate links" workflow; social posts from Metricool) ----------
 const AFF_RUN="https://github.com/rogenie/rogeniecordero.com/actions/workflows/affiliates.yml";
-let AFF=null,affScope="missing";
+let AFF=null,affScope="missing",affAll=false;
 async function loadAff(){AFF=await fetch("affiliates.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)}
 const affLinks=l=>l.map(a=>`<a class="lk" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.program)}${a.tag?` · ${esc(a.tag)}`:""}</a>`).join("");
 function drawAff(pick,streams){
@@ -617,8 +657,9 @@ function drawAff(pick,streams){
   // this brand
   const seen=new Set(A.articles.map(a=>a.url.replace(/\/$/,"")));
   const unchecked=(streams||[]).flatMap(s=>(s.published||[]).filter(i=>i.url&&!seen.has(i.url.replace(/\/$/,""))).map(i=>({brand:pick,url:i.url,title:i.title,date:i.date,links:[],issues:[],unchecked:true})));
-  const arts=[...A.articles.filter(a=>a.brand===pick),...unchecked];
-  const soc=A.social.filter(p=>p.brand===pick);
+  const arts=affAll?A.articles:[...A.articles.filter(a=>a.brand===pick),...unchecked];
+  const soc=affAll?A.social:A.social.filter(p=>p.brand===pick);
+  const bn=p=>affAll?`<div class="bn">${esc(p.brand)}</div>`:"";
   const keep=p=>affScope==="all"||(affScope==="has"?p.links.length>0:!p.links.length||p.issues.length>0);
   const cnt=(l)=>{const c=l.filter(p=>!p.unchecked);return{n:c.length,w:c.filter(p=>p.links.length).length,bad:c.filter(p=>p.issues.length).length}};
   const ca=cnt(arts),cs=cnt(soc);
@@ -641,20 +682,21 @@ function drawAff(pick,streams){
       <div class="net"><div class="lab">Link problems</div><span class="f" style="${ca.bad+cs.bad?"color:var(--down)":""}">${ca.bad+cs.bad}</span><div class="h">untagged Amazon links, missing disclosures, "link in bio" where a link fits</div></div>
     </div>
     <h3>Articles</h3>
-    ${al.length?`<div class="tbl"><table><thead><tr><th>Date</th><th>Article</th><th>Affiliate links</th><th>Check</th></tr></thead><tbody>${al.map(a=>`
-      <tr class="${rowCls(a)}"><td class="t">${esc(md(a.date))}</td><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><div class="bn">${esc(path(a.url))}</div></td>
-      <td>${affLinks(a.links)||'<span class="bn">—</span>'}</td><td>${check(a)}</td></tr>`).join("")}</tbody></table></div>`
+    ${al.length?`<div class="tbl"><table><thead><tr><th>Date</th><th>Article</th><th>Affiliate links</th><th>Check</th><th>Fix it</th></tr></thead><tbody>${al.map(a=>`
+      <tr class="${rowCls(a)}"><td class="t">${esc(md(a.date))}</td><td>${bn(a)}<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><div class="bn">${esc(path(a.url))}</div></td>
+      <td>${affLinks(a.links)||'<span class="bn">—</span>'}</td><td>${check(a)}</td><td><div class="fixcol"><a class="fixbtn" href="${esc(srcLink(a.brand,a.url))}" target="_blank" rel="noopener" title="Find this article's source file on GitHub">Edit article</a><a class="fixbtn alt" href="${esc(a.url)}" target="_blank" rel="noopener">View live</a></div></td></tr>`).join("")}</tbody></table></div>`
       :empty(arts.length?(affScope==="has"?"No article has an affiliate link yet.":"Every scanned article has an affiliate link."):`No articles scanned for ${esc(pick)} yet.`)}
     <h3>Social posts</h3>
-    ${sl.length?`<div class="tbl"><table><thead><tr><th>When</th><th>Network</th><th>Post</th><th>Affiliate links</th><th>Check</th></tr></thead><tbody>${sl.map(p=>`
+    ${sl.length?`<div class="tbl"><table><thead><tr><th>When</th><th>Network</th><th>Post</th><th>Affiliate links</th><th>Check</th><th>Fix it</th></tr></thead><tbody>${sl.map(p=>`
       <tr class="${rowCls(p)}"><td class="t">${esc(fmtDT(p.datetime))}${p.status==="scheduled"?'<div class="bn">scheduled</div>':p.status==="failed"?'<div class="bad">failed</div>':""}</td><td>${esc(p.networks.join(", "))}</td>
-      <td>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</td>
-      <td>${affLinks(p.links)||'<span class="bn">—</span>'}</td><td>${check(p)}</td></tr>`).join("")}</tbody></table></div>`
+      <td>${bn(p)}${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</td>
+      <td>${affLinks(p.links)||'<span class="bn">—</span>'}</td><td>${check(p)}</td><td><div class="fixcol">${p.url?`<a class="fixbtn" href="${esc(p.url)}" target="_blank" rel="noopener">Open post</a>`:""}${mcLink(p.brand)?`<a class="fixbtn ${p.url?"alt":""}" href="${esc(mcLink(p.brand))}" target="_blank" rel="noopener" title="Edit scheduled posts in Metricool's planner">Metricool</a>`:""}</div></td></tr>`).join("")}</tbody></table></div>`
       :empty(soc.length?(affScope==="has"?"No social post has an affiliate link.":"Every checked social post has an affiliate link."):`No social posts checked for ${esc(pick)} yet. Ask Claude to refresh affiliate links for social posts.`)}`;
   $("#affNote").innerHTML=`Articles: ${AFF&&AFF.articles_generated?`last scanned ${esc(when(AFF.articles_generated))}`:"not scanned yet"} from each site's sitemap (menus and footers are ignored, so only links inside the article count) · ${run}. Social posts: ${AFF&&AFF.social_generated?`last checked ${esc(when(AFF.social_generated))}`:"not checked yet"} from Metricool (caption, first comment and Pinterest link), refreshed when Claude refreshes the dashboard. Yellow rows have no affiliate link, red rows have a link problem. TikTok and Instagram captions can't hold a link, so "link in bio" is fine there. "Refresh affiliate links" opens GitHub; press "Run workflow" and reload this page in a few minutes.`;
 }
-document.addEventListener("click",e=>{const b=e.target.closest("#affSec .seg button");if(!b)return;affScope=b.dataset.aff;
-  document.querySelectorAll("#affSec .seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#brandSel").dispatchEvent(new Event("change"))});
+document.addEventListener("click",e=>{const b=e.target.closest("#affSec .seg button");if(!b)return;
+  if(b.dataset.affb){affAll=b.dataset.affb==="all";document.querySelectorAll("#affSec [data-affb]").forEach(x=>x.setAttribute("aria-pressed",x===b))}
+  else{affScope=b.dataset.aff;document.querySelectorAll("#affSec [data-aff]").forEach(x=>x.setAttribute("aria-pressed",x===b))}$("#brandSel").dispatchEvent(new Event("change"))});
 
 let snapAt="";
 async function load(){
@@ -681,7 +723,7 @@ function render(art,soc){
   for(const s of art.streams){
     if(s.error){probs.push({brand:s.brand,date:art.today,network:s.stream,severity:"medium",kind:"check",text:`Couldn't read the ${s.stream.toLowerCase()} calendar: ${s.error}`});continue}
     for(const p of (s.problems||[]).filter(thisWeek)) probs.push({brand:s.brand,date:p.date,network:s.stream,severity:p.status==="missed"?"high":"medium",kind:p.status,
-      text:(p.slot?p.title:(p.status==="missed"?"Didn't go live: ":"Held: ")+p.title)+(p.note?` (${p.note})`:"")});
+      url:p.url||null,text:(p.slot?p.title:(p.status==="missed"?"Didn't go live: ":"Held: ")+p.title)+(p.note?` (${p.note})`:"")});
   }
   const B={};
   const ensure=n=>B[n]=B[n]||{name:n,accounts:[],personal:false,streams:[],probs:[],f:0,f7:0,f30:0,hasSoc:false,pub7:0,queued:0,live:0};
@@ -703,9 +745,9 @@ function render(art,soc){
     <div class="kpi"><div class="lab">Articles live, last 7 days</div><div class="big num">${sum("pub7")}</div><div class="small">across ${art.streams.length} publishing streams</div></div>
     <div class="kpi"><div class="lab">Articles in queue</div><div class="big num">${sum("queued")}</div><div class="small">scheduled, not yet live</div></div></div></div>
     <div class="kgroup attn"><div class="kg">Needs attention</div><div class="krow">
-    <div class="kpi ${probs.length?"alert":""}"><div class="lab">Open problems</div><div class="big num">${probs.length}</div><div class="small">${high} urgent</div></div>
-    <div class="kpi" id="kpiPins"><div class="lab">Pinterest pins to check</div><div class="big num" id="kp">…</div><div class="small" id="kp2">wrong or missing product links</div></div>
-    <div class="kpi"><div class="lab">Without affiliate links</div><div class="big num" id="ka">…</div><div class="small" id="ka2">articles and social posts</div></div></div></div>`;
+    <button type="button" class="kpi go ${probs.length?"alert":""}" data-go="probs"><div class="lab">Open problems</div><div class="big num">${probs.length}</div><div class="small">${high} urgent · <span class="cta">see all →</span></div></button>
+    <button type="button" class="kpi go" id="kpiPins" data-go="pins"><div class="lab">Pinterest pins to check</div><div class="big num" id="kp">…</div><div class="small"><span id="kp2">wrong or missing product links</span> · <span class="cta">see all →</span></div></button>
+    <button type="button" class="kpi go" data-go="aff"><div class="lab">Without affiliate links</div><div class="big num" id="ka">…</div><div class="small"><span id="ka2">articles and social posts</span> · <span class="cta">see all →</span></div></button></div></div>`;
   (async()=>{const codes=[...new Set(Object.values(GC).map(g=>g.code))];
     const all=await Promise.all(codes.map(c=>gcCount(c,"TOTAL")));const wk=await Promise.all(codes.map(c=>gcCount(c,"TOTAL",7)));
     const ok=all.filter(v=>v!=null);
@@ -719,17 +761,20 @@ function render(art,soc){
   const choose=n=>{pick=n;$("#brandSel").value=n;const u=new URL(location);u.searchParams.set("brand",n);history.replaceState(null,"",u);drawBrand()};
   $("#brandSel").onchange=e=>choose(e.target.value);
 
+  for(const b of soc.brands||[])if(b.metricool_id)MC[b.brand]=b.metricool_id;
   const kindLabel={failed:"Social post failed",empty:"No social posts",missed:"Article missed",held:"Article held",check:"Data not updating"};
   function drawBrand(){
     const x=B[pick];
     $("#brandSum").innerHTML=[x.hasSoc?`${fmt(x.f)} followers`:null,x.streams.length?`${x.live} articles live · ${x.queued} queued`:null,`${x.probs.length} problem${x.probs.length===1?"":"s"}`].filter(Boolean).join(" · ");
     // problems
-    const list=[...x.probs].sort((a,b)=>(a.severity===b.severity?0:a.severity==="high"?-1:1)||String(b.date).localeCompare(a.date));
+    const plist=probScope==="all"?probs:x.probs;
+    document.querySelectorAll("#probSeg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.ps===probScope));
+    const list=[...plist].sort((a,b)=>(a.severity===b.severity?0:a.severity==="high"?-1:1)||String(b.date).localeCompare(a.date));
     $("#problems").innerHTML=list.length?`<div class="pgroup">${list.map(p=>`
       <div class="prob ${p.severity==="high"?"high":""}">
         <div class="meta"><span class="tag">${esc(kindLabel[p.kind]||p.kind)}</span><br>${esc(md(p.date))} · ${esc(p.network)}</div>
-        <div><div>${esc(p.text)}</div>${p.fix?`<div class="fix">${esc(p.fix)}</div>`:""}</div>
-      </div>`).join("")}</div>`:`<div class="ok">No problems for ${esc(pick)} this week. Every due article is live and no social post failed.</div>`;
+        <div>${probScope==="all"?`<div class="bn">${esc(p.brand)}</div>`:""}<div>${esc(p.text)}</div>${p.fix?`<div class="fix">${esc(p.fix)}</div>`:""}<div class="fixrow">${probLinks(p)}</div></div>
+      </div>`).join("")}</div>`:`<div class="ok">${probScope==="all"?"No problems on any brand this week.":`No problems for ${esc(pick)} this week. Every due article is live and no social post failed.`}</div>`;
     // visits
     const g=GC[pick];
     if(!g){$("#visits").innerHTML=`<div style="padding:18px;color:var(--muted)">${esc(NOVISIT[pick]||"No visit counter for this brand.")}</div>`;$("#visitSrc").textContent=""}
