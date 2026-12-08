@@ -5,8 +5,10 @@ Writes 9nthdimension/search.json for the dashboard's "Google Search" section.
 Runs in GitHub Actions (workflow "Refresh search", manual only; there is no schedule).
 Usage:  pip install google-auth requests && python3 _hub/collect_search.py
 
-Secret:
-  GSC_SERVICE_ACCOUNT_JSON  the JSON key of a Google Cloud service account (free). The Search Console
+Sign-in, either:
+  keyless (used now)        the workflow signs in to Google with GitHub's own token through Workload
+                            Identity Federation and acts as the service account. No key to store.
+  GSC_SERVICE_ACCOUNT_JSON  or the JSON key of a Google Cloud service account (free). The Search Console
                             API must be enabled in its project, and its email must be added as a user
                             (Restricted is enough) on each site in Search Console. Every site it can
                             see is picked up; there is no per-site list to keep.
@@ -48,11 +50,19 @@ def host_of(site):
     return h.lower().removeprefix("www.")
 
 
+SCOPES = ["https://www.googleapis.com/auth/webmasters.readonly"]
+
+
 def session():
+    """Sign in with the JSON key when there is one, else with keyless sign-in (Workload Identity
+    Federation: the workflow's google-github-actions/auth step sets GOOGLE_APPLICATION_CREDENTIALS)."""
+    import google.auth
     from google.oauth2 import service_account
     from google.auth.transport.requests import AuthorizedSession
-    creds = service_account.Credentials.from_service_account_info(
-        json.loads(KEY), scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
+    if KEY:
+        creds = service_account.Credentials.from_service_account_info(json.loads(KEY), scopes=SCOPES)
+    else:
+        creds, _ = google.auth.default(scopes=SCOPES)
     return AuthorizedSession(creds)
 
 
@@ -103,8 +113,8 @@ def main():
            "start": cur[0].isoformat(), "end": cur[1].isoformat(),
            "prev_start": prev[0].isoformat(), "prev_end": prev[1].isoformat(),
            "queries_hidden": HIDE_Q, "status": "on", "errors": [], "sites": []}
-    if not KEY:
-        doc["status"] = "off: add the GSC_SERVICE_ACCOUNT_JSON secret"
+    if not KEY and not os.environ.get("GOOGLE_APPLICATION_CREDENTIALS"):
+        doc["status"] = "off: no Google sign-in (keyless sign-in or the GSC_SERVICE_ACCOUNT_JSON secret)"
     else:
         try:
             s = session()
