@@ -194,54 +194,6 @@
   },
   {
    "brand": "ÆTAS",
-   "url": "https://aetasliveforever.com/supplements/",
-   "title": "Supplements for Women 35+: What the Research Actually Shows | ÆTAS",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "ÆTAS",
-   "url": "https://aetasliveforever.com/skin/",
-   "title": "Skin After 35: Wrinkles, Collagen and What Works | ÆTAS",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "ÆTAS",
-   "url": "https://aetasliveforever.com/news/",
-   "title": "Latest Longevity Research for Women 35+: New Aging Studies, Explained | ÆTAS",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "ÆTAS",
-   "url": "https://aetasliveforever.com/hair/",
-   "title": "Hair After 35: Thinning, Shedding and Grey Hair | ÆTAS",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "ÆTAS",
-   "url": "https://aetasliveforever.com/foundations/",
-   "title": "Sleep and Longevity Foundations for Women 35+ | ÆTAS",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "ÆTAS",
-   "url": "https://aetasliveforever.com/fitness/",
-   "title": "Fitness for Women 35+: Strength, Cardio and Daily Routines | ÆTAS",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "ÆTAS",
    "url": "https://aetasliveforever.com/editorial-policy/",
    "title": "Editorial Policy | ÆTAS",
    "date": null,
@@ -252,14 +204,6 @@
    "brand": "ÆTAS",
    "url": "https://aetasliveforever.com/corrections/",
    "title": "Corrections | ÆTAS",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "ÆTAS",
-   "url": "https://aetasliveforever.com/bones/",
-   "title": "Bone Health for Women 35+: Strength, Density and Menopause | ÆTAS",
    "date": null,
    "links": [],
    "issues": []
@@ -490,23 +434,7 @@
   },
   {
    "brand": "Tibi Mundum",
-   "url": "https://tibimundum.com/itineraries/",
-   "title": "You have more vacation than you think.",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "Tibi Mundum",
    "url": "https://tibimundum.com/how-it-works",
-   "title": "You have more vacation than you think.",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "Tibi Mundum",
-   "url": "https://tibimundum.com/guides/",
    "title": "You have more vacation than you think.",
    "date": null,
    "links": [],
@@ -898,6 +826,54 @@
   },
   {
    "brand": "Purogé",
+   "url": "https://puroge.com/journal/cost-per-wear/",
+   "title": "Cost Per Wear: The Formula and How to Use It | Purogé",
+   "date": "2026-12-04",
+   "links": [],
+   "issues": []
+  },
+  {
+   "brand": "Purogé",
+   "url": "https://puroge.com/journal/what-is-sustainable-clothing/",
+   "title": "What Is Sustainable Clothing? A Plain Definition, With Sources | Purogé",
+   "date": "2026-12-02",
+   "links": [],
+   "issues": []
+  },
+  {
+   "brand": "Purogé",
+   "url": "https://puroge.com/journal/where-is-linen-made/",
+   "title": "Where Is Linen Made? Flax Origin, Spinning and Label Claims Explained | Purogé",
+   "date": "2026-11-30",
+   "links": [],
+   "issues": []
+  },
+  {
+   "brand": "Purogé",
+   "url": "https://puroge.com/journal/how-to-wash-linen/",
+   "title": "How to Wash Linen: Temperature, Detergent, Drying and Storage | Purogé",
+   "date": "2026-11-27",
+   "links": [],
+   "issues": []
+  },
+  {
+   "brand": "Purogé",
+   "url": "https://puroge.com/journal/best-fabric-for-long-flights/",
+   "title": "The Best Fabric for Long Flights: Linen, Wool, Cotton or Synthetics? | Purogé",
+   "date": "2026-11-25",
+   "links": [],
+   "issues": []
+  },
+  {
+   "brand": "Purogé",
+   "url": "https://puroge.com/journal/is-linen-see-through/",
+   "title": "Is Linen See-Through? Fabric Weight, Weave and Color Explained | Purogé",
+   "date": "2026-11-23",
+   "links": [],
+   "issues": []
+  },
+  {
+   "brand": "Purogé",
    "url": "https://puroge.com/journal/how-to-keep-linen-from-wrinkling/",
    "title": "How to Keep Linen From Wrinkling: Washing, Drying, Packing and Steaming | Purogé",
    "date": "2026-11-21",
@@ -1073,14 +1049,6 @@
    "issues": []
   },
   {
-   "brand": "Pinoy Mobile Mechanic",
-   "url": "https://pinoymobilemechanic.com/blog/",
-   "title": "Car Repair Guides for San Diego Drivers | Pinoy Mobile Mechanic",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
    "brand": "Natal Notes",
    "url": "https://mynatalnotes.com/sidereal-horoscope/scorpio/january-2027/",
    "title": "Scorpio Moon Sign Horoscope January 2027: Sidereal Vedic Forecast",
@@ -1092,9 +1060,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1156,9 +1122,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1178,46 +1142,6 @@
   },
   {
    "brand": "Natal Notes",
-   "url": "https://mynatalnotes.com/sidereal-horoscope/virgo/",
-   "title": "Virgo Moon sign horoscope: monthly sidereal Vedic forecast",
-   "date": null,
-   "links": [
-    {
-     "program": "Amazon",
-     "url": "https://www.amazon.com/dp/B0C47LHTLR?tag=natalnotes-20",
-     "tag": "natalnotes-20"
-    }
-   ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
-  },
-  {
-   "brand": "Natal Notes",
-   "url": "https://mynatalnotes.com/sidereal-horoscope/scorpio/",
-   "title": "Scorpio Moon sign horoscope: monthly sidereal Vedic forecast",
-   "date": null,
-   "links": [
-    {
-     "program": "Amazon",
-     "url": "https://www.amazon.com/dp/B0C47TGW6W?tag=natalnotes-20",
-     "tag": "natalnotes-20"
-    }
-   ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
-  },
-  {
-   "brand": "Natal Notes",
-   "url": "https://mynatalnotes.com/sidereal-horoscope/",
-   "title": "Sidereal horoscopes: monthly Vedic forecasts for every sign",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "Natal Notes",
    "url": "https://mynatalnotes.com/journals/virgo/",
    "title": "Virgo Daily Journal: affirmations on every page",
    "date": null,
@@ -1228,9 +1152,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1244,9 +1166,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1260,9 +1180,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1276,9 +1194,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1292,9 +1208,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1308,9 +1222,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1324,9 +1236,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1340,9 +1250,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1356,9 +1264,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1372,9 +1278,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1388,9 +1292,7 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
+   "issues": []
   },
   {
    "brand": "Natal Notes",
@@ -1404,16 +1306,6 @@
      "tag": "natalnotes-20"
     }
    ],
-   "issues": [
-    "Has affiliate links but no disclosure line"
-   ]
-  },
-  {
-   "brand": "Natal Notes",
-   "url": "https://mynatalnotes.com/guides/",
-   "title": "Sidereal astrology guides",
-   "date": null,
-   "links": [],
    "issues": []
   },
   {
@@ -1686,14 +1578,6 @@
   },
   {
    "brand": "Intelligentia Antiqua",
-   "url": "https://intelligentiaantiqua.com/articles/",
-   "title": "Guides · Intelligentia Antiqua",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "Intelligentia Antiqua",
    "url": "https://intelligentiaantiqua.com/affiliate-disclosure/",
    "title": "Affiliate disclosure · Intelligentia Antiqua",
    "date": null,
@@ -1784,14 +1668,6 @@
    "brand": "Computatio",
    "url": "https://computatio.io/books-cleanup/",
    "title": "Bookkeeping Cleanup and Catch-Up for Small Businesses | Computatio",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "Computatio",
-   "url": "https://computatio.io/answers/",
-   "title": "Bookkeeping Answers for Small Business Owners | Computatio",
    "date": null,
    "links": [],
    "issues": []
@@ -2069,46 +1945,6 @@
    "issues": []
   },
   {
-   "brand": "BookByte",
-   "url": "https://bookbytellc.com/estimated-taxes/",
-   "title": "Quarterly Estimated Tax Guides for the Self-Employed | BookByte",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "BookByte",
-   "url": "https://bookbytellc.com/deductions/",
-   "title": "Self-Employed Tax Deduction Guides | BookByte",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "BookByte",
-   "url": "https://bookbytellc.com/business-structure/",
-   "title": "Sole Proprietor, LLC or S-Corp: Choosing a Structure | BookByte",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "BookByte",
-   "url": "https://bookbytellc.com/bookkeeping/",
-   "title": "Bookkeeping Guides for the Self-Employed | BookByte",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "BookByte",
-   "url": "https://bookbytellc.com/ai-accounting/",
-   "title": "AI for Accounting: Guides for the Self-Employed | BookByte",
-   "date": null,
-   "links": [],
-   "issues": []
-  },
-  {
    "brand": "9nth Dimension",
    "url": "https://9nthdimension.com/ladder/awakening/lost-books-mentioned-in-the-bible/",
    "title": "What are the lost books the Bible mentions, like the Book of Jasher?",
@@ -2198,57 +2034,9 @@
   },
   {
    "brand": "9nth Dimension",
-   "url": "https://9nthdimension.com/ladder/practice/",
-   "title": "Rung 3: Practice — faith in action through intention and discipline",
-   "date": "2026-11-11",
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "9nth Dimension",
    "url": "https://9nthdimension.com/ladder/healing/what-to-do-when-prayer-feels-dry/",
    "title": "What to do when prayer feels dry",
    "date": "2026-11-11",
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "9nth Dimension",
-   "url": "https://9nthdimension.com/ladder/healing/",
-   "title": "Rung 4: Healing — forgiveness, inner work and discernment",
-   "date": "2026-11-11",
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "9nth Dimension",
-   "url": "https://9nthdimension.com/ladder/foundations/",
-   "title": "Rung 2: Foundations — prayer, gratitude and stillness as daily habits",
-   "date": "2026-11-11",
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "9nth Dimension",
-   "url": "https://9nthdimension.com/ladder/awakening/",
-   "title": "Rung 1: Awakening — when you sense there is more",
-   "date": "2026-11-11",
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "9nth Dimension",
-   "url": "https://9nthdimension.com/ladder/abiding/",
-   "title": "Rung 6: Abiding — living from peace and connection, not effort",
-   "date": "2026-11-11",
-   "links": [],
-   "issues": []
-  },
-  {
-   "brand": "9nth Dimension",
-   "url": "https://9nthdimension.com/ladder/",
-   "title": "The Spiritual Ladder: the 6 stages of spiritual growth",
-   "date": null,
    "links": [],
    "issues": []
   },
@@ -5196,13 +4984,13 @@
   }
  ],
  "social_generated": "2026-12-08T14:53-08:00",
- "generated": "2026-12-08T14:53-08:00",
+ "generated": "2026-12-08T14:55-08:00",
  "sites": [
   {
    "brand": "9nth Dimension",
    "site": "https://9nthdimension.com",
    "source": "sitemap",
-   "pages": 19,
+   "pages": 13,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5210,7 +4998,7 @@
    "brand": "Natal Notes",
    "site": "https://mynatalnotes.com",
    "source": "sitemap",
-   "pages": 26,
+   "pages": 22,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5218,7 +5006,7 @@
    "brand": "ÆTAS",
    "site": "https://aetasliveforever.com",
    "source": "sitemap",
-   "pages": 34,
+   "pages": 27,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5226,7 +5014,7 @@
    "brand": "Tibi Mundum",
    "site": "https://tibimundum.com",
    "source": "sitemap",
-   "pages": 31,
+   "pages": 29,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5234,7 +5022,7 @@
    "brand": "Computatio",
    "site": "https://computatio.io",
    "source": "sitemap",
-   "pages": 12,
+   "pages": 11,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5242,15 +5030,15 @@
    "brand": "BookByte",
    "site": "https://bookbytellc.com",
    "source": "sitemap",
-   "pages": 39,
+   "pages": 34,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
   {
    "brand": "Purogé",
    "site": "https://puroge.com",
-   "source": "articles.json",
-   "pages": 6,
+   "source": "sitemap",
+   "pages": 12,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5258,7 +5046,7 @@
    "brand": "Pinoy Mobile Mechanic",
    "site": "https://pinoymobilemechanic.com",
    "source": "sitemap",
-   "pages": 17,
+   "pages": 16,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5266,7 +5054,7 @@
    "brand": "Intelligentia Antiqua",
    "site": "https://intelligentiaantiqua.com",
    "source": "sitemap",
-   "pages": 26,
+   "pages": 25,
    "errors": 0,
    "sitewide_affiliate_links": []
   },
@@ -5279,5 +5067,5 @@
    "sitewide_affiliate_links": []
   }
  ],
- "articles_generated": "2026-12-08T14:53-08:00"
+ "articles_generated": "2026-12-08T14:55-08:00"
 }
