@@ -286,8 +286,38 @@
   },
   {
    "brand": "rojhxoxo",
-   "accounts": [],
-   "note": "Follower counts not pulled yet (Metricool brand rojhxoxo)"
+   "accounts": [
+    {
+     "network": "Instagram",
+     "handle": "@rojhxoxo",
+     "url": "https://www.instagram.com/rojhxoxo/",
+     "history": {
+      "2026-11-30": 1217,
+      "2026-12-01": 1215,
+      "2026-12-02": 1215,
+      "2026-12-03": 1216,
+      "2026-12-04": 1214,
+      "2026-12-05": 1215,
+      "2026-12-06": 1219
+     },
+     "as_of": "2026-12-06"
+    },
+    {
+     "network": "YouTube",
+     "handle": "rojhxoxo",
+     "url": "https://www.youtube.com/channel/UChbRgO5L5TlZYLYY-IxaLgg",
+     "history": {
+      "2026-11-08": 42,
+      "2026-11-15": 45,
+      "2026-11-22": 46,
+      "2026-12-01": 46,
+      "2026-12-07": 47,
+      "2026-12-08": 47
+     },
+     "as_of": "2026-12-08"
+    }
+   ],
+   "metricool_id": 6804322
   }
  ],
  "problems": [

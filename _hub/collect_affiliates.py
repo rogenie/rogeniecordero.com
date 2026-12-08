@@ -168,7 +168,13 @@ def get(url, timeout=25):
 
 def sitemap_urls(site):
     """Every page URL in the site's sitemap (follows sitemap indexes)."""
-    for start in ("/sitemap.xml", "/sitemap-index.xml", "/sitemap_index.xml"):
+    starts = ["/sitemap.xml", "/sitemap-index.xml", "/sitemap_index.xml"]
+    try:   # robots.txt names the sitemap when it lives somewhere else
+        _, robots = get(site + "/robots.txt")
+        starts = [urllib.parse.urlsplit(u).path for u in re.findall(r"(?im)^sitemap:\s*(\S+)", robots)] + starts
+    except Exception:
+        pass
+    for start in dict.fromkeys(starts):
         out, todo, done = [], [site + start], set()
         while todo and len(done) < 25:
             sm = todo.pop(0)
@@ -222,7 +228,8 @@ def scan_page(url):
         return {"url": url, "error": str(e)[:120]}
     b = body_of(page)
     hrefs = [h for h in re.findall(r'href\s*=\s*["\']([^"\']+)["\']', b, re.I) if h.startswith("http")]
-    text = re.sub(r"<[^>]+>", " ", b)
+    # A disclosure in the footer counts, so read the whole page for it.
+    text = re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S | re.I))
     return {"url": final, "title": page_title(page), "date": page_date(page), "hrefs": hrefs,
             "disclosure": bool(DISCLOSURE.search(text))}
 
@@ -244,7 +251,10 @@ def run_articles(data):
             host = urllib.parse.urlsplit(site).hostname
             urls = [u for u in urls if (urllib.parse.urlsplit(u).hostname or "").removeprefix("www.") == host.removeprefix("www.")]
             urls += [u for u in known.get(brand, {}) if host in u]
-            urls = [u for u in dict.fromkeys(urls) if not SKIP_PATH.search(urllib.parse.urlsplit(u).path)][:MAX_PAGES]
+            urls = [u for u in dict.fromkeys(urls) if not SKIP_PATH.search(urllib.parse.urlsplit(u).path)]
+            # Section index pages (/guides/ when /guides/x/ exists) list articles; they aren't articles.
+            paths = [urllib.parse.urlsplit(u).path.rstrip("/") + "/" for u in urls]
+            urls = [u for u, pth in zip(urls, paths) if not any(q != pth and q.startswith(pth) for q in paths)][:MAX_PAGES]
             with ThreadPoolExecutor(8) as ex:
                 pages = list(ex.map(scan_page, urls))
             ok = [p for p in pages if "error" not in p]
