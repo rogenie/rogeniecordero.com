@@ -116,6 +116,13 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
 .tcard details{border-top:1px solid var(--line);padding:8px 12px;font-size:13px;background:var(--sunk)}
 .tcard summary{cursor:pointer;font-weight:600;color:var(--accent)}
 .tcard details p{margin:6px 0 2px}
+.gsc .nets .net .h .up,.gsc .nets .net .h .down{font-family:var(--mono)}
+.gsc .spark{display:block;width:100%;height:56px;padding:0 16px;box-sizing:border-box}
+.gsc .spark rect{fill:var(--accent);opacity:.75}
+.gsc .cols{padding:14px 18px;border-top:1px solid var(--line)}
+.gsc li{grid-template-columns:1fr auto;gap:10px}
+.gsc li .ti{overflow-wrap:anywhere}
+.gsc li .vc{min-width:64px}
 [hidden]{display:none!important}
 .refresh{font:600 15px var(--body);color:#fff;background:var(--accent);border:0;border-radius:8px;padding:10px 18px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
 .refresh:hover{filter:brightness(1.1)}.refresh:disabled{opacity:.6;cursor:progress}
@@ -170,6 +177,12 @@ td.pr{font:500 15px var(--mono)}td.pr.bad{color:var(--down)}td.pr.good{color:var
   <section id="visitsSec">
     <div class="sechead"><h2>Website visits</h2><span class="muted" style="font-size:13px" id="visitSrc">GoatCounter</span></div>
     <div class="panel" id="visits" style="overflow:hidden"></div>
+  </section>
+
+  <section id="searchSec">
+    <div class="sechead"><h2>Google Search</h2><span class="muted" style="font-size:13px" id="searchHead"></span></div>
+    <div class="panel gsc" id="search" style="overflow:hidden"></div>
+    <div class="muted" style="font-size:12px" id="searchNote"></div>
   </section>
 
   <section>
@@ -432,6 +445,39 @@ function drawTrends(pick){
   $("#trendNote").innerHTML=`Last scan ${esc(when(TRENDS.generated))} · posts from the last ${TRENDS.window_days} days doing at least 3× better than their creator usually does. Sources: ${on.map(([k,v])=>`${esc(k)} ${v==="on"?"✓":"("+esc(v)+")"}`).join(" · ")}. Searches: ${esc(t.searches.join(", "))}. "Refresh trends" opens GitHub; press "Run workflow" and reload this page in about 3 minutes.`+(TRENDS.errors&&TRENDS.errors.length?` <span class="err">${TRENDS.errors.length} source error(s) in the last scan.</span>`:"");
 }
 
+// ---------- Google Search (Search Console, read by the "Refresh search" workflow) ----------
+const SEARCH_RUN="https://github.com/rogenie/rogeniecordero.com/actions/workflows/search.yml";
+let SEARCH=null;
+async function loadSearch(){SEARCH=await fetch("search.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)}
+function drawSearch(pick){
+  const run=`<a href="${SEARCH_RUN}" target="_blank" rel="noopener">Refresh search</a>`;
+  const sites=SEARCH?(SEARCH.sites||[]).filter(x=>x.brand===pick):[];
+  $("#searchHead").innerHTML=(SEARCH&&SEARCH.start?`${esc(md(SEARCH.start))} – ${esc(md(SEARCH.end))} vs the ${SEARCH.days} days before · `:"")+run;
+  if(!sites.length){
+    const why=!SEARCH?"The Search Console reader hasn't run yet.":SEARCH.status!=="on"?`Search Console is ${esc(SEARCH.status)}.`:`No Search Console site for ${esc(pick)} is shared with the dashboard yet. Add the service account's email to that site in Search Console (Settings → Users and permissions), then Refresh search.`;
+    $("#search").innerHTML=`<div style="padding:18px;color:var(--muted)">${why}</div>`;$("#searchNote").textContent="";return}
+  const chg=(a,b,lowGood,dec)=>{if(a==null||b==null||(!a&&!b))return"";const d=+(a-b).toFixed(dec||0);if(!d)return`<span class="flat">no change</span>`;
+    const good=lowGood?d<0:d>0;return`<span class="${good?"up":"down"}">${d>0?"+":"−"}${Math.abs(d).toLocaleString("en-US")}</span> vs before`};
+  const path=u=>{try{const x=new URL(u);return x.pathname==="/"?x.host:x.pathname}catch(e){return u}};
+  const row=(label,href,r)=>`<li><span class="ti">${href?`<a href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a>`:esc(label)}<span class="why">${fmt(r.impressions)} seen · ${r.ctr}% clicked · position ${r.position}</span></span><span class="vc">${fmt(r.clicks)} clicks</span></li>`;
+  $("#search").innerHTML=sites.map(x=>{const t=x.totals,p=x.prev,dl=x.daily||[];
+    const mx=Math.max(1,...dl.map(d=>d[1])),w=100/Math.max(1,dl.length);
+    return`${sites.length>1?`<div style="padding:12px 16px 0"><h3>${esc(x.host)}</h3></div>`:""}
+    <div class="nets">
+      <div class="net"><div class="lab">Clicks</div><span class="f">${fmt(t.clicks)}</span><div class="h">${chg(t.clicks,p.clicks)}</div></div>
+      <div class="net"><div class="lab">Impressions</div><span class="f">${fmt(t.impressions)}</span><div class="h">${chg(t.impressions,p.impressions)}</div></div>
+      <div class="net"><div class="lab">Click rate</div><span class="f">${t.ctr}%</span><div class="h">${chg(t.ctr,p.ctr,false,2)}</div></div>
+      <div class="net"><div class="lab">Avg position</div><span class="f">${t.position??"–"}</span><div class="h">${chg(t.position,p.position,true,1)}${t.position?" · lower is better":""}</div></div>
+    </div>
+    ${dl.length?`<svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none" role="img" aria-label="Clicks per day"><title>Clicks per day</title>${dl.map((d,i)=>`<rect x="${(i*w+w*.15).toFixed(2)}" y="${(40-38*d[1]/mx).toFixed(2)}" width="${(w*.7).toFixed(2)}" height="${(38*d[1]/mx+.4).toFixed(2)}"><title>${esc(md(d[0]))}: ${d[1]} clicks, ${d[2]} impressions</title></rect>`).join("")}</svg>`:""}
+    <div class="cols">
+      <div><h4>Top searches</h4><ol>${x.queries?x.queries.map(r=>row(r.query,null,r)).join("")||'<li class="more">No searches yet</li>':'<li class="more">Hidden (GSC_HIDE_QUERIES is on)</li>'}</ol></div>
+      <div><h4>Top pages</h4><ol>${(x.pages||[]).map(r=>row(path(r.page),r.page,r)).join("")||'<li class="more">No pages yet</li>'}</ol></div>
+      <div><h4>Almost page 1</h4><ol>${x.near?x.near.map(r=>row(r.query,null,r)).join("")||'<li class="more">None right now</li>':'<li class="more">Hidden</li>'}</ol></div>
+    </div>`}).join('<hr class="divider">');
+  $("#searchNote").innerHTML=`Last read ${esc(when(SEARCH.generated))} from Google Search Console (${esc(sites.map(x=>x.site).join(", "))}). Google's numbers run about 3 days behind. "Almost page 1" lists searches where the site ranks 8 to 20, so a better article could move it onto the first page. "Refresh search" opens GitHub; press "Run workflow" and reload this page in about a minute.`+(SEARCH.errors&&SEARCH.errors.length?` <span class="err">${SEARCH.errors.length} site error(s) in the last read.</span>`:"");
+}
+
 let snapAt="";
 async function load(){
   const btn=$("#refresh");btn.disabled=true;btn.lastChild.textContent=" Refreshing…";
@@ -441,7 +487,7 @@ async function load(){
   const s2=soc||{brands:[],problems:[]};
   snapAt=snap?snap.generated:"";
   render(snap||{streams:[]},s2);
-  const [art]=await Promise.all([liveArticles(snap||{streams:[]}),loadPins(),loadTrends()]);
+  const [art]=await Promise.all([liveArticles(snap||{streams:[]}),loadPins(),loadTrends(),loadSearch()]);
   render(art,s2);
   btn.disabled=false;btn.lastChild.textContent=" Refresh";
 }
@@ -540,6 +586,7 @@ function render(art,soc){
       const v=await gcCount(gg.code,pth);if(pick===me2&&v!=null)el.textContent=fmt(v)+" views"});
     drawPins(pick);
     drawTrends(pick);
+    drawSearch(pick);
   }
   drawBrand();
 

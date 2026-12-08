@@ -21,3 +21,10 @@ No scheduled refresh. The Refresh button on the page re-reads every public artic
 - `9nthdimension/trends.json` — outlier posts per brand niche, shown in each brand's "Trending in this niche" section. Built by `_hub/collect_trends.py` from the searches and hashtags in `_hub/trend_niches.json`.
 - Runs only by hand in GitHub Actions: workflow "Refresh trends" (`.github/workflows/trends.yml`), no schedule. The dashboard links to it.
 - Secrets: `YOUTUBE_API_KEY` (free YouTube Data API key) turns on YouTube Shorts. `APIFY_TOKEN` turns on TikTok and Instagram Reels, which are paid per result; the optional repo variable `APIFY_MAX_USD` caps each scraper run (default $1.00). Do not add `APIFY_TOKEN` without Rogenie's OK on the spend.
+
+## Google Search (Search Console)
+
+- `9nthdimension/search.json` — clicks, impressions, click rate, average position, top searches, top pages and "almost page 1" searches per site, shown in each brand's "Google Search" section. Built by `_hub/collect_search.py`.
+- Runs only by hand in GitHub Actions: workflow "Refresh search" (`.github/workflows/search.yml`), no schedule. Free (Google's Search Console API).
+- Secret: `GSC_SERVICE_ACCOUNT_JSON`, the JSON key of a Google Cloud service account with the Search Console API enabled. Add the service account's email as a Restricted user on each site in Search Console; every site it can see is picked up. Sites are matched to brands by host in `BRAND_OF` in the script.
+- Optional repo variable `GSC_HIDE_QUERIES=1` leaves search terms out of the public `search.json`.
