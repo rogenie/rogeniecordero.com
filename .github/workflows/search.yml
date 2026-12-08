@@ -1,0 +1,28 @@
+name: Refresh search
+# Manual only, by Rogenie's rule: no schedule. Run it from the Actions tab ("Run workflow")
+# or from the dashboard's "Refresh search" link. Free: Google's Search Console API has no charge.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: search
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read Google Search Console
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_HIDE_QUERIES: ${{ vars.GSC_HIDE_QUERIES || '' }}
+        run: |
+          pip install --quiet google-auth requests
+          python3 _hub/collect_search.py
+      - name: Save search.json
+        run: |
+          git config user.name "search-console"
+          git config user.email "search-console@users.noreply.github.com"
+          git add 9nthdimension/search.json
+          git diff --cached --quiet || git commit -m "Search: refresh $(date -u +%Y-%m-%d)"
+          git pull --rebase && git push
