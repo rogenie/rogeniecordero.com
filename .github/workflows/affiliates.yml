@@ -1,0 +1,25 @@
+name: Refresh affiliate links
+# Manual only, like the other dashboard workflows: no schedule. Run it from the Actions tab ("Run workflow")
+# or from the dashboard's "Refresh affiliate links" link. Free: it only reads the brands' public websites.
+# It updates the articles half of 9nthdimension/affiliates.json. The social-posts half comes from Metricool
+# and is refreshed by Claude (see README).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: affiliates
+jobs:
+  affiliates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan article pages for affiliate links
+        run: python3 _hub/collect_affiliates.py articles
+      - name: Save affiliates.json
+        run: |
+          git config user.name "affiliate-links"
+          git config user.email "affiliate-links@users.noreply.github.com"
+          git add 9nthdimension/affiliates.json
+          git diff --cached --quiet || git commit -m "Affiliate links: refresh $(date -u +%Y-%m-%d)"
+          git pull --rebase && git push
