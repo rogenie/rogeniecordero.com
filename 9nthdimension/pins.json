@@ -304,6 +304,17 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-12T20:03",
+   "status": "published",
+   "title": "Dead Sea Scrolls Explained: The Oldest Old Testament Manuscripts and What They Tell Us",
+   "link": "https://9nthdimension.com/ladder/awakening/what-are-the-dead-sea-scrolls/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121625296/",
+   "image": "https://i.pinimg.com/400x300/0a/55/2d/0a552d02ba7fd06710dfb55e0e3dbde1.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-11T20:11",
    "status": "published",
    "title": "Isaiah 53 Meaning: Who Is the Suffering Servant? Jesus, Israel and the Main Readings Explained",
@@ -480,6 +491,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-12T10:47-08:00"
+  "9nth Dimension": "2026-12-13T10:47-08:00"
  }
 }
