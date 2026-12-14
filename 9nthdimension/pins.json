@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-13T20:02",
+   "status": "published",
+   "title": "Catholic vs Protestant Bible: Why the Apocrypha and Deuterocanonical Books Differ",
+   "link": "https://9nthdimension.com/ladder/foundations/why-catholic-and-protestant-bibles-differ/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121704763/",
+   "image": "https://i.pinimg.com/400x300/f9/28/a1/f928a1179b8d870bae87e9f1363de16d.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-13T12:09",
+   "status": "published",
+   "title": "Divine Council in the Bible: Who Are the Gods of Psalm 82 and Why Did Jesus Quote Ye Are Gods?",
+   "link": "https://9nthdimension.com/ladder/abiding/divine-council-psalm-82/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121680412/",
+   "image": "https://i.pinimg.com/400x300/2c/c2/96/2cc296a58eb9bd4e7be87b613de828d9.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-12T20:03",
    "status": "published",
    "title": "Dead Sea Scrolls Explained: The Oldest Old Testament Manuscripts and What They Tell Us",
@@ -491,6 +513,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-13T10:47-08:00"
+  "9nth Dimension": "2026-12-14T10:47-08:00"
  }
 }
