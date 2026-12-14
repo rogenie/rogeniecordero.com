@@ -10,6 +10,7 @@ Brand partnerships: https://rogeniecordero.com/brands/
 - `brands/media-kit.pdf` — That Momma Tho one-page kit. This URL is already in sent email. Do not move it.
 - `brands/tibimundum/index.html` — Tibi Mundum sponsorship page. Kit: `brands/tibimundum/media-kit.pdf`. Logo: `brands/tibimundum/logo.svg` (the mark from tibimundum.com).
 - `brands/rojhxoxo/index.html` — rojhxoxo sponsorship page. Kit: `brands/rojhxoxo/media-kit.pdf`. Portrait: `brands/rojhxoxo/rogenie.jpg`.
+- `christmas2026/index.html` — family Secret Santa 2026. Organizer enters names, gets a private link per person; each link reveals that person's draw. Not linked from the homepage.
 - `9nthdimension/index.html` — internal dashboard. It reads two data files next to it. The public homepage does not link here. Live URL, for operators: https://rogeniecordero.com/9nthdimension/
 - `9nthdimension/articles.json` — built by `_hub/collect_articles.py` from each site's publishing calendar (read-only).
 - `9nthdimension/social.json` — follower history and social-post problems from Metricool.

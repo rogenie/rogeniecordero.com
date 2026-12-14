@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Secret Santa</title>
+<meta name="claude:search" content="A Secret Santa name draw. The organizer types in everyone's names, optionally grouping couples so they can't draw each other, then gets a private link for each person. Each person opens their link and presses a button to unwrap a gift box that reveals who they're buying for. Festive red, pine and gold look, like a gift-exchange or white-elephant name picker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#9b1b2e;--pine:#0f3d2e;--gold:#f2c14e;--bg:light-dark(#fff,#140d0f);--ink:light-dark(#1d1416,#f6eee8);--card:light-dark(#fbf4f1,#22171a);--line:light-dark(#ead9d3,#3a2a2e);--muted:light-dark(#6d5a5e,#bba9ad)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+button,textarea,input{font:inherit}
+button{min-height:44px;border:0;border-radius:999px;padding:10px 22px;font-weight:700;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff7ef;padding:28px 16px 0;overflow:hidden}
+.hero .in{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(34px,7vw,52px)}
+.hero p{margin:10px 0 24px;max-width:34em;color:#ffe3d8}
+.hero svg{width:100%;max-width:340px;display:block;margin:0 auto}
+@media(max-width:640px){.hero .in{grid-template-columns:1fr}.hero svg{max-width:220px}}
+#lid{transition:transform .9s cubic-bezier(.3,1.4,.5,1);transform-origin:160px 120px}
+.open #lid{transform:translateY(-70px) rotate(-14deg)}
+</style>
+<header class="hero">
+  <div class="in">
+    <div>
+      <h1 id="title">Family Secret Santa</h1>
+      <p id="sub">Type in everyone's names and you'll get a private link for each person. They tap a button to unwrap who they're buying for, and nobody else sees it, not even you.</p>
+    </div>
+    <svg viewBox="0 0 320 260" aria-hidden="true">
+      <rect x="40" y="130" width="240" height="130" rx="6" fill="#0f3d2e"/>
+      <rect x="146" y="130" width="28" height="130" fill="#f2c14e"/>
+      <g id="lid">
+        <rect x="26" y="96" width="268" height="44" rx="6" fill="#145a43"/>
+        <rect x="146" y="96" width="28" height="44" fill="#f2c14e"/>
+        <path d="M160 96c-30-46-78-40-70-12 6 20 50 14 70 12zM160 96c30-46 78-40 70-12-6 20-50 14-70 12z" fill="#f2c14e"/>
+        <circle cx="160" cy="94" r="10" fill="#d9a531"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+main{max-width:1000px;margin:0 auto;padding:28px 16px 48px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+label{display:block;font-weight:700;margin:0 0 6px}
+.hint{color:var(--muted);font-size:14px;margin:4px 0 14px}
+textarea,input{width:100%;font-size:16px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+textarea{min-height:220px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:14px}
+.go{background:var(--pine);color:#fff;margin-top:18px;width:100%;font-size:18px}
+.err{color:var(--red);font-weight:700;min-height:1.5em;margin-top:8px}
+:root[data-theme=dark] .err{color:#ff8a98}
+.links h2{font-size:32px;margin-bottom:6px}
+.links ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.links li{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px}
+.links li b{flex:1 1 120px;font-size:18px}
+.links li.done{border-color:var(--pine)}
+.cp{background:var(--gold);color:#2a1c00}
+.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.empty{border:2px dashed var(--line);border-radius:14px;padding:28px 18px;color:var(--muted);text-align:center}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+</style>
+<main id="org">
+  <div class="grid">
+    <section>
+      <label for="names">Who's in?</label>
+      <p class="hint">One person per line. Put couples or households on the same line with <b>&amp;</b> (like <i>Mike &amp; Lisa</i>) and they won't draw each other.</p>
+      <textarea id="names" placeholder="Mom &amp; Dad&#10;Rogenie&#10;Tasha &amp; Marcus&#10;Grandma&#10;Jordan"></textarea>
+      <div class="row">
+        <div><label for="budget">Budget</label><input id="budget" placeholder="$50"></div>
+        <div><label for="when">Exchange day</label><input id="when" placeholder="Dec 24"></div>
+      </div>
+      <button class="go" id="draw">Draw names</button>
+      <div class="err" id="err" role="alert"></div>
+    </section>
+    <section class="links" id="links">
+      <h2>Private links</h2>
+      <div class="empty" id="empty">Draw names and each person's link shows up here. Copy it and text it to just that person.</div>
+      <ul id="list"></ul>
+      <div class="bar" id="bar" hidden>
+        <button class="ghost" id="redraw">Redraw everyone</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<style>
+.reveal{max-width:560px;margin:0 auto;padding:30px 16px 60px;text-align:center}
+.reveal .open-btn{background:var(--gold);color:#2a1c00;font-size:20px;padding:14px 34px}
+.name{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(44px,12vw,72px);line-height:1;color:var(--red);margin:10px 0 8px;opacity:0;transform:scale(.6);transition:opacity .5s .4s,transform .7s .4s cubic-bezier(.3,1.5,.5,1)}
+:root[data-theme=dark] .name{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .name{color:var(--gold)}}
+.shown .name{opacity:1;transform:none}
+.facts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+.facts span{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:500}
+.shh{color:var(--muted);font-size:15px}
+</style>
+<section class="reveal" id="rev" hidden>
+  <div id="pre">
+    <p style="font-size:18px">Your Secret Santa name is wrapped and waiting.</p>
+    <button class="open-btn" id="openBtn">Unwrap my name 🎁</button>
+  </div>
+  <div id="post" hidden>
+    <p style="margin:0;font-size:18px">You're buying a gift for</p>
+    <div class="name" id="rname"></div>
+    <div class="facts" id="facts"></div>
+    <p class="shh">Shh, keep it secret! You can open this link again any time.</p>
+  </div>
+</section>
+
+<script>
+{
+const BASE = "";
+const KEY = "jingle-bells";
+const $ = id => document.getElementById(id);
+const enc = o => {const b=new TextEncoder().encode(JSON.stringify(o));return Array.from(b,(x,i)=>(x^KEY.charCodeAt(i%KEY.length)).toString(16).padStart(2,"0")).join("")};
+const dec = h => {const b=new Uint8Array(h.match(/../g).map((x,i)=>parseInt(x,16)^KEY.charCodeAt(i%KEY.length)));return JSON.parse(new TextDecoder().decode(b))};
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+function parse(text){
+  const people=[];
+  text.split("\n").forEach((line,h)=>{
+    line.split(/\s*(?:&|\+|,|\band\b)\s*/i).map(s=>s.trim()).filter(Boolean).forEach(n=>people.push({n,h}));
+  });
+  return people;
+}
+function draw(people){
+  const idx=people.map((_,i)=>i);
+  for(let t=0;t<20000;t++){
+    for(let i=idx.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]]}
+    if(idx.every((r,g)=>r!==g&&people[r].h!==people[g].h))return idx.slice();
+  }
+  return null;
+}
+function link(hash){return (BASE||location.href.split("#")[0])+"#s-"+hash}
+
+function render(list){
+  $("list").innerHTML="";
+  $("empty").hidden=!!list;
+  $("bar").hidden=!list;
+  if(!list)return;
+  list.forEach(item=>{
+    const li=document.createElement("li");
+    const b=document.createElement("b");b.textContent=item.g;
+    const btn=document.createElement("button");btn.className="cp";btn.textContent="Copy link";
+    btn.addEventListener("click",async()=>{
+      const msg=`🎅 ${item.g}, here's your Secret Santa link! Tap the button to see who you're buying for: ${link(item.x)}`;
+      try{await navigator.clipboard.writeText(msg);btn.textContent="Copied ✓";li.classList.add("done")}
+      catch(e){prompt2(msg)}
+    });
+    li.append(b,btn);$("list").append(li);
+  });
+}
+function prompt2(msg){
+  const ta=document.createElement("textarea");ta.value=msg;ta.style.minHeight="90px";ta.readOnly=true;
+  $("list").prepend(ta);ta.focus();ta.select();
+}
+
+function organizer(){
+  $("names").value=store.get("ss-names")||"";
+  $("budget").value=store.get("ss-budget")||"";
+  $("when").value=store.get("ss-when")||"";
+  ["names","budget","when"].forEach(k=>$(k).addEventListener("input",()=>store.set("ss-"+k,$(k).value)));
+  let saved=null;try{saved=JSON.parse(store.get("ss-links"))}catch(e){}
+  render(saved);
+  const run=()=>{
+    $("err").textContent="";
+    const people=parse($("names").value);
+    const names=people.map(p=>p.n.toLowerCase());
+    if(people.length<3){$("err").textContent="Add at least 3 people.";return}
+    if(new Set(names).size!==names.length){$("err").textContent="Two people have the same name. Add a last initial so everyone's unique.";return}
+    const res=draw(people);
+    if(!res){$("err").textContent="Those groupings make a fair draw impossible. Try splitting a big household.";return}
+    const b=$("budget").value.trim(),d=$("when").value.trim();
+    const list=people.map((p,g)=>({g:p.n,x:enc({g:p.n,r:people[res[g]].n,b,d})}));
+    store.set("ss-links",JSON.stringify(list));
+    render(list);
+    $("links").scrollIntoView({behavior:"smooth",block:"start"});
+  };
+  $("draw").addEventListener("click",run);
+  $("redraw").addEventListener("click",()=>{if($("redraw").dataset.sure){delete $("redraw").dataset.sure;$("redraw").textContent="Redraw everyone";run()}else{$("redraw").dataset.sure=1;$("redraw").textContent="Tap again: old links stop matching"}});
+}
+
+function reveal(data){
+  $("org").hidden=true;$("rev").hidden=false;
+  $("title").textContent=`Hi ${data.g}!`;
+  $("sub").textContent="Someone special is waiting on your gift. Ready to find out who?";
+  const facts=[];
+  if(data.b)facts.push("Budget: "+data.b);
+  if(data.d)facts.push("Exchange: "+data.d);
+  $("facts").innerHTML="";
+  facts.forEach(f=>{const s=document.createElement("span");s.textContent=f;$("facts").append(s)});
+  $("openBtn").addEventListener("click",()=>{
+    document.querySelector(".hero").classList.add("open");
+    $("pre").hidden=true;$("post").hidden=false;
+    $("rname").textContent=data.r;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>$("rev").classList.add("shown")));
+  });
+}
+
+const h=location.hash;
+let data=null;
+if(h.startsWith("#s-")){try{data=dec(h.slice(3))}catch(e){}}
+if(data&&data.g&&data.r)reveal(data);else organizer();
+}
+</script>
+</body>
+</html>
