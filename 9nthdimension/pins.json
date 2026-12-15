@@ -304,6 +304,17 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-14T20:04",
+   "status": "published",
+   "title": "My God, My God, Why Hast Thou Forsaken Me: Psalm 22 and Why Jesus Prayed It on the Cross",
+   "link": "https://9nthdimension.com/ladder/practice/what-does-psalm-22-say/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121780467/",
+   "image": "https://i.pinimg.com/400x300/26/65/52/266552243603faff1510123d0c2b150d.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-13T20:02",
    "status": "published",
    "title": "Catholic vs Protestant Bible: Why the Apocrypha and Deuterocanonical Books Differ",
@@ -513,6 +524,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-14T10:47-08:00"
+  "9nth Dimension": "2026-12-15T10:47-08:00"
  }
 }
