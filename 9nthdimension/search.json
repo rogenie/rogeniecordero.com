@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-08T22:37+00:00",
+ "generated": "2026-12-15T21:37+00:00",
  "days": 28,
- "start": "2026-11-08",
- "end": "2026-12-05",
- "prev_start": "2026-10-11",
- "prev_end": "2026-11-07",
+ "start": "2026-11-15",
+ "end": "2026-12-12",
+ "prev_start": "2026-10-18",
+ "prev_end": "2026-11-14",
  "queries_hidden": false,
  "status": "on",
  "errors": [],
@@ -17,8 +17,8 @@
    "kind": "domain",
    "totals": {
     "clicks": 1,
-    "impressions": 328,
-    "ctr": 0.3,
+    "impressions": 382,
+    "ctr": 0.26,
     "position": 60.7
    },
    "prev": {
@@ -122,15 +122,57 @@
      "2026-12-05",
      0,
      19
+    ],
+    [
+     "2026-12-06",
+     0,
+     16
+    ],
+    [
+     "2026-12-07",
+     0,
+     17
+    ],
+    [
+     "2026-12-08",
+     0,
+     5
+    ],
+    [
+     "2026-12-09",
+     0,
+     9
+    ],
+    [
+     "2026-12-10",
+     0,
+     2
+    ],
+    [
+     "2026-12-11",
+     0,
+     3
+    ],
+    [
+     "2026-12-12",
+     0,
+     2
     ]
    ],
    "pages": [
     {
      "page": "https://9nthdimension.com/ladder/",
      "clicks": 1,
-     "impressions": 45,
-     "ctr": 2.22,
-     "position": 17.2
+     "impressions": 51,
+     "ctr": 1.96,
+     "position": 19.6
+    },
+    {
+     "page": "http://9nthdimension.com/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 13
     },
     {
      "page": "https://9nthdimension.com/",
@@ -156,23 +198,23 @@
     {
      "page": "https://9nthdimension.com/ladder/abiding/",
      "clicks": 0,
-     "impressions": 5,
+     "impressions": 7,
      "ctr": 0,
-     "position": 6.4
+     "position": 6.1
     },
     {
      "page": "https://9nthdimension.com/ladder/abiding/who-is-the-angel-of-the-lord/",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 6,
      "ctr": 0,
-     "position": 91
+     "position": 74
     },
     {
      "page": "https://9nthdimension.com/ladder/awakening/does-jude-quote-enoch/",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 17,
      "ctr": 0,
-     "position": 75.8
+     "position": 70.5
     },
     {
      "page": "https://9nthdimension.com/ladder/awakening/what-are-the-dead-sea-scrolls/",
@@ -184,19 +226,26 @@
     {
      "page": "https://9nthdimension.com/ladder/awakening/what-is-the-book-of-enoch/",
      "clicks": 0,
-     "impressions": 13,
+     "impressions": 20,
      "ctr": 0,
-     "position": 70.5
-    },
-    {
-     "page": "https://9nthdimension.com/ladder/awakening/who-were-the-nephilim/",
-     "clicks": 0,
-     "impressions": 6,
-     "ctr": 0,
-     "position": 10
+     "position": 71.0
     }
    ],
    "queries": [
+    {
+     "query": "angel of jehovah",
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 64.8
+    },
+    {
+     "query": "angel of the lord in old testament",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 94
+    },
     {
      "query": "angel old testament",
      "clicks": 0,
@@ -240,32 +289,18 @@
      "position": 63
     },
     {
+     "query": "book of enoch jude",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 65
+    },
+    {
      "query": "book of enoch wikipedia",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
      "position": 77
-    },
-    {
-     "query": "book of scrolls",
-     "clicks": 0,
-     "impressions": 9,
-     "ctr": 0,
-     "position": 72.9
-    },
-    {
-     "query": "books in catholic bible vs protestant",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 83
-    },
-    {
-     "query": "catholic bible differences",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 72
     }
    ],
    "near": []
@@ -278,9 +313,9 @@
    "kind": "domain",
    "totals": {
     "clicks": 0,
-    "impressions": 99,
+    "impressions": 140,
     "ctr": 0,
-    "position": 26.2
+    "position": 34.8
    },
    "prev": {
     "clicks": 0,
@@ -383,22 +418,57 @@
      "2026-12-05",
      0,
      0
+    ],
+    [
+     "2026-12-06",
+     0,
+     1
+    ],
+    [
+     "2026-12-07",
+     0,
+     5
+    ],
+    [
+     "2026-12-08",
+     0,
+     1
+    ],
+    [
+     "2026-12-09",
+     0,
+     2
+    ],
+    [
+     "2026-12-10",
+     0,
+     5
+    ],
+    [
+     "2026-12-11",
+     0,
+     15
+    ],
+    [
+     "2026-12-12",
+     0,
+     12
     ]
    ],
    "pages": [
     {
      "page": "https://aetasliveforever.com/",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 12,
      "ctr": 0,
-     "position": 6.2
+     "position": 10.2
     },
     {
      "page": "https://aetasliveforever.com/about/",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 9,
      "ctr": 0,
-     "position": 26.2
+     "position": 19.7
     },
     {
      "page": "https://aetasliveforever.com/fitness/vo2-max-women/",
@@ -406,6 +476,13 @@
      "impressions": 6,
      "ctr": 0,
      "position": 75.2
+    },
+    {
+     "page": "https://aetasliveforever.com/foundations/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 1
     },
     {
      "page": "https://aetasliveforever.com/foundations/deep-sleep-after-35/",
@@ -422,6 +499,20 @@
      "position": 70
     },
     {
+     "page": "https://aetasliveforever.com/hair/hair-thinning-perimenopause/",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 2.5
+    },
+    {
+     "page": "https://aetasliveforever.com/hair/prp-hair-loss-women/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 73
+    },
+    {
      "page": "https://aetasliveforever.com/hair/rosemary-oil-hair-growth/",
      "clicks": 0,
      "impressions": 8,
@@ -429,41 +520,41 @@
      "position": 28.6
     },
     {
-     "page": "https://aetasliveforever.com/news/menopause-physiological-cliff-study/",
+     "page": "https://aetasliveforever.com/hair/saw-palmetto-hair-women/",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 14,
      "ctr": 0,
-     "position": 7
-    },
-    {
-     "page": "https://aetasliveforever.com/skin/",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 4
-    },
-    {
-     "page": "https://aetasliveforever.com/skin/red-light-therapy-skin-over-40/",
-     "clicks": 0,
-     "impressions": 29,
-     "ctr": 0,
-     "position": 10.9
-    },
-    {
-     "page": "https://aetasliveforever.com/supplements/creatine-for-women-over-40/",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 36
+     "position": 85.6
     }
    ],
    "queries": [
     {
      "query": "aetas",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 3,
      "ctr": 0,
-     "position": 9
+     "position": 46.3
+    },
+    {
+     "query": "amazentis urolithin a",
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 63.8
+    },
+    {
+     "query": "benefits of saw palmetto for women",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 94
+    },
+    {
+     "query": "best saw palmetto for women",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 66
     },
     {
      "query": "creatine for women over 40",
@@ -473,6 +564,20 @@
      "position": 36
     },
     {
+     "query": "does saw palmetto work",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 83
+    },
+    {
+     "query": "gras urolithin a",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 94
+    },
+    {
      "query": "mib 626",
      "clicks": 0,
      "impressions": 1,
@@ -480,53 +585,18 @@
      "position": 79
     },
     {
+     "query": "mib-626 nmn",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 90
+    },
+    {
      "query": "nad+ for women",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
      "position": 11
-    },
-    {
-     "query": "rosemary oil hair growth randomized trial minoxidil 2015",
-     "clicks": 0,
-     "impressions": 2,
-     "ctr": 0,
-     "position": 44.5
-    },
-    {
-     "query": "sundhedsliv urolithin a",
-     "clicks": 0,
-     "impressions": 4,
-     "ctr": 0,
-     "position": 40.8
-    },
-    {
-     "query": "urolithin a side effects",
-     "clicks": 0,
-     "impressions": 5,
-     "ctr": 0,
-     "position": 55.6
-    },
-    {
-     "query": "vo2 max for women",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 84
-    },
-    {
-     "query": "what is good vo2 max for women",
-     "clicks": 0,
-     "impressions": 2,
-     "ctr": 0,
-     "position": 94.5
-    },
-    {
-     "query": "women vo2 max",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 87
     }
    ],
    "near": []
@@ -539,52 +609,17 @@
    "kind": "domain",
    "totals": {
     "clicks": 2,
-    "impressions": 490,
-    "ctr": 0.41,
-    "position": 64.4
+    "impressions": 647,
+    "ctr": 0.31,
+    "position": 69.4
    },
    "prev": {
     "clicks": 0,
-    "impressions": 48,
+    "impressions": 99,
     "ctr": 0,
-    "position": 44.4
+    "position": 37.6
    },
    "daily": [
-    [
-     "2026-11-08",
-     0,
-     13
-    ],
-    [
-     "2026-11-09",
-     0,
-     7
-    ],
-    [
-     "2026-11-10",
-     0,
-     5
-    ],
-    [
-     "2026-11-11",
-     0,
-     7
-    ],
-    [
-     "2026-11-12",
-     0,
-     6
-    ],
-    [
-     "2026-11-13",
-     0,
-     12
-    ],
-    [
-     "2026-11-14",
-     0,
-     1
-    ],
     [
      "2026-11-15",
      0,
@@ -689,57 +724,85 @@
      "2026-12-05",
      0,
      27
+    ],
+    [
+     "2026-12-06",
+     0,
+     42
+    ],
+    [
+     "2026-12-07",
+     0,
+     34
+    ],
+    [
+     "2026-12-08",
+     0,
+     28
+    ],
+    [
+     "2026-12-09",
+     0,
+     30
+    ],
+    [
+     "2026-12-10",
+     0,
+     35
+    ],
+    [
+     "2026-12-11",
+     0,
+     21
+    ],
+    [
+     "2026-12-12",
+     0,
+     18
     ]
    ],
    "pages": [
     {
      "page": "https://bookbytellc.com/",
      "clicks": 1,
-     "impressions": 9,
-     "ctr": 11.11,
-     "position": 3.7
+     "impressions": 15,
+     "ctr": 6.67,
+     "position": 6.7
     },
     {
      "page": "https://bookbytellc.com/ai-accounting/irs-iris-1099-e-filing-fire-retiring/",
      "clicks": 1,
-     "impressions": 5,
-     "ctr": 20.0,
-     "position": 10.4
-    },
-    {
-     "page": "http://bookbytellc.com/",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 1
+     "impressions": 6,
+     "ctr": 16.67,
+     "position": 10
     },
     {
      "page": "https://bookbytellc.com/ai-accounting/ai-bank-reconciliation/",
      "clicks": 0,
-     "impressions": 364,
+     "impressions": 523,
      "ctr": 0,
-     "position": 77.8
+     "position": 80.1
     },
     {
      "page": "https://bookbytellc.com/ai-accounting/ai-excel-google-sheets-bookkeeping/",
      "clicks": 0,
-     "impressions": 3,
+     "impressions": 10,
      "ctr": 0,
-     "position": 12
+     "position": 6.8
     },
     {
      "page": "https://bookbytellc.com/ai-accounting/ai-invoices-payment-reminders/",
      "clicks": 0,
-     "impressions": 3,
+     "impressions": 6,
      "ctr": 0,
-     "position": 25.7
+     "position": 17
     },
     {
      "page": "https://bookbytellc.com/ai-accounting/ai-prompts-categorize-transactions/",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 3,
      "ctr": 0,
-     "position": 4.5
+     "position": 6.7
     },
     {
      "page": "https://bookbytellc.com/ai-accounting/ai-receipt-scanning/",
@@ -758,9 +821,16 @@
     {
      "page": "https://bookbytellc.com/ai-accounting/chart-of-accounts-with-ai/",
      "clicks": 0,
-     "impressions": 3,
+     "impressions": 6,
      "ctr": 0,
-     "position": 4.7
+     "position": 47.2
+    },
+    {
+     "page": "https://bookbytellc.com/ai-accounting/chatgpt-vs-claude-vs-gemini-bookkeeping/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 9
     }
    ],
    "queries": [
@@ -772,67 +842,67 @@
      "position": 15
     },
     {
+     "query": "accounting self employed",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 87
+    },
+    {
      "query": "ai account reconciliation",
      "clicks": 0,
-     "impressions": 29,
+     "impressions": 40,
      "ctr": 0,
-     "position": 85.5
+     "position": 86.6
+    },
+    {
+     "query": "ai accounting reconciliation",
+     "clicks": 0,
+     "impressions": 7,
+     "ctr": 0,
+     "position": 88.9
     },
     {
      "query": "ai agent for bank reconciliation",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0,
-     "position": 11
+     "position": 34.5
     },
     {
      "query": "ai bank reconciliation",
      "clicks": 0,
-     "impressions": 33,
+     "impressions": 56,
      "ctr": 0,
-     "position": 76.6
+     "position": 75.9
     },
     {
      "query": "ai bank reconciliation software",
      "clicks": 0,
-     "impressions": 14,
+     "impressions": 26,
      "ctr": 0,
-     "position": 93.2
+     "position": 91.5
     },
     {
      "query": "ai for bank reconciliation",
      "clicks": 0,
-     "impressions": 20,
+     "impressions": 33,
      "ctr": 0,
-     "position": 84.0
+     "position": 82.2
     },
     {
      "query": "ai for reconciliation",
      "clicks": 0,
-     "impressions": 15,
+     "impressions": 20,
      "ctr": 0,
-     "position": 76.9
+     "position": 77.6
     },
     {
-     "query": "ai in balance sheet reconciliation",
+     "query": "ai in account reconciliation",
      "clicks": 0,
-     "impressions": 17,
+     "impressions": 3,
      "ctr": 0,
-     "position": 94.6
-    },
-    {
-     "query": "ai in bank reconciliation",
-     "clicks": 0,
-     "impressions": 19,
-     "ctr": 0,
-     "position": 76.4
-    },
-    {
-     "query": "ai powered reconciliation",
-     "clicks": 0,
-     "impressions": 25,
-     "ctr": 0,
-     "position": 82.6
+     "position": 83
     }
    ],
    "near": []
@@ -844,53 +914,18 @@
    "permission": "siteOwner",
    "kind": "domain",
    "totals": {
-    "clicks": 4,
-    "impressions": 682,
-    "ctr": 0.59,
-    "position": 22.7
+    "clicks": 2,
+    "impressions": 1042,
+    "ctr": 0.19,
+    "position": 23.9
    },
    "prev": {
-    "clicks": 3,
-    "impressions": 24,
-    "ctr": 12.5,
-    "position": 5.4
+    "clicks": 5,
+    "impressions": 63,
+    "ctr": 7.94,
+    "position": 5.9
    },
    "daily": [
-    [
-     "2026-11-08",
-     0,
-     5
-    ],
-    [
-     "2026-11-09",
-     0,
-     2
-    ],
-    [
-     "2026-11-10",
-     0,
-     5
-    ],
-    [
-     "2026-11-11",
-     2,
-     18
-    ],
-    [
-     "2026-11-12",
-     0,
-     5
-    ],
-    [
-     "2026-11-13",
-     0,
-     3
-    ],
-    [
-     "2026-11-14",
-     0,
-     1
-    ],
     [
      "2026-11-15",
      0,
@@ -995,29 +1030,57 @@
      "2026-12-05",
      0,
      41
+    ],
+    [
+     "2026-12-06",
+     0,
+     39
+    ],
+    [
+     "2026-12-07",
+     0,
+     129
+    ],
+    [
+     "2026-12-08",
+     0,
+     61
+    ],
+    [
+     "2026-12-09",
+     0,
+     50
+    ],
+    [
+     "2026-12-10",
+     0,
+     30
+    ],
+    [
+     "2026-12-11",
+     0,
+     40
+    ],
+    [
+     "2026-12-12",
+     0,
+     50
     ]
    ],
    "pages": [
     {
      "page": "https://computatio.io/",
-     "clicks": 3,
-     "impressions": 142,
-     "ctr": 2.11,
-     "position": 5.7
+     "clicks": 1,
+     "impressions": 141,
+     "ctr": 0.71,
+     "position": 5.5
     },
     {
      "page": "https://computatio.io/about/rogenie/",
      "clicks": 1,
-     "impressions": 240,
-     "ctr": 0.42,
-     "position": 6.0
-    },
-    {
-     "page": "http://computatio.io/",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 12
+     "impressions": 323,
+     "ctr": 0.31,
+     "position": 6.1
     },
     {
      "page": "https://computatio.io/#book",
@@ -1043,23 +1106,23 @@
     {
      "page": "https://computatio.io/about/",
      "clicks": 0,
-     "impressions": 26,
+     "impressions": 34,
      "ctr": 0,
      "position": 5.3
     },
     {
      "page": "https://computatio.io/answers/",
      "clicks": 0,
-     "impressions": 49,
+     "impressions": 65,
      "ctr": 0,
-     "position": 26.8
+     "position": 22.3
     },
     {
      "page": "https://computatio.io/answers/agency-cash-flow-slow-paying-clients/",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 4,
      "ctr": 0,
-     "position": 55
+     "position": 22.5
     },
     {
      "page": "https://computatio.io/answers/bank-balance-doesnt-match-quickbooks/",
@@ -1067,16 +1130,16 @@
      "impressions": 19,
      "ctr": 0,
      "position": 12.6
+    },
+    {
+     "page": "https://computatio.io/answers/how-to-catch-up-on-bookkeeping/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 86
     }
    ],
    "queries": [
-    {
-     "query": "computatio",
-     "clicks": 1,
-     "impressions": 90,
-     "ctr": 1.11,
-     "position": 3.9
-    },
     {
      "query": "163.com bookkeeping services",
      "clicks": 0,
@@ -1085,25 +1148,32 @@
      "position": 72.7
     },
     {
+     "query": "accountant receipt cleanup",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 69
+    },
+    {
      "query": "accounting clean up",
      "clicks": 0,
-     "impressions": 2,
+     "impressions": 4,
      "ctr": 0,
-     "position": 77.5
+     "position": 60.2
     },
     {
      "query": "accounting cleanup",
      "clicks": 0,
-     "impressions": 12,
+     "impressions": 20,
      "ctr": 0,
-     "position": 70.1
+     "position": 70.0
     },
     {
      "query": "accounting cleanup support",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 4,
      "ctr": 0,
-     "position": 60
+     "position": 79.2
     },
     {
      "query": "accounting-review-cleanup",
@@ -1120,6 +1190,13 @@
      "position": 78
     },
     {
+     "query": "best monthly bookkeeping services for advertising agencies",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 19
+    },
+    {
      "query": "bookbyte",
      "clicks": 0,
      "impressions": 4,
@@ -1132,22 +1209,29 @@
      "impressions": 1,
      "ctr": 0,
      "position": 97
-    },
-    {
-     "query": "bookkeeping clean up",
-     "clicks": 0,
-     "impressions": 17,
-     "ctr": 0,
-     "position": 66.3
     }
    ],
    "near": [
     {
+     "query": "monthly bookkeeping",
+     "clicks": 0,
+     "impressions": 112,
+     "ctr": 0,
+     "position": 19.1
+    },
+    {
      "query": "where will i find answers to bookkeeping",
      "clicks": 0,
-     "impressions": 31,
+     "impressions": 47,
      "ctr": 0,
      "position": 8.4
+    },
+    {
+     "query": "monthly bookkeeper",
+     "clicks": 0,
+     "impressions": 28,
+     "ctr": 0,
+     "position": 18.9
     }
    ]
   },
@@ -1159,9 +1243,9 @@
    "kind": "domain",
    "totals": {
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 66,
     "ctr": 0,
-    "position": 20.2
+    "position": 19.7
    },
    "prev": {
     "clicks": 0,
@@ -1254,15 +1338,50 @@
      "2026-12-05",
      0,
      2
+    ],
+    [
+     "2026-12-06",
+     0,
+     0
+    ],
+    [
+     "2026-12-07",
+     0,
+     6
+    ],
+    [
+     "2026-12-08",
+     0,
+     1
+    ],
+    [
+     "2026-12-09",
+     0,
+     16
+    ],
+    [
+     "2026-12-10",
+     0,
+     2
+    ],
+    [
+     "2026-12-11",
+     0,
+     6
+    ],
+    [
+     "2026-12-12",
+     0,
+     3
     ]
    ],
    "pages": [
     {
      "page": "https://intelligentiaantiqua.com/",
      "clicks": 0,
-     "impressions": 5,
+     "impressions": 6,
      "ctr": 0,
-     "position": 5.6
+     "position": 6.5
     },
     {
      "page": "https://intelligentiaantiqua.com/about/",
@@ -1272,6 +1391,20 @@
      "position": 4
     },
     {
+     "page": "https://intelligentiaantiqua.com/articles/ai-holiday-shopping-scams/",
+     "clicks": 0,
+     "impressions": 7,
+     "ctr": 0,
+     "position": 17.3
+    },
+    {
+     "page": "https://intelligentiaantiqua.com/articles/ai-investment-scams/",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 64
+    },
+    {
      "page": "https://intelligentiaantiqua.com/articles/ai-scams-voice-clones-and-deepfakes/",
      "clicks": 0,
      "impressions": 20,
@@ -1279,25 +1412,39 @@
      "position": 28.4
     },
     {
+     "page": "https://intelligentiaantiqua.com/articles/how-to-ask-a-clear-question/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 6
+    },
+    {
+     "page": "https://intelligentiaantiqua.com/articles/what-alignment-means/",
+     "clicks": 0,
+     "impressions": 16,
+     "ctr": 0,
+     "position": 22.2
+    },
+    {
+     "page": "https://intelligentiaantiqua.com/articles/what-not-to-tell-ai-chatbots/",
+     "clicks": 0,
+     "impressions": 5,
+     "ctr": 0,
+     "position": 6.4
+    },
+    {
+     "page": "https://intelligentiaantiqua.com/articles/will-ai-take-my-job/",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 1
+    },
+    {
      "page": "https://intelligentiaantiqua.com/glossary/",
      "clicks": 0,
      "impressions": 4,
      "ctr": 0,
      "position": 7.5
-    },
-    {
-     "page": "https://intelligentiaantiqua.com/pillars/privacy-and-data/",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 3
-    },
-    {
-     "page": "https://intelligentiaantiqua.com/pillars/using-assistants/",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 11
     }
    ],
    "queries": [
@@ -1309,11 +1456,39 @@
      "position": 73
     },
     {
+     "query": "harrison tang spokeo",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 59
+    },
+    {
      "query": "how do contact centers detect voice deepfakes and fraud calls?",
      "clicks": 0,
      "impressions": 2,
      "ctr": 0,
      "position": 9
+    },
+    {
+     "query": "is ai investing real",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 76
+    },
+    {
+     "query": "long-term existential risks",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 1
+    },
+    {
+     "query": "superalignment ai",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 94
     }
    ],
    "near": []
@@ -1325,10 +1500,10 @@
    "permission": "siteOwner",
    "kind": "domain",
    "totals": {
-    "clicks": 12,
-    "impressions": 932,
-    "ctr": 1.29,
-    "position": 18.4
+    "clicks": 18,
+    "impressions": 1419,
+    "ctr": 1.27,
+    "position": 20.0
    },
    "prev": {
     "clicks": 0,
@@ -1406,43 +1581,85 @@
      "2026-12-05",
      2,
      103
+    ],
+    [
+     "2026-12-06",
+     0,
+     149
+    ],
+    [
+     "2026-12-07",
+     0,
+     133
+    ],
+    [
+     "2026-12-08",
+     3,
+     88
+    ],
+    [
+     "2026-12-09",
+     2,
+     60
+    ],
+    [
+     "2026-12-10",
+     0,
+     13
+    ],
+    [
+     "2026-12-11",
+     1,
+     18
+    ],
+    [
+     "2026-12-12",
+     0,
+     26
     ]
    ],
    "pages": [
     {
      "page": "https://mynatalnotes.com/vedic-astrology/december-2026/",
-     "clicks": 5,
-     "impressions": 418,
-     "ctr": 1.2,
-     "position": 7.7
+     "clicks": 10,
+     "impressions": 684,
+     "ctr": 1.46,
+     "position": 7.4
     },
     {
      "page": "https://mynatalnotes.com/guides/rahu-ketu-transit-2026-2028/",
      "clicks": 3,
-     "impressions": 44,
-     "ctr": 6.82,
-     "position": 20.4
+     "impressions": 49,
+     "ctr": 6.12,
+     "position": 24.3
     },
     {
      "page": "https://mynatalnotes.com/sidereal-horoscope/",
      "clicks": 2,
-     "impressions": 11,
-     "ctr": 18.18,
-     "position": 47.8
+     "impressions": 32,
+     "ctr": 6.25,
+     "position": 64.6
     },
     {
      "page": "https://mynatalnotes.com/guides/jupiter-transit-2027/",
      "clicks": 1,
-     "impressions": 184,
-     "ctr": 0.54,
-     "position": 11.7
+     "impressions": 263,
+     "ctr": 0.38,
+     "position": 11.0
+    },
+    {
+     "page": "https://mynatalnotes.com/journals/pisces/",
+     "clicks": 1,
+     "impressions": 12,
+     "ctr": 8.33,
+     "position": 12.7
     },
     {
      "page": "https://mynatalnotes.com/sidereal-horoscope/virgo/december-2026/",
      "clicks": 1,
-     "impressions": 59,
-     "ctr": 1.69,
-     "position": 32.4
+     "impressions": 67,
+     "ctr": 1.49,
+     "position": 35.6
     },
     {
      "page": "https://mynatalnotes.com/",
@@ -1454,30 +1671,23 @@
     {
      "page": "https://mynatalnotes.com/guides/",
      "clicks": 0,
-     "impressions": 8,
+     "impressions": 27,
      "ctr": 0,
-     "position": 12.4
+     "position": 22.9
     },
     {
      "page": "https://mynatalnotes.com/guides/saturn-transit-2027-aries/",
      "clicks": 0,
-     "impressions": 12,
+     "impressions": 21,
      "ctr": 0,
-     "position": 26.9
+     "position": 41.4
     },
     {
      "page": "https://mynatalnotes.com/guides/sidereal-vs-tropical-astrology/",
      "clicks": 0,
-     "impressions": 92,
+     "impressions": 113,
      "ctr": 0,
-     "position": 50.2
-    },
-    {
-     "page": "https://mynatalnotes.com/journals/aquarius/",
-     "clicks": 0,
-     "impressions": 9,
-     "ctr": 0,
-     "position": 17.4
+     "position": 55.3
     }
    ],
    "queries": [
@@ -1489,6 +1699,13 @@
      "position": 24
     },
     {
+     "query": "2027 jupiter",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 9.5
+    },
+    {
      "query": "2027 jupiter transit",
      "clicks": 0,
      "impressions": 1,
@@ -1496,11 +1713,25 @@
      "position": 4
     },
     {
-     "query": "aquarius journal",
+     "query": "2027 jupiter year",
      "clicks": 0,
      "impressions": 2,
      "ctr": 0,
-     "position": 27.5
+     "position": 8
+    },
+    {
+     "query": "aquarius journal",
+     "clicks": 0,
+     "impressions": 3,
+     "ctr": 0,
+     "position": 28
+    },
+    {
+     "query": "astrology sidereal",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 83
     },
     {
      "query": "astrology transits december 2026",
@@ -1517,39 +1748,18 @@
      "position": 40
     },
     {
-     "query": "is sidereal astrology more accurate",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 23
-    },
-    {
-     "query": "jupiter enters virgo july 2027 date",
+     "query": "in vedic?",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
      "position": 2
     },
     {
-     "query": "jupiter in leo 2027",
+     "query": "is sidereal astrology more accurate",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
-     "position": 35
-    },
-    {
-     "query": "jupiter nakshatra transit 2027",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 28
-    },
-    {
-     "query": "jupiter transit 2026 to 2027 vedic astrology",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 37
+     "position": 23
     }
    ],
    "near": []
@@ -1562,52 +1772,17 @@
    "kind": "domain",
    "totals": {
     "clicks": 0,
-    "impressions": 128,
+    "impressions": 121,
     "ctr": 0,
-    "position": 22.4
+    "position": 16.7
    },
    "prev": {
     "clicks": 0,
-    "impressions": 24,
+    "impressions": 56,
     "ctr": 0,
-    "position": 41.3
+    "position": 42.7
    },
    "daily": [
-    [
-     "2026-11-08",
-     0,
-     5
-    ],
-    [
-     "2026-11-09",
-     0,
-     14
-    ],
-    [
-     "2026-11-10",
-     0,
-     4
-    ],
-    [
-     "2026-11-11",
-     0,
-     3
-    ],
-    [
-     "2026-11-12",
-     0,
-     4
-    ],
-    [
-     "2026-11-13",
-     0,
-     2
-    ],
-    [
-     "2026-11-14",
-     0,
-     0
-    ],
     [
      "2026-11-15",
      0,
@@ -1712,64 +1887,92 @@
      "2026-12-05",
      0,
      2
+    ],
+    [
+     "2026-12-06",
+     0,
+     7
+    ],
+    [
+     "2026-12-07",
+     0,
+     5
+    ],
+    [
+     "2026-12-08",
+     0,
+     3
+    ],
+    [
+     "2026-12-09",
+     0,
+     1
+    ],
+    [
+     "2026-12-10",
+     0,
+     2
+    ],
+    [
+     "2026-12-11",
+     0,
+     4
+    ],
+    [
+     "2026-12-12",
+     0,
+     3
     ]
    ],
    "pages": [
     {
      "page": "https://parvaregina.com/",
      "clicks": 0,
-     "impressions": 6,
+     "impressions": 2,
      "ctr": 0,
      "position": 3.5
     },
     {
      "page": "https://parvaregina.com/about/",
      "clicks": 0,
-     "impressions": 6,
-     "ctr": 0,
-     "position": 4
-    },
-    {
-     "page": "https://parvaregina.com/ageless-reset/",
-     "clicks": 0,
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0,
      "position": 3
     },
     {
      "page": "https://parvaregina.com/bones/strength-training-bone-density-menopause/",
      "clicks": 0,
-     "impressions": 44,
+     "impressions": 52,
      "ctr": 0,
-     "position": 3.5
+     "position": 5.0
     },
     {
      "page": "https://parvaregina.com/editorial-policy/",
      "clicks": 0,
-     "impressions": 2,
+     "impressions": 4,
      "ctr": 0,
      "position": 4.5
     },
     {
      "page": "https://parvaregina.com/evidence/creatine-for-women-over-40/",
      "clicks": 0,
-     "impressions": 14,
+     "impressions": 16,
      "ctr": 0,
-     "position": 50.5
+     "position": 43.4
     },
     {
      "page": "https://parvaregina.com/fitness/",
      "clicks": 0,
      "impressions": 7,
      "ctr": 0,
-     "position": 10.9
+     "position": 15.1
     },
     {
      "page": "https://parvaregina.com/fitness/vo2-max-women/",
      "clicks": 0,
-     "impressions": 13,
+     "impressions": 4,
      "ctr": 0,
-     "position": 80.6
+     "position": 9
     },
     {
      "page": "https://parvaregina.com/hair/female-hair-loss-causes/",
@@ -1777,6 +1980,13 @@
      "impressions": 7,
      "ctr": 0,
      "position": 47.7
+    },
+    {
+     "page": "https://parvaregina.com/hair/minoxidil-for-women/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 84
     },
     {
      "page": "https://parvaregina.com/hair/rosemary-oil-hair-growth/",
@@ -1787,13 +1997,6 @@
     }
    ],
    "queries": [
-    {
-     "query": "52 vo2 max women",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 90
-    },
     {
      "query": "alopecia women symptoms",
      "clicks": 0,
@@ -1818,23 +2021,23 @@
     {
      "query": "creatine for women over 40",
      "clicks": 0,
-     "impressions": 7,
+     "impressions": 9,
      "ctr": 0,
-     "position": 87.9
+     "position": 63
+    },
+    {
+     "query": "creatine good for women over 40",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 40
     },
     {
      "query": "mitopure side effects",
      "clicks": 0,
-     "impressions": 5,
+     "impressions": 6,
      "ctr": 0,
-     "position": 9.8
-    },
-    {
-     "query": "parva health",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 11
+     "position": 9.3
     },
     {
      "query": "reasons for hair loss female",
@@ -1867,53 +2070,18 @@
    "permission": "siteOwner",
    "kind": "domain",
    "totals": {
-    "clicks": 27,
-    "impressions": 1432,
-    "ctr": 1.89,
-    "position": 16.4
-   },
-   "prev": {
-    "clicks": 4,
-    "impressions": 25,
-    "ctr": 16.0,
+    "clicks": 19,
+    "impressions": 2120,
+    "ctr": 0.9,
     "position": 15.5
    },
+   "prev": {
+    "clicks": 17,
+    "impressions": 120,
+    "ctr": 14.17,
+    "position": 17.7
+   },
    "daily": [
-    [
-     "2026-11-08",
-     3,
-     7
-    ],
-    [
-     "2026-11-09",
-     3,
-     20
-    ],
-    [
-     "2026-11-10",
-     0,
-     6
-    ],
-    [
-     "2026-11-11",
-     4,
-     16
-    ],
-    [
-     "2026-11-12",
-     1,
-     13
-    ],
-    [
-     "2026-11-13",
-     1,
-     11
-    ],
-    [
-     "2026-11-14",
-     1,
-     22
-    ],
     [
      "2026-11-15",
      1,
@@ -2018,36 +2186,85 @@
      "2026-12-05",
      1,
      107
+    ],
+    [
+     "2026-12-06",
+     0,
+     77
+    ],
+    [
+     "2026-12-07",
+     1,
+     103
+    ],
+    [
+     "2026-12-08",
+     1,
+     127
+    ],
+    [
+     "2026-12-09",
+     1,
+     113
+    ],
+    [
+     "2026-12-10",
+     2,
+     129
+    ],
+    [
+     "2026-12-11",
+     0,
+     134
+    ],
+    [
+     "2026-12-12",
+     0,
+     100
     ]
    ],
    "pages": [
     {
      "page": "https://pinoymobilemechanic.com/",
-     "clicks": 17,
-     "impressions": 410,
-     "ctr": 4.15,
-     "position": 24.6
+     "clicks": 9,
+     "impressions": 452,
+     "ctr": 1.99,
+     "position": 23.9
     },
     {
      "page": "https://www.pinoymobilemechanic.com/",
-     "clicks": 7,
-     "impressions": 96,
-     "ctr": 7.29,
-     "position": 7.4
+     "clicks": 6,
+     "impressions": 109,
+     "ctr": 5.5,
+     "position": 6.8
     },
     {
      "page": "https://pinoymobilemechanic.com/why-us/",
-     "clicks": 3,
-     "impressions": 49,
-     "ctr": 6.12,
-     "position": 9.2
+     "clicks": 2,
+     "impressions": 48,
+     "ctr": 4.17,
+     "position": 9.7
+    },
+    {
+     "page": "https://pinoymobilemechanic.com/blog/alternator-replacement-cost/",
+     "clicks": 1,
+     "impressions": 399,
+     "ctr": 0.25,
+     "position": 15.8
+    },
+    {
+     "page": "https://pinoymobilemechanic.com/blog/brake-pad-replacement-cost-san-diego/",
+     "clicks": 1,
+     "impressions": 297,
+     "ctr": 0.34,
+     "position": 5.5
     },
     {
      "page": "https://pinoymobilemechanic.com/blog/mobile-mechanic-vs-repair-shop/",
      "clicks": 1,
-     "impressions": 80,
-     "ctr": 1.25,
-     "position": 10.1
+     "impressions": 96,
+     "ctr": 1.04,
+     "position": 9.8
     },
     {
      "page": "http://pinoymobilemechanic.com/blog/check-engine-light-flashing/",
@@ -2059,53 +2276,32 @@
     {
      "page": "http://pinoymobilemechanic.com/blog/mobile-mechanic-vs-repair-shop/",
      "clicks": 0,
-     "impressions": 3,
+     "impressions": 2,
      "ctr": 0,
-     "position": 10
+     "position": 9.5
     },
     {
-     "page": "https://pinoymobilemechanic.com/blog/alternator-replacement-cost/",
+     "page": "https://pinoymobilemechanic.com/blog/battery-light-on-while-driving/",
      "clicks": 0,
-     "impressions": 253,
+     "impressions": 91,
      "ctr": 0,
-     "position": 16.8
-    },
-    {
-     "page": "https://pinoymobilemechanic.com/blog/brake-pad-replacement-cost-san-diego/",
-     "clicks": 0,
-     "impressions": 182,
-     "ctr": 0,
-     "position": 5.7
+     "position": 10.7
     },
     {
      "page": "https://pinoymobilemechanic.com/blog/car-ac-blowing-hot-air/",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 9,
      "ctr": 0,
-     "position": 59
-    },
-    {
-     "page": "https://pinoymobilemechanic.com/blog/car-battery-keeps-dying/",
-     "clicks": 0,
-     "impressions": 287,
-     "ctr": 0,
-     "position": 9.4
+     "position": 49.2
     }
    ],
    "queries": [
     {
      "query": "pinoy mobile mechanic",
-     "clicks": 17,
-     "impressions": 53,
-     "ctr": 32.08,
-     "position": 2.2
-    },
-    {
-     "query": "pinoy mechanic",
-     "clicks": 2,
-     "impressions": 6,
-     "ctr": 33.33,
-     "position": 6.5
+     "clicks": 8,
+     "impressions": 41,
+     "ctr": 19.51,
+     "position": 2.5
     },
     {
      "query": "mobile mechanic miramar",
@@ -2115,11 +2311,25 @@
      "position": 9
     },
     {
+     "query": "pinoy mechanic",
+     "clicks": 1,
+     "impressions": 8,
+     "ctr": 12.5,
+     "position": 7.4
+    },
+    {
      "query": "2013 srx",
      "clicks": 0,
      "impressions": 2,
      "ctr": 0,
      "position": 8.5
+    },
+    {
+     "query": "air blowing hot in car",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 48
     },
     {
      "query": "all 4 wheels",
@@ -2138,9 +2348,9 @@
     {
      "query": "alternator cost to fix",
      "clicks": 0,
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0,
-     "position": 49
+     "position": 32
     },
     {
      "query": "alternator labor cost",
@@ -2155,13 +2365,6 @@
      "impressions": 1,
      "ctr": 0,
      "position": 10
-    },
-    {
-     "query": "alternator repair cost",
-     "clicks": 0,
-     "impressions": 14,
-     "ctr": 0,
-     "position": 28.9
     }
    ],
    "near": [
@@ -2171,6 +2374,13 @@
      "impressions": 13,
      "ctr": 0,
      "position": 11.8
+    },
+    {
+     "query": "how much does it cost to replace an alternator",
+     "clicks": 0,
+     "impressions": 12,
+     "ctr": 0,
+     "position": 18.8
     }
    ]
   },
@@ -2182,8 +2392,8 @@
    "kind": "domain",
    "totals": {
     "clicks": 2,
-    "impressions": 65,
-    "ctr": 3.08,
+    "impressions": 82,
+    "ctr": 2.44,
     "position": 10.7
    },
    "prev": {
@@ -2287,15 +2497,50 @@
      "2026-12-05",
      0,
      0
+    ],
+    [
+     "2026-12-06",
+     0,
+     3
+    ],
+    [
+     "2026-12-07",
+     0,
+     2
+    ],
+    [
+     "2026-12-08",
+     0,
+     4
+    ],
+    [
+     "2026-12-09",
+     0,
+     2
+    ],
+    [
+     "2026-12-10",
+     0,
+     2
+    ],
+    [
+     "2026-12-11",
+     0,
+     3
+    ],
+    [
+     "2026-12-12",
+     0,
+     1
     ]
    ],
    "pages": [
     {
      "page": "https://puroge.com/",
      "clicks": 2,
-     "impressions": 61,
-     "ctr": 3.28,
-     "position": 11.1
+     "impressions": 74,
+     "ctr": 2.7,
+     "position": 10.4
     },
     {
      "page": "http://puroge.com/journal/",
@@ -2305,25 +2550,32 @@
      "position": 2
     },
     {
+     "page": "https://puroge.com/colors/burgundy-and-red/",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 4
+    },
+    {
      "page": "https://puroge.com/look/burgundy-and-ivory/",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 5,
      "ctr": 0,
-     "position": 7.2
+     "position": 6.4
     },
     {
      "page": "https://puroge.com/looks/",
      "clicks": 0,
-     "impressions": 14,
+     "impressions": 17,
      "ctr": 0,
-     "position": 7.6
+     "position": 11
     },
     {
      "page": "https://puroge.com/story/",
      "clicks": 0,
-     "impressions": 25,
+     "impressions": 31,
      "ctr": 0,
-     "position": 5.2
+     "position": 5.4
     }
    ],
    "queries": [
@@ -2335,11 +2587,32 @@
      "position": 62.8
     },
     {
+     "query": "poroge",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 1
+    },
+    {
+     "query": "prouge",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 72
+    },
+    {
+     "query": "puroelegante.com",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 72
+    },
+    {
      "query": "puroge",
      "clicks": 0,
-     "impressions": 30,
+     "impressions": 38,
      "ctr": 0,
-     "position": 2.9
+     "position": 2.7
     },
     {
      "query": "purogia",
@@ -2358,10 +2631,10 @@
    "permission": "siteOwner",
    "kind": "domain",
    "totals": {
-    "clicks": 1,
-    "impressions": 208,
-    "ctr": 0.48,
-    "position": 40.0
+    "clicks": 2,
+    "impressions": 443,
+    "ctr": 0.45,
+    "position": 40.5
    },
    "prev": {
     "clicks": 0,
@@ -2454,15 +2727,50 @@
      "2026-12-05",
      0,
      73
+    ],
+    [
+     "2026-12-06",
+     1,
+     24
+    ],
+    [
+     "2026-12-07",
+     0,
+     35
+    ],
+    [
+     "2026-12-08",
+     0,
+     23
+    ],
+    [
+     "2026-12-09",
+     0,
+     39
+    ],
+    [
+     "2026-12-10",
+     0,
+     25
+    ],
+    [
+     "2026-12-11",
+     0,
+     52
+    ],
+    [
+     "2026-12-12",
+     0,
+     37
     ]
    ],
    "pages": [
     {
      "page": "https://satsplain.com/articles/crypto-scams-to-avoid/",
-     "clicks": 1,
-     "impressions": 49,
-     "ctr": 2.04,
-     "position": 59.1
+     "clicks": 2,
+     "impressions": 71,
+     "ctr": 2.82,
+     "position": 63.9
     },
     {
      "page": "http://satsplain.com/articles/what-is-a-seed-phrase/",
@@ -2481,16 +2789,16 @@
     {
      "page": "https://satsplain.com/",
      "clicks": 0,
-     "impressions": 3,
+     "impressions": 80,
      "ctr": 0,
-     "position": 3
+     "position": 5.0
     },
     {
      "page": "https://satsplain.com/about/",
      "clicks": 0,
-     "impressions": 2,
+     "impressions": 3,
      "ctr": 0,
-     "position": 1
+     "position": 2.3
     },
     {
      "page": "https://satsplain.com/affiliate-disclosure/",
@@ -2502,30 +2810,30 @@
     {
      "page": "https://satsplain.com/articles/cold-wallet-vs-hot-wallet/",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 9,
      "ctr": 0,
-     "position": 24.5
+     "position": 54.3
     },
     {
      "page": "https://satsplain.com/articles/crypto-atm-scams/",
      "clicks": 0,
-     "impressions": 2,
+     "impressions": 13,
      "ctr": 0,
-     "position": 18
+     "position": 45.4
+    },
+    {
+     "page": "https://satsplain.com/articles/crypto-on-cash-app-paypal-venmo/",
+     "clicks": 0,
+     "impressions": 5,
+     "ctr": 0,
+     "position": 24.4
     },
     {
      "page": "https://satsplain.com/articles/form-1099-da-explained/",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 35,
      "ctr": 0,
-     "position": 81.8
-    },
-    {
-     "page": "https://satsplain.com/articles/how-to-back-up-a-seed-phrase/",
-     "clicks": 0,
-     "impressions": 2,
-     "ctr": 0,
-     "position": 4.5
+     "position": 76.7
     }
    ],
    "queries": [
@@ -2544,6 +2852,27 @@
      "position": 50
     },
     {
+     "query": "1099 crypto",
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 95.5
+    },
+    {
+     "query": "1099 crypto form",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 100
+    },
+    {
+     "query": "1099-da form",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 97
+    },
+    {
      "query": "1099-da instructions",
      "clicks": 0,
      "impressions": 2,
@@ -2551,53 +2880,32 @@
      "position": 90
     },
     {
-     "query": "are cold wallets safer",
+     "query": "1099-da irs",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
-     "position": 73
+     "position": 96
     },
     {
-     "query": "are digital assets considered securities",
-     "clicks": 0,
-     "impressions": 2,
-     "ctr": 0,
-     "position": 88
-    },
-    {
-     "query": "bitcoin definition",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 8
-    },
-    {
-     "query": "bitcoin encyclopedia",
+     "query": "1bvbmseystwetqtfn5au4m4gfg7xjanvn2",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
      "position": 77
     },
     {
-     "query": "bitflyer scam",
-     "clicks": 0,
-     "impressions": 26,
-     "ctr": 0,
-     "position": 60.8
-    },
-    {
-     "query": "buy sats",
+     "query": "and 1099 da int reporting",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
-     "position": 86
+     "position": 98
     },
     {
-     "query": "crypto scam warning",
+     "query": "are cold wallets safer",
      "clicks": 0,
-     "impressions": 16,
+     "impressions": 3,
      "ctr": 0,
-     "position": 66.1
+     "position": 74.3
     }
    ],
    "near": []
@@ -2609,10 +2917,10 @@
    "permission": "siteOwner",
    "kind": "domain",
    "totals": {
-    "clicks": 4,
-    "impressions": 1269,
-    "ctr": 0.32,
-    "position": 8.7
+    "clicks": 5,
+    "impressions": 1492,
+    "ctr": 0.34,
+    "position": 11.1
    },
    "prev": {
     "clicks": 0,
@@ -2715,6 +3023,41 @@
      "2026-12-05",
      0,
      25
+    ],
+    [
+     "2026-12-06",
+     0,
+     29
+    ],
+    [
+     "2026-12-07",
+     1,
+     59
+    ],
+    [
+     "2026-12-08",
+     0,
+     38
+    ],
+    [
+     "2026-12-09",
+     0,
+     35
+    ],
+    [
+     "2026-12-10",
+     0,
+     24
+    ],
+    [
+     "2026-12-11",
+     0,
+     27
+    ],
+    [
+     "2026-12-12",
+     0,
+     11
     ]
    ],
    "pages": [
@@ -2726,25 +3069,39 @@
      "position": 9.5
     },
     {
+     "page": "https://tibimundum.com/about",
+     "clicks": 1,
+     "impressions": 7,
+     "ctr": 14.29,
+     "position": 1.7
+    },
+    {
      "page": "https://tibimundum.com/guides/christmas-new-year-pto-2026/",
      "clicks": 1,
-     "impressions": 276,
-     "ctr": 0.36,
-     "position": 5.3
+     "impressions": 364,
+     "ctr": 0.27,
+     "position": 5.7
     },
     {
      "page": "https://tibimundum.com/guides/thanksgiving-pto/",
      "clicks": 1,
-     "impressions": 412,
+     "impressions": 424,
      "ctr": 0.24,
      "position": 6.4
     },
     {
      "page": "https://tibimundum.com/",
      "clicks": 0,
-     "impressions": 3,
+     "impressions": 9,
      "ctr": 0,
-     "position": 30.7
+     "position": 22.1
+    },
+    {
+     "page": "https://tibimundum.com/generate",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 10
     },
     {
      "page": "https://tibimundum.com/guides/",
@@ -2763,30 +3120,16 @@
     {
      "page": "https://tibimundum.com/guides/15-pto-days-2027/",
      "clicks": 0,
-     "impressions": 35,
+     "impressions": 43,
      "ctr": 0,
-     "position": 10.4
+     "position": 9.7
     },
     {
      "page": "https://tibimundum.com/guides/average-pto-days-us/",
      "clicks": 0,
-     "impressions": 6,
+     "impressions": 80,
      "ctr": 0,
-     "position": 61.7
-    },
-    {
-     "page": "https://tibimundum.com/guides/best-days-to-take-off-2027/",
-     "clicks": 0,
-     "impressions": 36,
-     "ctr": 0,
-     "position": 13.3
-    },
-    {
-     "page": "https://tibimundum.com/guides/federal-holidays-2027/",
-     "clicks": 0,
-     "impressions": 62,
-     "ctr": 0,
-     "position": 11.0
+     "position": 52.6
     }
    ],
    "queries": [
@@ -2833,6 +3176,20 @@
      "position": 7
     },
     {
+     "query": "2027 long weekends",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 64
+    },
+    {
+     "query": "2027 weekend breaks",
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 78
+    },
+    {
      "query": "are there any floating holidays in 2027",
      "clicks": 0,
      "impressions": 2,
@@ -2840,25 +3197,11 @@
      "position": 7.5
     },
     {
-     "query": "average paid time off in us",
+     "query": "average amount of paid holidays in us",
      "clicks": 0,
      "impressions": 1,
      "ctr": 0,
-     "position": 84
-    },
-    {
-     "query": "average pto days in usa",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 29
-    },
-    {
-     "query": "average pto days per year",
-     "clicks": 0,
-     "impressions": 1,
-     "ctr": 0,
-     "position": 78
+     "position": 22
     }
    ],
    "near": []
