@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-15T20:09",
+   "status": "published",
+   "title": "Angel of the Lord in the Old Testament: Christ Before Bethlehem or God's Messenger?",
+   "link": "https://9nthdimension.com/ladder/abiding/who-is-the-angel-of-the-lord/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121856028/",
+   "image": "https://i.pinimg.com/400x300/63/9b/38/639b38e78def7bfbff75aacdf105a435.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-15T12:07",
+   "status": "published",
+   "title": "How to Read Bible Prophecy: End Times Teaching Without Date-Setting or Fear",
+   "link": "https://9nthdimension.com/ladder/healing/reading-prophecy-without-date-setting/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121831410/",
+   "image": "https://i.pinimg.com/400x300/09/44/df/0944df07495e832cce325d13fc8e3c7c.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-14T20:04",
    "status": "published",
    "title": "My God, My God, Why Hast Thou Forsaken Me: Psalm 22 and Why Jesus Prayed It on the Cross",
@@ -524,6 +546,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-15T10:47-08:00"
+  "9nth Dimension": "2026-12-16T10:47-08:00"
  }
 }
