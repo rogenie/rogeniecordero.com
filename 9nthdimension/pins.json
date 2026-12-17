@@ -304,6 +304,17 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-16T20:07",
+   "status": "published",
+   "title": "Council of Nicaea and the Bible: Did It Choose the Books? How the Canon Really Formed",
+   "link": "https://9nthdimension.com/ladder/foundations/who-decided-which-books-are-in-the-bible/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121931724/",
+   "image": "https://i.pinimg.com/400x300/af/04/cf/af04cff623662ac25b390e8da294e251.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-15T20:09",
    "status": "published",
    "title": "Angel of the Lord in the Old Testament: Christ Before Bethlehem or God's Messenger?",
@@ -546,6 +557,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-16T10:47-08:00"
+  "9nth Dimension": "2026-12-17T10:48-08:00"
  }
 }
