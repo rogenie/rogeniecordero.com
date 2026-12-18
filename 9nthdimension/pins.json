@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-17T20:09",
+   "status": "published",
+   "title": "Book of Enoch Quoted in the Bible: How Jude 14-15 Echoes 1 Enoch 1:9 and What It Means",
+   "link": "https://9nthdimension.com/ladder/awakening/does-jude-quote-enoch/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122006100/",
+   "image": "https://i.pinimg.com/400x300/d3/ca/ab/d3caab1a3c4e82f7bed9a893518f486a.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-17T12:05",
+   "status": "published",
+   "title": "Book of Jubilees: What It Is, Its 364-Day Calendar and Why It Is Not in the Bible",
+   "link": "https://9nthdimension.com/ladder/foundations/book-of-jubilees/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561121983262/",
+   "image": "https://i.pinimg.com/400x300/f9/5d/be/f95dbec0a212b6188c56c0801b5618b6.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-16T20:07",
    "status": "published",
    "title": "Council of Nicaea and the Bible: Did It Choose the Books? How the Canon Really Formed",
@@ -557,6 +579,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-17T10:48-08:00"
+  "9nth Dimension": "2026-12-18T10:47-08:00"
  }
 }
