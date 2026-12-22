@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-21T20:02",
+   "status": "published",
+   "title": "Ethiopian Bible and the Book of Enoch: Why One Church Kept 1 Enoch When Most Churches Did Not",
+   "link": "https://9nthdimension.com/ladder/awakening/what-is-the-book-of-enoch/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122325980/",
+   "image": "https://i.pinimg.com/400x300/0d/8f/9c/0d8f9cf6440defdf3e0e415356a048ff.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-21T12:09",
+   "status": "published",
+   "title": "Urim and Thummim: What They Were, How the High Priest Used Them and Why They Disappeared",
+   "link": "https://9nthdimension.com/ladder/practice/urim-and-thummim/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122303116/",
+   "image": "https://i.pinimg.com/400x300/5e/c6/f7/5ec6f7ce80f28998c2ceee5e8978c91f.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-20T20:06",
    "status": "published",
    "title": "Lost Books of the Bible: The Book of Jasher, the Wars of the LORD and Other Books Scripture Names",
@@ -623,6 +645,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-21T10:47-08:00"
+  "9nth Dimension": "2026-12-22T10:46-08:00"
  }
 }
