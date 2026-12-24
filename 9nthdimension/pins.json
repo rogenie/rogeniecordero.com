@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-23T20:04",
+   "status": "published",
+   "title": "Gnostic Gospels and the Nag Hammadi Find: Is the Gospel of Thomas Gnostic or Something Else?",
+   "link": "https://9nthdimension.com/ladder/healing/gospel-of-thomas/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122485633/",
+   "image": "https://i.pinimg.com/400x300/b5/f2/0e/b5f20e07ea598c208c2017658b0a8f25.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-23T12:08",
+   "status": "published",
+   "title": "Daniel 2 Statue Meaning: The Four Kingdoms, the Four Beasts of Daniel 7 and How They Are Read",
+   "link": "https://9nthdimension.com/ladder/practice/daniels-four-kingdoms/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122461177/",
+   "image": "https://i.pinimg.com/400x300/71/86/9d/71869d19f0fd02997656bb69cc5693ae.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-22T20:06",
    "status": "published",
    "title": "Sons of God in Genesis 6: Angels, the Line of Seth or Kings? The Nephilim Debate Explained",
@@ -656,6 +678,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-23T10:47-08:00"
+  "9nth Dimension": "2026-12-24T10:46-08:00"
  }
 }
