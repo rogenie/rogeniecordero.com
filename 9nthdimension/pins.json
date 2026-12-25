@@ -304,6 +304,17 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-24T20:07",
+   "status": "published",
+   "title": "Is Isaiah 53 About Jesus? The Suffering Servant Prophecy and How Jewish Readers See It",
+   "link": "https://9nthdimension.com/ladder/practice/what-is-isaiah-53-about/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122557240/",
+   "image": "https://i.pinimg.com/400x300/45/ad/15/45ad155216d6c3c2fe7e773c3b8ea120.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-23T20:04",
    "status": "published",
    "title": "Gnostic Gospels and the Nag Hammadi Find: Is the Gospel of Thomas Gnostic or Something Else?",
@@ -678,6 +689,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-24T10:46-08:00"
+  "9nth Dimension": "2026-12-25T10:48-08:00"
  }
 }
