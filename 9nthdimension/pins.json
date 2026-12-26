@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-25T20:03",
+   "status": "published",
+   "title": "Who Wrote the Dead Sea Scrolls? The Essenes, Qumran and the Great Isaiah Scroll Explained",
+   "link": "https://9nthdimension.com/ladder/awakening/what-are-the-dead-sea-scrolls/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122634247/",
+   "image": "https://i.pinimg.com/400x300/f2/bc/17/f2bc172c183683f67796f4e1a823f93d.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-25T12:09",
+   "status": "published",
+   "title": "Witch of Endor: What Happened With Saul, the Medium and Samuel in 1 Samuel 28",
+   "link": "https://9nthdimension.com/ladder/healing/saul-and-the-medium-at-endor/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122608652/",
+   "image": "https://i.pinimg.com/400x300/8c/55/9b/8c559b493dd4821cd386c857366d38dd.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-24T20:07",
    "status": "published",
    "title": "Is Isaiah 53 About Jesus? The Suffering Servant Prophecy and How Jewish Readers See It",
@@ -689,6 +711,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-25T10:48-08:00"
+  "9nth Dimension": "2026-12-26T10:46-08:00"
  }
 }
