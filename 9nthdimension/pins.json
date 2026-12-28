@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-27T20:04",
+   "status": "published",
+   "title": "How Many Books Are in the Catholic Bible? The 7 Extra Books and Why Protestants Have 66",
+   "link": "https://9nthdimension.com/ladder/foundations/why-catholic-and-protestant-bibles-differ/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122796474/",
+   "image": "https://i.pinimg.com/400x300/ca/35/68/ca3568880a16f4eb11a13a328c6fc7aa.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-27T12:08",
+   "status": "published",
+   "title": "Psalm 90 Meaning: God, Time, a Thousand Years as Yesterday and How to Number Our Days",
+   "link": "https://9nthdimension.com/ladder/abiding/psalm-90-god-and-time/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122768197/",
+   "image": "https://i.pinimg.com/400x300/92/35/c2/9235c2cece16351d144d5bf1e4d64c44.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-26T20:07",
    "status": "published",
    "title": "Psalm 82 Meaning: Who Are the Gods God Judges, Human Judges or Heavenly Beings?",
@@ -722,6 +744,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-27T10:47-08:00"
+  "9nth Dimension": "2026-12-28T10:46-08:00"
  }
 }
