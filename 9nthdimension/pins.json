@@ -304,6 +304,17 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-28T20:09",
+   "status": "published",
+   "title": "Psalm 22 Meaning: Is It About Jesus? David's Lament, the Cross and the Messianic Debate",
+   "link": "https://9nthdimension.com/ladder/practice/what-does-psalm-22-say/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122881688/",
+   "image": "https://i.pinimg.com/400x300/86/6c/6e/866c6ef8c2370d3577e2283802ae207e.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-27T20:04",
    "status": "published",
    "title": "How Many Books Are in the Catholic Bible? The 7 Extra Books and Why Protestants Have 66",
@@ -744,6 +755,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-28T10:46-08:00"
+  "9nth Dimension": "2026-12-29T10:47-08:00"
  }
 }
