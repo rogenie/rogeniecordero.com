@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-29T20:06",
+   "status": "published",
+   "title": "Hagar and the Angel of the LORD: Who Spoke to Her in Genesis 16 and Why She Named God",
+   "link": "https://9nthdimension.com/ladder/abiding/who-is-the-angel-of-the-lord/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122966333/",
+   "image": "https://i.pinimg.com/400x300/69/f2/6a/69f26adf478988eabc0c8c70847050f6.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-29T12:10",
+   "status": "published",
+   "title": "Athanasius and the 27 Books: What His Easter Letter of 367 Said About the New Testament",
+   "link": "https://9nthdimension.com/ladder/foundations/athanasius-easter-letter-367/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561122939856/",
+   "image": "https://i.pinimg.com/400x300/8f/fa/0a/8ffa0a437a0caa891147569d93bd9faf.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-28T20:09",
    "status": "published",
    "title": "Psalm 22 Meaning: Is It About Jesus? David's Lament, the Cross and the Messianic Debate",
@@ -755,6 +777,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-29T10:47-08:00"
+  "9nth Dimension": "2026-12-30T10:47-08:00"
  }
 }
