@@ -304,6 +304,17 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-30T20:03",
+   "status": "published",
+   "title": "Book of Revelation Explained: Preterist, Historicist, Futurist and Idealist Views Compared",
+   "link": "https://9nthdimension.com/ladder/healing/reading-prophecy-without-date-setting/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561123052443/",
+   "image": "https://i.pinimg.com/400x300/fc/ac/d8/fcacd85ff13df91c14595dded0a312d6.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-29T20:06",
    "status": "published",
    "title": "Hagar and the Angel of the LORD: Who Spoke to Her in Genesis 16 and Why She Named God",
@@ -777,6 +788,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-30T10:47-08:00"
+  "9nth Dimension": "2026-12-31T10:47-08:00"
  }
 }
