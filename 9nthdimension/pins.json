@@ -304,6 +304,28 @@
   },
   {
    "brand": "9nth Dimension",
+   "datetime": "2026-12-31T20:04",
+   "status": "published",
+   "title": "How Was the Bible Put Together? New Testament Canon History From Marcion to Carthage",
+   "link": "https://9nthdimension.com/ladder/foundations/who-decided-which-books-are-in-the-bible/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561123133197/",
+   "image": "https://i.pinimg.com/400x300/77/ed/1e/77ed1eb313ea1f5feb2f8f674554e48a.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
+   "datetime": "2026-12-31T12:11",
+   "status": "published",
+   "title": "Ezekiel 26 Tyre Prophecy: Was It Fulfilled? Nebuchadnezzar, Alexander and the Debate",
+   "link": "https://9nthdimension.com/ladder/practice/ezekiel-26-tyre/",
+   "pin_url": "https://www.pinterest.com/pin/1150247561123107105/",
+   "image": "https://i.pinimg.com/400x300/e9/ff/b4/e9ffb4aaa4577be6e4ac7dd703f6d8f1.jpg",
+   "board": null,
+   "kind": "article"
+  },
+  {
+   "brand": "9nth Dimension",
    "datetime": "2026-12-30T20:03",
    "status": "published",
    "title": "Book of Revelation Explained: Preterist, Historicist, Futurist and Idealist Views Compared",
@@ -788,6 +810,6 @@
   }
  ],
  "brand_checked": {
-  "9nth Dimension": "2026-12-31T10:47-08:00"
+  "9nth Dimension": "2027-01-01T10:46-08:00"
  }
 }
